@@ -1,0 +1,4151 @@
+36
+
+PEMERIKSAAN
+SAKERNAS FEBRUARI 2026
+
+
+PEMERIKSAAN HASIL
+
+PENDATAAN RUMAH
+TANGGA
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+PENDAHULUAN
+
+E-Form SAK.FEB26-AK yang telah diisi PPL selanjutnya diperiksa
+
+PML. Kemudian
+
+a. PML memberi kode yang sesuai, meliputi :
+
+I.  KBLI dan KBJI
+
+II.  Jurusan pendidikan
+
+III. Kode pelatihan
+
+b. PML memeriksa jawaban dengan pilihan “selain alasan di atas”,
+“lainnya” atau ”tuliskan”.
+
+Apabila jawaban Nomor tersebut sudah terdapat di dalam pilihan
+yang sudah disebutkan sebelumnya, PPL harus memindahkan
+kode atau pilihan jawaban pada jawaban yang sesuai.
+
+3
+
+
+PENGENALAN TEMPAT
+
+1.   Kode Provinsi, Kabupaten/Kota, Kecamatan, Desa/Kelurahan, Klasifikasi
+Kota/Desa, Nama dan Kode SLS/Non SLS-Sub SLS, Nomor Kode
+Sampel (NKS), Nomor Urut Bangunan, Nomor Urut Rumah Tangga
+Sampel, dan Nama Kepala Rumah Tangga (hasil updating) akan terisi
+secara otomatis melalui sistem.
+
+2.   Jika pertanyaan hasil kunjungan terisi kode 1 (berhasil), pastikan semua
+isian yang diperlukan pada E-Form SAK.FEB26-AK sudah terisi sesuai
+dengan pertanyaan yang bersesuaian..
+
+3.  Jika pertanyaan hasil kunjungan terisi kode 2, 3 atau 4, maka periksa
+kesesuaian informasi yang tertera pada Catatan.
+
+4.  Nama kepala rumah tangga (hasil pendataan) harus sudah diisi
+lengkap.
+
+5.  Alamat lengkap dilakukan melalui tagging lokasi keberadaan rumah
+tangga. Namun, jika Nama KRT atau Alamat di sistem berbeda atau
+telah berubah dengan kondisi aktual saat pendataan, periksa
+penjelasan pada bagian Catatan.
+
+4
+
+
+WAKTU PENDATAAN
+
+Pastikan tanggal/bulan/tahun pendataan sesuai
+
+dengan jadwal yang telah ditentukan.
+
+RINGKASAN
+
+1.   Jumlah Anggota Rumah Tangga, pastikan
+semua anggota rumah tangga sudah tercatat.
+
+2. Jumlah ART yang berumur 5 tahun ke atas
+akan terisi secara otomatis melalui sistem.
+
+5
+
+
+MODUL 2.
+
+DAFTAR ANGGOTA
+RUMAH TANGGA DAN
+DEMOGRAFI (DEM)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+DAFTAR ANGGOTA RUMAH TANGGA DEMOGRAFI (DEM)
+
+PASTIKAN!!!
+
+Nama yang tercatat dalam Daftar Anggota Rumah Tangga:
+
+A. Pembantu rumah tangga, sopir, tukang kebun, pengasuh
+anak/orang tua, dan sejenisnya.
+
+B. Orang yang biasanya tinggal di rumah ini tetapi sedang
+bepergian selama kurang dari 1 tahun.
+
+C. Bayi atau anak kecil.
+
+D. Anggota rumah tangga yang sedang bersekolah SD/SMP/SMA
+atau sederajat dan tinggal di tempat lain, misal pondok
+pesantren atau boarding school.
+
+7
+
+
+DAFTAR ANGGOTA RUMAH TANGGA DEMOGRAFI (DEM)
+
+PASTIKAN!!!
+
+Nama yang tidak tercatat dalam Daftar Anggota Rumah Tangga:
+
+A. Orang (termasuk Kepala Rumah Tangga) yang bekerja dan tinggal di tempat
+lain, dan tidak pulang secara rutin minimal sekali dalam seminggu.
+
+B.  Orang yang sedang bepergian selama 1 tahun/lebih atau kurang dari 1 tahun
+
+tetapi bermaksud menetap di tempat tinggal yang baru.
+
+C. Orang yang sedang kuliah (diploma/universitas) dan tinggal di tempat lain.
+
+Daftar Anggota Rumah Tangga:
+
+•  Nama anggota rumah tangga (ART) dimulai dari kepala rumah tangga (KRT).
+
+•  Susunan anggota rumah tangga sesuai dengan status hubungan dengan
+kepala rumah tangga.
+
+8
+
+
+DAFTAR ANGGOTA RUMAH TANGGA DEMOGRAFI (DEM)
+
+Nomor 2.1 PPNO
+
+Kepala Rumah Tangga (KRT) harus memiliki no urut ART terisi 1.
+
+Nomor 2.2 DEM_NAME1
+
+□  Nama ART tidak boleh terlalu pendek (kurang dari 3 karakter) dan pastikan bukan nama 
+panggilan.
+
+□ Apabila terdapat penambahan ART dari ART prelist → pastikan tidak ada nama yang dobel (ganda) 
+untuk ART
+
+yang beda.
+
+Nomor 2.3 DEM_INFO
+
+Cek kembali apabila pembri informasi adalah ART yang berumur kurang dari 10 tahun.
+
+Nomor 2.4 DEM_SEX
+
+□ Jenis kelamin KRT dan pasangannya harus berbeda.
+
+□ Jika ada ART lain yang memiliki pasangan (dan pasangannya juga tercatat sebagai ART), jenis 
+kelamin
+keduanya juga harus berbeda.
+
+□ Cek juga konsistensi jenis kelamin dengan digit 7 dan 8 NIK. Jika laki-laki: digit 7 dan 8 di 
+range 01-31. Jika
+
+perempuan: digit 7 dan 8 di range 41-71.
+
+
+DAFTAR ANGGOTA RUMAH TANGGA DEMOGRAFI (DEM)
+
+Nomor 2.5 DEM_NIK
+
+□  Kesesuaian NIK dengan standar Dukcapil (perhatikan kode wilayah, tgl/bulan/tahun lahir, jenis 
+kelamin) cek
+dengan isian pertanyaan yang bersesuaian.
+
+□ Pastikan pengisian NIK sudah sesuai dengan struktur yang ada:
+
+✓ NIK terdiri dari 16 angka
+
+✓  Angka ke-1 dan 2 adalah kode provinsi = 11-21, 31-36, 51-53, 61-65, 71-76, 81-82, 
+91-97
+
+✓ Angka ke-3 dan 4 adalah kode kabupaten = 01-39, 71-79
+
+✓ Angka ke-5 dan 6 adalah kode kecamatan: 01-99
+
+✓  Angka ke-7 dan 8 adalah tanggal lahir (Laki-laki = 01-31, perempuan = 41-71 → tanggal lahir + 
+40)
+
+✓ Angka ke-9 dan 10 adalah bulan lahir = 01-12
+
+✓ Angka ke-11 dan 12 adalah tahun lahir = 00-99
+
+✓ Angka ke-14 sampai 16 adalah nomor komputerisasi (acak)
+
+□ Apabila memang terjadi anomali struktur NIK, segera berikan keterangan di bagian catatan 
+E-Form
+mengenai anomali NIK tersebut. Contoh catatan: NIK tidak sesuai pola tanggal lahir namun sudah 
+sesuai
+KTP.
+
+□  Pastikan isian ‘9999999999999997’ jika tidak bisa mengisikan NIK.
+
+
+DAFTAR ANGGOTA RUMAH TANGGA DEMOGRAFI (DEM)
+
+Nomor 2.6 DEM_ALASN
+
+Pastikan jawaban yang ditulis pada kode 4 (lainnya) bukan merupakan jawaban dari kode 1 sampai 3 
+yang ditulis
+
+ulang dengan kalimat yang berbeda.
+
+Nomor 2.7 DEM_REL
+
+□ Jika isian kode hubungan dengan kepala rumah tangga adalah 1, 2, 5, atau 7 maka umur harus ≥ 10 
+tahun.
+
+□  Jumlah KRT tidak boleh lebih dari 1 dalam rumah tangga, periksa kembali status KRT dan sesuaikan 
+dengan
+Nama KRT di Blok Pengenalan Tempat Rincian 10.
+
+□ Jika isian kode hubungan dengan kepala rumah tangga adalah 9 atau 10 maka umur harus ≥ 5 
+tahun.
+
+Nomor 2.8 DEM_BTH
+
+□ Jika responden tidak mengetahui tanggal/bulan/tahun lahir, maka tanggal/bulan/tahun harus 
+terisi
+97/97/9997.
+
+□ Tanggal lahir diketahui tetapi Bulan/Tahun lahir terisi tidak tahu → Jika isian tanggal lahir 
+terisi otomatis,
+
+periksa kembali dan perbaiki jika tidak sesuai.
+
+□ Bulan lahir diketahui tetapi Tahun lahir terisi tidak tahu → periksa kembali dan perbaiki jika 
+tidak sesuai.
+
+□ Salah satu alternatif pemeriksaan tanggal, bulan, dan tahun lahir adalah dengan digit 7 s.d. 12 
+di NIK.
+
+
+DAFTAR ANGGOTA RUMAH TANGGA DEMOGRAFI (DEM)
+
+Nomor 2.9 DEM_AGE
+
+□ Jika tanggal lahir terisi tidak tahu maka umur harus diperkirakan → pastikan saling cross check 
+dengan tahun
+
+lahir.
+
+□ Cek jika umur ibu kandung dan anak sama → pastikan hubungan keduanya.
+
+□  ART berumur kurang dari 1 tahun: Isikan "0" → cek catatan/konsistensi dengan pertanyaan lain 
+yang terkait.
+
+□ ART berumur 98 tahun atau lebih: Isikan "98" → cek catatan/konsistensi dengan pertanyaan lain 
+yang terkait.
+
+Nomor 2.10 DEM_MRT
+
+□ Jika isian berkode 2, 3 atau 4, maka umur harus ≥ 10 tahun.
+
+□ Pemeriksa harus memastikan konsistensi antara hubungan dengan KRT, status perkawinan, umur, dan 
+jenis
+kelamin:
+
+1.  Istri/Suami tetapi status perkawinan ≠ Kawin → Perbaiki: cek kebenaran hubungan dengan KRT atau
+
+perbaiki status harus Kawin.
+
+2.  Menantu tetapi status perkawinan Belum Kawin / Cerai Hidup → wajib kawin / cerai mati.
+
+3. Orang tua/mertua tetapi status perkawinan Belum Kawin → harus pernah kawin.
+
+4.  KRT laki-laki tetapi memiliki pasangan laki-laki atau KRT perempuan tetapi memiliki pasangan
+
+perempuan → Tidak valid. Perbaiki hubungan atau cek jenis kelamin.
+
+
+DAFTAR ANGGOTA RUMAH TANGGA DEMOGRAFI (DEM)
+
+5.  KRT Belum Kawin tetapi pasangannya Kawin atau KRT Kawin tetapi pasangannya Belum Kawin → Status
+
+tidak konsisten. Koreksi salah satu.
+
+6.  KRT Belum Kawin tetapi memiliki pasangan → Tidak mungkin. “Pasangan” hanya ada jika Kawin.
+
+7.  KRT Belum Kawin tetapi memiliki anak kandung → Anak kandung → harus pernah kawin. Koreksi
+
+status/relasi.
+
+8.  KRT Cerai Hidup/ Cerai Mati tetapi memiliki pasangan → Jika punya pasangan baru → status harus 
+Kawin
+
+(menikah lagi).
+
+9. Umur suami/istri, menantu, orang tua/mertua < 10 tahun → Tidak valid. Perbaiki umur/relasi.
+
+10. Umur pembantu, sopir, tukang kebun < 5 tahun → Tidak valid harus Koreksi umur atau perbaiki 
+hubungan
+
+dengan KRT (pastikan apakah ATY tersebut anak/famili dari pembantu/supir/tukang kebun tersebut).
+
+11.  Status Kawin/Cerai Hidup/Cerai Mati pada umur < 10 tahun → Tidak mungkin → wajib dikoreksi.
+
+
+Modul 3
+PENDIDIKAN DAN
+PELATIHAN (PP)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+14
+
+
+PENDIDIKAN DAN PELATIHAN (PP)
+
+Nomor 3.1 DEM_SKLH
+
+Jika isian berkode 2 Masih Bersekolah, umur tidak boleh lebih dari 65 tahun
+
+Nomor 3.2 DEM_EDL
+
+Hubungan antara pendidikan yang ditamatkan dengan umur adalah sebagai berikut:
+
+Pendidikan                      Umur
+
+Tamat SD/MI/SDLB/Paket A                 10 tahun atau lebih
+
+Tamat SMP/MTs/SMPLB/Paket B              13 tahun atau lebih
+
+Tamat SMA/MA/SMK/SMLB/Paket C/SMK/MAK    16 tahun atau lebih
+
+Tamat Program Diploma I/II/III                 17 tahun atau lebih
+
+Tamat Program Diploma IV/S1                 20 tahun atau lebih
+
+Tamat Program S2/S3                      21 tahun atau lebih
+
+
+PENDIDIKAN DAN PELATIHAN (PP)
+
+Nomor 3.3 DEM_PNYLGR
+
+Jika nomor urut ART sama dengan nomor urut ART Pemberi Informasi, maka pertanyaan ini tidak boleh
+terisi TIDAK TAHU
+
+Nomor 3.4 DEM_EDF
+
+□  Pengawas harus mengisi kode bidang studi/jurusan yang diikuti sesuai dengan kode yang tersedia 
+di
+buku kode.
+
+□ Pendidikan SMA/MA/SMLB/PAKET C sederajat [DEM_EDL = 4] maka kode bidang studi/jurusan
+pendidikan harus pada range 001-004, 998, 999 (BUKAN kode 005-997).
+
+□ Pendidikan SMK/MAK [DEM_EDL = 5,6] maka kode bidang studi/jurusan pendidikan harus pada 
+range
+005-052, 998, 999 (BUKAN kode 53-997).
+
+□  Pendidikan Diploma I/II/III Negeri dan Kedinasan [DEM_EDL = 7 dan DEM_PNYLGR = 1,3] maka 
+kode
+bidang studi/jurusan pendidikan harus pada range 001-110, 998, 999.
+
+□ Pendidikan Diploma I/II/III Swasta [DEM_EDL = 7 dan DEM_PNYLGR = 2,4] maka kode 
+bidang
+
+studi/jurusan pendidikan harus pada range 001-111, 998, 999.
+
+□ Pendidikan Diploma IV Negeri dan Kedinasan [DEM_EDL = 8 dan DEM_PNYLGR = 1,3,4] maka kode
+bidang 
+studi/jurusan pendidikan harus pada range 001-092, 998, 999.
+
+
+PENDIDIKAN DAN PELATIHAN (PP)
+
+Nomor 3.4 DEM_EDF
+
+□ Pendidikan Diploma IV Swasta [DEM_EDL = 8 dan DEM_PNYLGR = 2] maka kode bidang 
+studi/jurusan
+pendidikan harus pada range 001-071, 998, 999.
+
+□ Pendidikan Diploma S1/S2/S3 [DEM_EDL = 9,10,12] maka kode bidang studi/jurusan pendidikan 
+harus
+pada range 101-278, 279-294 (AGAMA), 998, 999.
+
+□ Jika pendidikan tertinggi yang ditamatkan Diploma I/II/III/IV atau S1/S2/S3 dan 
+penyelenggara
+pendidikan tidak tahu (R.3.3 DEM_PNYLGR kode 4), maka jurusan pendidikan seharusnya tidak tahu
+(DEM_EDF_KD = 999).
+
+Nomor 3.5 DEM_LLS
+
+□ Pastikan tahun lulus sesuai dengan tahun lahir dan minimal umur pada jenjang pendidikan 
+tertinggi
+yang ditamatkan.
+
+□ Cek kembali bila Pendidikan yang ditamatkan = 04. SMA/MA/SMLB/PAKET C atau 05. SMK atau 06.
+MAK 
+tetapi bulan lulus sebelum bulan Mei atau setelah bulan Juli. Pastikan tahun lulus tidak lebih dari
+Februari 2026.
+
+
+PENDIDIKAN DAN PELATIHAN (PP)
+
+Nomor 3.5 DEM_LLS
+
+□ Pemeriksa harus memastikan seluruh isian tahun lulus (DEM_LLS_Y) konsisten dengan umur
+responden, jenjang pendidikan yang ditamatkan (DEM_EDL), dan usia minimum yang logis untuk
+menamatkan jenjang tersebut. Pastikan bila terjadi anomali, harus ada catatan (misalnya
+akselerasi/percepatan, home schooling, paket, dan lainnya). Gunakan rumus umum berikut (Tahun
+Lulus          ≥ Tahun Lahir + Usia Minimum Lulus sesuai jenjang) untuk pemeriksaan cepat:
+
+
+2 = SD sederajat
+
+Jenjang Pendidikan
+(DEM_EDL)
+
+Usia Minimum Wajar Saat Lulus
+
+≥ 10 tahun
+
+Rumus Pemeriksaan
+
+LLS_Y ≥ (Tahun Lahir + 10)
+
+
+3 = SMP sederajat
+
+4 = SMA/MA
+
+5 = SMK
+
+6 = MAK
+
+7 = DI/DII/DIII
+
+8 = DIV
+
+9 = S1
+
+10/11 = S2 / S2 Terapan
+
+12 = S3
+
+≥ 13 tahun (umum 12 – 14)
+
+≥ 16 tahun
+
+≥ 16 tahun
+
+≥ 16 tahun
+
+≥ 17 tahun
+
+≥ 20 tahun
+
+≥ 20 tahun
+
+≥ 21 tahun
+
+≥ 24 tahun (umur minimal)
+
+LLS_Y ≥ (Tahun Lahir + 13)
+LLS_Y ≥ (Tahun Lahir + 16)
+LLS_Y ≥ (Tahun Lahir + 16)
+LLS_Y ≥ (Tahun Lahir + 16)
+LLS_Y ≥ (Tahun Lahir + 17)
+LLS_Y ≥ (Tahun Lahir + 20)
+LLS_Y ≥ (Tahun Lahir + 20)
+LLS_Y ≥ (Tahun Lahir + 21)
+LLS_Y ≥ (Tahun Lahir + 24)
+
+
+PENDIDIKAN DAN PELATIHAN (PP)
+
+Nomor 3.10 DEM_KDPL_X
+
+□ Pengawas harus mengisi kode jenis pelatihan/kursus/training yang diikuti sesuai dengan kode 
+yang
+tersedia di buku kode.
+
+□ Kode pelatihan harus berada pada range 001-225, 998, 999.
+
+
+MODUL 4.
+
+MIGRASI (MIG)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+MIGRASI (MIG)
+
+Nomor 4.2 MIG_PROV dan 4.3 MIG_KAB
+
+Jika Tempat lahir merujuk kepada provinsi dan kabupaten/kota atau negara tempat tinggal responden
+sejak lahir sampai umur satu tahun. Jika responden tinggal kurang dari setahun di tempat ia lahir
+(menumpang lahir), tempat lahir yang dicatat adalah tempat tinggal ibu kandungnya pada periode itu.
+
+Nomor 4.5 MIG_LARR
+
+□ Jika responden tidak mengetahui bulan/tahun tiba untuk tinggal di Indonesia, maka 
+bulan/tahun
+
+harus terisi 97.
+
+□ Cek bahwa tahun tiba tidak boleh kurang dari perkiraan tahun lahir.
+
+Nomor 4.8 MIG_5_KAB
+
+Pastikan Kabupaten/kota tidak boleh sama dengan tempat tinggal saat ini.
+
+
+MIGRASI (MIG)
+
+Nomor 4.10 MIG_REAS
+
+□ Pemeriksa harus memastikan bahwa alasan pindah logis dan konsisten dengan karakteristik 
+ART
+
+lainnya (umur, pendidikan, status kawin, dan aktivitas ekonomi).
+
+□ Umur saat tiba harus wajar dengan alasan pindah (Cek konsistensi dengan Nomor 4.5 
+MIG_LARR).
+
+□ 1. Alasan pindah Kode 01-03 (pekerjaan) Tidak wajar jika:
+
+⮚  Tiba saat usia < 15 tahun.
+
+⮚  Tiba umur > 65 tahun tapi alasan “mencari pekerjaan”.
+
+⮚  MIG_CTZ = 2 (WNA) dan tidak ada pekerjaan di Modul 7–10 → konfirmasi apakah izin tinggal 
+tidak
+
+terkait pekerjaan (di catatan) dan cek tujuan sebenarnya.
+
+□ 2. Alasan pindah Kode 04 (sekolah/kuliah) Tidak wajar jika:
+
+⮚ Tiba pada usia <5 tahun (terlalu muda).
+
+⮚ Tiba pada usia >70 tahun.
+
+⮚  Nomor 3.1 DEM_SKLH berkode 1 Belum Bersekolah.
+
+□ 3. Alasan pindah Kode 05 (perkawinan) Tidak wajar jika:
+
+⮚ Status kawin (DEM_MRT) ≠ “Pernah kawin”.
+
+⮚  Usia tiba <13 tahun → belum mungkin menikah.
+
+
+MIGRASI (MIG)
+
+Nomor 4.10 MIG_REAS (lanjutan)
+
+□ 4. Alasan pindah Kode 06 (bergabung keluarga) Cek kembali jika:
+
+⮚ ART tinggal sendiri (KRT tunggal), tidak ada keluarga.
+
+⮚ Tidak ditemukan anggota keluarga yang relevan di rumah tangga → KRT atau anggota rumah
+tangga lainnya 
+ternyata tidak ada hubungan keluarga→ pastikan keluarga tinggal di daerah lain.
+
+⮚  Semua keluarga aslinya WNA atau tidak tinggal di Indonesia.
+
+⮚ Responden WNA pindah dengan alasan “bergabung keluarga”, tetapi MIG_CTZ_N berbeda
+
+dengan keluarga inti.
+
+⮚  ART WNA tetapi keluarga WNI seluruhnya tanpa penjelasan.
+
+□ 5. Alasan pindah Kode 07 (kesehatan) Cek kembali jika:
+
+⮚ Tidak ada riwayat kesehatan/keterangan lain di catatan.
+
+□ 6. Alasan pindah Kode 08 (konflik/bencana) Periksa konsistensi negara lahir:
+
+⮚ Negara asal bukan negara yang mengalami konflik/bencana saat sekitar tahun tiba.
+
+⮚  Jika negara aman → tanyakan ulang alasan sebenarnya (mungkin ekonomi/gaya hidup).
+
+
+MIGRASI (MIG)
+
+Nomor 4.10 MIG_REAS (lanjutan)
+
+□ 7. Alasan pindah Kode 09 (gaya hidup/biaya hidup) Tidak wajar jika:
+
+⮚ Usia tiba terlalu muda (bayi-anak).
+
+□ 8. Alasan pindah Kode 10 (lainnya)
+
+⮚ Pastikan jawaban yang ditulis pada kode 10 (lainnya) bukan merupakan jawaban dari kode 1
+sampai 9 
+yang ditulis ulang dengan kalimat yang berbeda. Misal: “ikut suami kerja” → harusnya
+kode 06 atau 01.
+
+
+Modul 5
+
+KESULITAN FUNGSIONAL
+(DIF)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+25
+
+
+KESULITAN FUNGSIONAL (DIF)
+
+Hindari pola jawaban ekstrem.
+
+•  Semua kode = 1 (tidak mengalami kesulitan) pada ART usia lanjut (misal 75+) → perlu kewajaran, 
+cek ulang.
+
+•   Semua kode = 3/4 → cek apakah ada kondisi yang mendukung dari hasil wawancara modul lain → 
+Pastikan ada
+
+catatan dari PPL.
+
+•   Cek kewajaran dan kesesuaian dengan isian Nomor 20.4 SRH_ALSN Kode 7. Tidak Mampu Melakukan
+
+Pekerjaan ATAU Nomor 8.2 ABS_WHY Kode 12. Disabilitas Jangka Panjang.
+
+•  Jika responden merupakan pemberi informasi cek kewajaran:
+
+1.  Mengalami kesulitan berkomunikasi Nomor 5.7 DIF_COMM berkode 3 atau 4.
+
+2. Mengalami kesulitan mendengar Nomor 5.2 DIF_HEAR berkode 3 atau 4.
+
+3. Mengalami kesulitan mengingat/konsentrasi Nomor 5.5 DIF_CONC berkode 3 atau 4.
+
+•  Cek konsistensi: Jika DIF_SIGHT = 3/4, tetapi pekerjaan responden membutuhkan penglihatan detail 
+(misal
+
+tukang jahit) → perlu dicek kewajaran.
+
+•  Jika DIF_HAND berkode 3/4 biasanya disertai ketidakmampuan menggenggam, memegang barang. Cek
+kewajaran jika pekerjaan ART membutuhkan keterampilan tangan halus (penjahit, tukang cukur, 
+pekerjaan
+manual/kerajinan, dokter bedah) tetapi diberi kode 3/4 → cek ulang.
+
+
+KESULITAN FUNGSIONAL (DIF)
+
+•  Jika Nomor 5.6 Merawat Diri (DIF_CARE) berkode 2–4 untuk anak usia 5–7 tahun biasanya tidak 
+wajar kecuali
+terdapat kondisi medis. Jika berkode 4 berarti responden tidak dapat merawat diri sama sekali → 
+harus ada
+indikasi kuat/catatan dari PPL.
+
+•   Cek Konsistensi DIF_MOBI 3/4, tapi DIF_CARE (perawatan diri) = 1 → tidak wajar.
+
+•   Jika Nomor 5.8 Emosi/Perilaku (DIF_EMOSI) berkode 3/4 biasanya ditandai gejala jelas (sangat 
+agresif, tidak
+dapat dikontrol). Cek konsistensi: Jika DIF_EMOSI = 4 tetapi pekerjaan ART memerlukan interaksi 
+sosial tinggi →
+kurang masuk akal.
+
+
+Modul 6
+
+TEKNOLOGI INFORMASI
+DAN KOMUNIKASI (TIK)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)
+
+Nomor 6.2.d TIK_TI_D Penggunaan Internet
+
+Ada pemanfaatan internet tapi isian Modul 7 Bekerja (ATW) dan Modul 8 Sementara Tidak bekerja (ABS)
+semua berkode 2, pastikan apakah penggunaan internet sebenarnya untuk keperluan bekerja, misal
+jualan online, konten, dan pekerjaan yg menggunakan internet lainnya.
+
+Nomor 6.2.a-c TIK_TI_A-C Penggunaan Teknologi
+
+Cek kembali jika 6.2.d=Ya Menggunakan internet tapi tidak menggunakan satu pun alat teknologi 
+digital →
+
+tidak wajar.
+
+Nomor 6.3 TIK_INET Pemanfaatan Internet
+
+Jika 6.2.d=Ya “menggunakan internet” maka pemanfaatan internet minimal ada salah satu jawaban Ya.
+
+
+TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)
+
+Nomor 6.3.c TIK_INET_C Penjualan Barang/Jasa
+
+Jika Modul 7 Bekerja (ATW) dan Modul 8 Sementara Tidak bekerja (ABS) semua berkode 2, pastikan
+pengisian pada 6.3.c (penjualan barang/jasa) berkode 2. Jika 6.3.c berkode 1 pastikan kembali apakah
+memang melakukan penjualan barang/jasa, jika iya maka perbaiki isian pada ATW atau ABS.
+
+Nomor 6.3.e TIK_INET_E Internet Banking
+
+Cek kembali jika menggunakan internet banking, apakah sistem pengupahan ada transfer digital begitu
+pula sebaliknya.
+
+Nomor 6.3.f TIK_INET_F Lainnya
+
+Pastikan jawaban yang ditulis pada kode f (lainnya) bukan merupakan jawaban dari kode a sampai e
+
+yang ditulis ulang dengan kalimat yang berbeda.
+
+
+MODUL 7.
+
+BEKERJA (ATW)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+BEKERJA (ATW)
+
+Nomor 7.1 ATW_PAY; 7.2 ATW_PFT; dan 7.3 ATW_FAM. Bekerja Seminggu
+Terakhir
+
+□ Pastikan responden yang menjawab kode 1 pada 3 pertanyaan ini benar-benar
+reponden riil bekerja seminggu terakhir sesuai konsep (bukan sementara tidak bekerja).
+
+□  Jika responden adalah buruh/karyawan/pegawai, maka yang terisi adalah pertanyan
+Nomor 7.1.
+
+□ Jika responden adalah pengusaha, maka yang terisi adalah pertanyan Nomor 7.2.
+
+□ Jika responden adalah pekerja keluarga, maka yang terisi adalah pertanyan Nomor 7.3.
+
+
+Modul 8
+
+SEMENTARA TIDAK
+BEKERJA (ABS)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+33
+
+
+SEMENTARA TIDAK BEKERJA (ABS)
+
+Nomor 8.1 ABS_JOB
+
+□ Pastikan bahwa responden benar-benar biasanya mempunyai pekerjaan, namun seminggu yang 
+lalu
+sedang sementara tidak bekerja.
+
+□ Untuk responden yang dari awal sudah diketahui sebagai pekerja bebas dan dalam seminggu 
+terakhir
+sedang tidak ada pekerjaan maka 8.1 (ABS_JOB) dapat diisikan dengan kode 2 (tidak termasuk
+sedang sementara tidak bekerja).
+
+Nomor 8.2 ABS_WHY
+
+Pastikan jawaban yang ditulis pada kode 13 (lainnya) bukan merupakan jawaban dari kode 1 sampai 12
+yang ditulis ulang dengan kalimat yang berbeda.
+
+
+Modul 9
+
+PEKERJAAN
+PERTANIAN DAN
+ORIENTASI PASAR (AGF)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+35
+
+
+PEKERJAAN PERTANIAN DAN ORIENTASI PASAR (AGF)
+
+Nomor 9.1.a sampai Nomor 9.1.h AGF_CHK (Bidang Pekerjaan dalam Seminggu Terakhir)
+
+□  Isian bidang pekerjaan pada pertanyaan 9.1 (AGF_CHK) mengacu pada bidang pekerjaan 
+yang
+tertangkap di pertanyaan sebelumnya (Modul 7 Bekerja atau Modul 8 Sementara Tidak Bekerja).
+Artinya:
+
+1.   Setiap bidang yang berkode Ya di 9.1.a harus sesuai dengan jenis pekerjaan/usaha yang pada
+minggu terakhir benar-benar dilakukan minimal 1 jam dan bila lebih dari 1 pekerjaan maka
+berdasarkan yang biasanya dengan jam kerja terbanyak.
+
+2. Tidak boleh ada bidang baru yang muncul di 9.1.a bila tidak tercatat di Modul 7/8. Contoh:
+Responden merupakan PNS dan petani padi, cabai, dan melihara ayam. Seminggu terakhir
+kedua pekerjaan tersebut aktif dilakukan minimal sejam dalam seminggu, maka isiannya:
+
+•  7.1 = 1 (PNS)     •  9.1.c = skip      •  9.2 = skip
+
+•  7.2 = skip       •  9.1.d = skip      •  9.3 = skip
+
+•  7.3 = skip       •  9.1.e = skip      •  9.4 = skip
+
+•  Modul 8 = skip    •  9.1.f = skip       •  Modul 10 = pekerjaan utama
+
+
+•  9.1.a = skip      •  9.1.g = skip
+
+•  9.1.b = skip      •  9.1.h = skip
+
+berdasarkan yang biasanya dengan jam
+kerja terbanyak (PNS)
+
+
+PEKERJAAN PERTANIAN DAN ORIENTASI PASAR (AGF)
+
+Nomor 9.1.a sampai Nomor 9.1.h AGF_CHK (Bidang Pekerjaan dalam Seminggu Terakhir)
+
+3.  Bidang yang tidak aktif dilakukan pada minggu terakhir harus diberi kode Tidak pada 9.1.a.
+Contoh: 2. Responden merupakan PNS dan petani padi, cabai, dan melihara ayam. Seminggu
+terakhir PNS nya sedang cuti dan hanya melakukan pekerjaan usaha taninya yang dilakukan
+minimal sejam dalam seminggu. Jam kerja pada usaha taninya paling banyak di pertanian padi
+yang mana hasilnya sebagian besar untuk dijual, maka isiannya:
+
+•  7.1 = 2 (PNSnya cuti)   •  9.1.c = 1 (ayam)   •  9.3 = 2 (padi)
+
+•  7.2 = 1 (usaha tani)    •  9.1.d = 2        •  9.4 = skip
+
+•  7.3 = skip           •  9.1.e =2        •  Modul 10 = pekerjaan utama
+
+
+•  Modul 8 = skip       •  9.1.f =2
+
+•  9.1.a = 1 (padi)       •  9.1.g = 2
+
+•  9.1.b = 1 (cabai)      •  9.1.h = 2
+
+berdasarkan yang biasanya dengan
+
+jam kerja terbanyak (PNS)
+
+□  Jika ART bekerja di lapangan usaha A. Pertanian, Kehutanan dan Perikanan (MJJ_KBLI di 
+rentang
+01111-03279) maka pekerjaan utama harus pada bidang pertanian (AGF_CHK_A s.d. AGF_CHK_G
+salah satunya berkode 1), begitu pula sebaliknya jika di luar rentang tersebut (MJJ_KBLI di rentang
+
+>=05100) maka pekerjaan utama harus pada bidang nonpertanian (AGF_CHK_H harus berkode 1).
+
+
+PEKERJAAN PERTANIAN DAN ORIENTASI PASAR (AGF)
+
+Nomor 9.2 AGF_ANY
+
+Pertanyaan ini hanya ditanyakan kepada responden yang sebelumnya mengaku tidak bekerja. Kegiatan
+
+yang dicatat pada 9.2 (AGF_ANY) harus memenuhi syarat minimal 1 jam dalam seminggu.
+
+Nomor 9.3 AGF_MKT
+
+Cek jika AGF_MKT = 3,4 DAN AGF_CHK_A = 2 → Pastikan kembali, sebelumnya mengaku
+bekerja/sementara tidak bekerja dan tidak bekerja di bidang pertanian tanaman pangan, namun sebagian
+besar       atau seluruh hasil pekerjaan digunakan untuk konsumsi rumah tangga.
+
+Nomor 9.4 AGF_HIR
+
+Jika Nomor 7.1 = 1 maka Nomor 9.4 harus berkode 1 (Cek jika tidak dipekerjakan oleh orang lain, 
+namun
+seminggu terakhir mengaku bekerja untuk memperoleh bayaran/upah/gaji yang dilakukan paling sedikit
+satu jam).
+
+
+CATATAN KHUSUS
+
+Catatan Khusus Modul 9 dan 10: Pekerja Usaha Pertanian dengan Banyak Komoditas
+
+Jika responden bekerja pada satu usaha pertanian yang mengusahakan lebih dari satu komoditas
+(misalnya padi, sayuran, dan ternak ayam), maka semua aktivitas tersebut dianggap satu
+pekerjaan/usaha selama masih berada dalam satu unit usaha pertanian yang sama.
+
+1.  Penentuan Komoditas Utama (untuk 9.3, 9.4, 10.2–10.4)
+
+Pemeriksa harus memastikan bahwa komoditas utama yang dicatat berasal dari komoditas yang
+menggunakan waktu terbanyak.
+
+•   Jika waktu bekerja relatif sama, pilih komoditas yang memberikan penghasilan terbesar.
+
+•  Komoditas utama inilah yang menjadi dasar untuk:
+
+o isian 9.3 (bidang pekerjaan utama pertanian)
+
+o isian 9.4 (komoditas utama)
+
+o isian 10.2–10.4 (uraian pekerjaan, komoditas usaha, dan bidang usaha → penentuan
+
+KBLI/KBJI)
+
+
+CATATAN KHUSUS
+
+Catatan Khusus Modul 9 dan 10: Pekerja Usaha Pertanian dengan Banyak Komoditas
+
+2.  Pencatatan Karakteristik Pekerjaan Utama (Modul 10 dan seterusnya)
+
+Walaupun komoditas utama ditentukan dari waktu terbanyak, seluruh karakteristik pekerjaan pada
+
+modul 10 dan modul berikutnya tetap merujuk pada keseluruhan usaha pertanian, termasuk:
+
+•  pengelolaan sayuran, cabai/tomat, dan
+
+•  pemeliharaan ternak ayam.
+
+Artinya: semua aktivitas pertanian dianggap satu kesatuan usaha, bukan pekerjaan terpisah.
+
+3. Pencatatan Jam Kerja (WKT_U dan WKT_MJJ)
+
+Untuk isian jam kerja di modul 10, yang dicatat adalah total jam kerja seluruh kegiatan di usaha
+pertanian, meliputi:
+
+•  waktu untuk padi,
+
+•  waktu untuk tanaman sayuran, dan
+
+•  waktu mengurus ayam.
+
+Jam kerja tidak dicatat terpisah—semua digabung sebagai jam kerja pekerjaan utama di usaha
+pertanian.
+
+
+CATATAN KHUSUS
+
+Contoh Pemeriksaan
+
+Aminah bekerja sebagai petani yang menanam padi, sayur/cabai/tomat, dan memelihara ayam. Semua
+hasil sebagian dijual, sebagian dikonsumsi. Waktu terbanyak digunakan untuk padi sehingga komoditas
+utama adalah padi.
+
+•  Komoditas utama: padi → digunakan untuk isian 9.3, 9.4, 10.2–10.4
+
+•  Pekerjaan dianggap satu usaha pertanian → 10.1 = kode "1" (hanya satu pekerjaan/usaha)
+
+•  Jam kerja: total jam untuk padi + sayur + ayam dicatat pada WKT_U dan WKT_MJJ
+
+Pencatatan berikutnya (status pekerjaan, penggunaan internet, upah/laba, dan lain-lain) mengacu pada
+keseluruhan usaha pertanian Aminah, bukan hanya komoditas padi.
+
+
+Modul 10
+
+PEKERJAAN UTAMA –
+
+KARAKTERISTIK (MJJ)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+□ Pemeriksa perlu memastikan bahwa responden yang diarahkan masuk ke Modul 10 benarbenar
+merupakan penduduk yang bekerja atau sedang memiliki pekerjaan/usaha aktif, bukan hanya memiliki
+rencana kerja atau usaha musiman yang sedang tidak berjalan, yakni:
+
+Responden masuk Modul 10 apabila:
+
+•  Sedang bekerja, atau
+
+•  Sementara tidak bekerja tetapi memiliki pekerjaan/usaha yang masih tetap ada (temporary
+
+absence), atau
+
+•  Melakukan kegiatan penjualan/produksi/layanan minimal 1 jam dalam seminggu terakhir, atau
+
+•  Sedang mencari pekerjaan tambahan atau memulai usaha dari pekerjaan utama yang sudah
+berjalan.
+
+43
+
+
+□ Pemeriksa harus memberi perhatian khusus pada 3 situasi berikut, yaitu responden tidak 
+masuk
+
+Modul 10 (skip) apabila:
+
+1.  Responden sudah diterima bekerja, namun belum mulai kerja saat pendataan → Contoh: Calon
+kasir, mulai bekerja minggu depan.   Termasuk kategori future starter. x Tidak masuk Modul 10,
+karena belum memiliki pekerjaan yang sudah mulai dijalankan, maka isiannya:
+
+•  7.1 = 2                 •  8.4 = skip        •  9.1.e = 2
+
+•  7.2 = 2                •  8.5 = skip        •  9.1.f = 2
+
+•  7.3 = 2                •  9.1.a = 2        •  9.1.g = 2
+
+•  8.1 = 1                •  9.1.b = 2        •  9.1.h = 1 (kasir)
+
+
+•  8.2 = 1 (menunggu untuk
+mulai bekerja)
+
+•  9.1.c = 2         •  9.2 = skip
+
+•  8.3 = skip              •  9.1.d = 2        •  9.3 = skip
+
+•  9.4 = skip
+
+•  Modul 10 = skip → future starter
+
+44
+
+
+2.  Responden yang mempunyai usaha namun sudah sedang tidak beroperasi lebih dari 3 bulan (misal:
+penjual kue hanya saat bulan Ramadhan). berarti tidak dianggap memiliki usaha berjalan. x Tidak
+masuk Modul 10, karena tidak memiliki kegiatan usaha aktif, maka isiannya:
+
+•  7.1 = 2                •  8.4 = skip        •  9.2.d = 2
+
+•  7.2 = 2                •  8.5 = skip        •  9.2.e = 2
+
+•  7.3 = 2                •  9.1 = skip        •  9.2.f = 2
+
+•  8.1 = 1                 •  9.2.a = 2        •  9.2.g = 2
+
+
+•  8.2 = 2 (sedang tidak
+musim)
+
+•  9.2.b = 2        •  9.2.h = 1
+
+•  8.3 = 2                •  9.2.c = 2        •  9.3 = skip
+
+•  9.4 = skip
+
+•  Modul 10 = skip → tidak bekerja
+
+45
+
+
+3.  Responden merupakan tukang bangunan yang diawal belum tertangkap sebagai pekerja bebas dan
+sedang tidak ada pekerjaan dalam seminggu terakhir misal karena tidak ada tawaran pekerjaan.
+
+x Tidak masuk Modul 10, karena tidak memiliki pekerjaan aktif yang sedang berlangsung, maka
+isiannya:
+
+•  7.1 = 2                •  8.4 = 2         •  9.1.e = 2
+
+•  7.2 = 2                •  8.5 = 2         •  9.1.f = 2
+
+•  7.3 = 2                •  9.1.a = 2        •  9.1.g = 2
+
+•  8.1 = 1                 •  9.1.b = 2         •  9.1.h = 1 (tukang bangunan)
+
+•  8.2 = 9 (jeda bekerja)     •  9.1.c = 2         •  9.2 = skip
+
+•  8.3 = skip              •  9.1.d = 2        •  9.3 = skip
+
+•  9.4 = skip
+
+•  Modul 10 = skip → tidak bekerja
+
+46
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.1 MJJ_MULT
+
+□ Pastikan apakah biasanya memiliki lebih dari satu pekerjaan/usaha.
+
+□ Memastikan ART yang sebenarnya bekerja sampingan tidak mengaku hanya satu, atau 
+sebaliknya.
+
+□ Cocokkan dengan aktivitas produktif di modul 9 (Kegiatan/Status Kerja).
+
+□ Anomali:
+
+•  ART jawab “punya lebih dari 1 pekerjaan” namun seluruh jam kerja nanti hanya satu pekerjaan.
+
+•  Jawab “1 pekerjaan”, namun pada Modul 24 banyak sumber pendapatan kerja, cek dengan
+
+pekerjaan ART lain juga.
+
+□ Punya dua pekerjaan biasanya pada: ojek online, guru les + guru sekolah, petani + buruh 
+bangunan.
+
+□ Cek konsistensi dengan Modul 9 → jika ada status bekerja ganda, harusnya 10.1 = “2. YA, LEBIH 
+DARI
+SATU PEKERJAAN/USAHA”.
+
+Nomor 10.2 s.d. Nomor 10.4 (MJJ_OCCTLE; MJJ_OCCTMD; MJJ_BIDANG) Deskripsi
+Pekerjaan
+
+□ Jika isian deskripsi masih meragukan atau kurang jelas, dapat mengonfirmasi kepada PPL. 
+Anomali
+
+jawaban: “Karyawan”, “serabutan”, “pegawai” → terlalu umum.
+
+47
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.2 s.d. Nomor 10.4 (MJJ_OCCTLE; MJJ_OCCTMD; MJJ_BIDANG) Deskripsi
+Pekerjaan
+
+□ Jika pegawai pemerintahan, pastikan lagi beri keterangan statusnya 
+pegawai/honorer/PPPK/PNS
+
+unrtuk memudahkan identifikasi konsistensi di pertanyaan selanjutnya.
+
+□  Jawaban Nomor 10.2 harus berupa deskripsi kegiatan, bukan jabatan umum. Kewajaran: Harus 
+ada
+kata kerja aktivitas: mengasuh, mengemas, mengajar, memperbaiki, berjualan.
+
+Contoh: x “pegawai pabrik” |   “mengoperasikan mesin pemotong plastik”
+
+Nomor 10.5 MJJ_EMPREL
+
+Konsistensi status pekerjaan:
+
+□ Cek status pekerjaan dengan deskripsi pada 10.2, 10.3, 10.4. Sebagai contoh jika 
+responden
+merupakan supir ojol maka pastikan status pekerjaan sebagai berusaha (kode 2).
+
+□ Untuk responden dengan status pekerjaan membantu anggota keluarga yang bekerja untuk orang
+lain 
+(kode 5), maka informasi terkait unit kerjanya akan mengikuti pekerjaan yang dibantu SELAIN di
+sektor pekerjaan Pemerintahan, Pendidikan (SD/SMP/SMA/Perguruan Tinggi), Kesehatan
+(Puskesmas/Rumah Sakit), dan BUMN/BUMD.
+
+□ Cek jika Pembantu rumah tangga/sopir/tukang kebun (DEM_REL=9 atau DEM_REL=10) maka 
+status
+
+pekerjaan harus berkode 1 sebagai pekerja.                                        ₄₈
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.6 MJJ_KBLI
+
+Cek MJJ_KBLI dengan AGF_CHK dan AGF_ANY (Kesesuaian KBLI dengan Bidang Pekerjaan)
+
+□ Jika MJJ_KBLI terisi 01111-03279 (Kategori A), maka minimal ada salah satu AGF_CHK Nomor 
+9.1.a
+
+sampai Nomor 9.1.d yang berkode 1.
+
+□ Jika hanya Nomor 9.1.e (AGF_CHK_E) saja yang berkode 1, maka MJJ_KBLI tidak boleh terisi 
+01111-
+03279 (Kategori A).
+
+□ Jika MJJ_KBLI terisi 01111-03279 (Kategori A), maka minimal ada salah satu AGF_ANY Nomor 
+9.2.a
+sampai Nomor 9.2.g yang berkode 1.
+
+□ Jika hanya Nomor 9.2.h (AGF_ANY_H) saja yang berkode 1, maka MJJ_KBLI tidak boleh terisi 
+01111-
+03279 (Kategori A).
+
+□ Konfirmasi ulang KBLI (MJJ_KBLI = 84111–84300). Pastikan benar bekerja di: 
+Kementerian/Lembaga
+Pemerintah, Pemda/OPD, Kantor kecamatan/kelurahan, Satuan pendidikan negeri, Puskesmas,
+RSUD,    atau Instansi pemerintah lainnya.
+
+Cek MJJ_KBLI dengan MIG_CTZ (Kesesuaian Lapus dengan Kewarganegaraan)
+
+□ MJJ_KBLI 84111–84300 (ART bekerja di lapangan usaha O. Administrasi Pemerintahan) dan 
+status
+pekerjaan Buruh/karyawan/Pegawai pastikan bukan kewarganegaraan WNA (MIG_CTZ kode 2).
+
+49
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.6 MJJ_KBLI
+
+Cek MJJ_KBLI dengan DEM_EDL (Kesesuaian Lapus dengan Pendidikan Tertinggi)
+
+□  Jika ART bekerja di lapangan usaha O. Adminstrasi Pemerintahan (MJJ_KBLI di rentang 
+84111-
+84300) dan jenis pekerjaan Pejabat Pembuat Peraturan Perundang-undangan (MJJ_KBJI=1111),
+Pejabat Tinggi Pemerintah (MJJ_KBJI=1112) atau hakim (MJJ_KBJI=2612) maka pendidikan tertinggi
+yang ditamatkan tidak boleh di bawah DIV/S1 (DEM_EDL SELAIN kode 01-07) → DEM_EDL minimal
+kode 08
+
+□ Jika ART bekerja di lapangan usaha perbankan, administrasi pemerintahan atau lembaga
+internasional (MJJ_KBLI kode 64110-64132, 84111-84234 atau 99000) maka pendidikan tertinggi
+yang ditamatkan tidak boleh Tidak/belum tamat SD (DEM_EDL selain kode 1) → DEM_EDL minimal
+kode 02.
+
+Cek MJJ_KBLI dengan MJJ_EMPREL (Kesesuaian Lapus dengan Status Pekerjaan)
+
+□  Jika ART bekerja di lapangan usaha O. Administrasi Pemerintahan (MJJ_KBLI di rentang 
+84111-
+84300) atau Pemerintah (MJJ_KBLI kode 59111, 59121, 59131, 60101, 60201, 63911, 78411-78419,
+
+85111, 85112, 85131, 85210, 85230, 85270, 85311, 85312, 85331, 85430, 86101, 86102, 86104, 87301,
+
+87901, 88101, 88991, 91011, 91021, 91023 maka status pekerjaan tidak boleh berusaha atau
+membantu dalam usaha keluarga (MJJ_EMPREL selain kode 2 atau 3) → Isian Nomor 10.5
+MJJ_EMPREL harus berkode 1.
+
+50
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.6 MJJ_KBLI
+
+□ Jika ART bekerja di lapangan usaha O. Administrasi Pemerintahan (MJJ_KBLI di rentang 
+84111-
+84300) maka status pekerjaan tidak boleh Berusaha atau Membantu dalam usaha keluarga
+(MJJ_EMPREL selain kode 2 atau 3) → Isian Nomor 10.5 MJJ_EMPREL harus berkode 1.
+
+□ Jika ART bekerja dengan status pekerjaan "membantu anggota keluarga yang bekerja untuk 
+orang
+lain" (MJJ_EMPREL kode 5) maka bidang pekerjaan tidak boleh di sektor pekerjaan Pemerintahan,
+Pendidikan (SD/SMP/SMA/Perguruan Tinggi), Kesehatan (Puskesmas/Rumah Sakit), dan
+BUMN/BUMD.
+
+Nomor 10.7 MJJ_KBJI
+
+Cek MJJ_KBJI dengan DEM_EDL (Kesesuaian Jabatan dengan Pendidikan Tertinggi)
+
+□ Jika jenis jabatan adalah:
+
+✓ Perwira TNI/POLRI (0111, 0112, 0113, 0114, 0115)
+
+✓ Pejabat Tinggi Pemerintah (1112)
+
+✓ Tenaga profesional (kode 2211, 2212, 2250, 2261, 2262, 2310, 2330, 2341, 2411, 2611, 
+2631,
+
+2632, 2634)
+
+maka pendidikan tertinggi yang ditamatkan minimal DIV (DEM_EDL berkode 08-12).
+
+51
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.7 MJJ_KBJI
+
+□ Jika ART bekerja dengan jenis pekerjaan Bintara atau Tamtama TNI/POLRI (MJJ_KBJI kode 
+211-315)
+
+maka pendidikan tertinggi yang ditamatkan tidak boleh SD kebawah (DEM_EDL SELAIN kode 1 atau 2)
+
+→ DEM_EDL minimal SMP sederajat kode 03.
+
+□  Jika ART bekerja dengan jenis pekerjaan golongan pokok manajer (MJJ_KBJI kode 1111, 1112, 
+2111-
+2356, 2411-2643) maka pendidikan tertinggi yang ditamatkan tidak boleh dibawah SMA (DEM_EDL
+selain kode 1, 2 atau 3) → DEM_EDL minimal SMA sederajat kode 04.
+
+□ Jika ART bekerja dengan jenis pekerjaan golongan pokok manajer (MJJ_KBJI kode 11131431) 
+maka
+pendidikan tertinggi yang ditamatkan tidak boleh Tidak/belum tamat SD (DEM_EDL selain kode 1) →
+DEM_EDL minimal SD sederajat kode 02.
+
+□ Jika ART bekerja dengan jenis pekerjaan Perwira TNI/POLRI (MJJ_KBJI kode 111-115) maka
+pendidikan tertinggi yang ditamatkan tidak boleh SMP kebawah (DEM_EDL selain kode 1,2, atau 3) →
+DEM_EDL minimal SMA sederajat kode 04.
+
+□ Jika ART bekerja dengan jenis pekerjaan Praktisi Dokter Umum, Praktisi Dokter Spesialis, 
+Dokter
+Hewan, Dokter Gigi, Apoteker, Dosen Universitas Dan Pendidikan Tinggi, Guru Pendidikan Menengah,
+Guru Sekolah Dasar, Akuntan, Pengacara, Ahli Ekonomi, Ahli Sosiologi, Antropologi Dan Profesional
+YBDI, atau Psikolog (MJJ_KBJI kode 2211, 2212, 2250, 2261, 2262, 2310, 2330, 2341, 2411, 2611,
+
+2631, 2632 atau 2634) maka pendidikan tertinggi yang ditamatkan tidak boleh dibawah DIV/S1
+
+(DEM_EDL kode 1-7) → DEM_EDL minimal DIV/S1 kode 08.                                ₅₂
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.7 MJJ_KBJI
+
+□  Jika ART bekerja dengan jenis pekerjaan Pengawas Bea Cukai dan Perbatasan, Petugas Pajak 
+dan
+Retribusi Pemerintah, Pegawai Pemerintah Bidang Jaminan Sosial, Pegawai Pemerintah Bidang
+Perijinan, Profesional Pemerintahan YTDL, Petugas Pemadam Kebakaran, Penjaga Lembaga
+Pemasyarakatan, Masinis Mesin Lokomotif (MJJ_KBJI kode 3351, 3352, 3353, 3354, 3359, 5411,
+5413 atau 8311) maka pendidikan tertinggi yang ditamatkan bukan SMP kebawah (DEM_EDL selain
+kode 1-3) atau minimal SMA.
+
+Cek MJJ_KBJI dengan MJJ_KBLI (Kesesuaian Jabatan dengan Lapangan Usahanya)
+
+□ Jika MJJ_KBJI terisi kode 6111-6340 dan 9211-9216, maka Nomor 10.6 MJJ_KBLI harus terisi 
+01111-
+
+03279 (Kategori A).
+
+□ Jika MJJ_KBJI terisi kode 3351, 3352, 3353, dan 3354, maka Nomor 10.6 MJJ_KBLI harus 
+terisi
+
+84111-84300 (Kategori O).
+
+□  Jika MJJ_KBJI jenis pekerjaan TNI/POLRI (kode 0111-0315), maka Nomor 10.6 MJJ_KBLI harus 
+terisi
+kode 84221-84234.
+
+□ Jika ART bekerja dengan jenis pekerjaan Guru Pendidikan Menengah (MJJ_KBJI kode 2330) 
+maka
+lapangan usaha harus Pendidikan SMP/Madrasah Tsanawiyah, SMU/Madrasah Aliyah, SMK/MA baik
+dari Pemerintah/Swasta, atau Satuan Pendidikan Kerjasama Menengah Atas/Kejuruan/Keagamaan
+Menengah (MJJ_KBLI harus berkode 85112, 85122,85210, 85220, 85230, 85240, 85251, 85252,
+
+atau 85270).                                                             53
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.7 MJJ_KBJI
+
+□ Jika ART bekerja dengan jenis pekerjaan Pengajar Pendidikan Kejuruan (MJJ_KBJI kode 2320) 
+maka
+lapangan usaha harus Pendidikan Menengah Kejuruan atau Pendidikan Tinggi Program Akademik/Non
+Akademik Pemerintah/Swasta (MJJ_KBLI berkode 85230, 85240, 85311, 85312, 85321, atau 85321).
+
+□ Jika ART bekerja dengan jenis pekerjaan Hakim (MJJ_KBJI kode 2612) maka lapangan usaha 
+harus
+Lembaga Peradilan (MJJ_KBLI harus berkode 84233).
+
+□  Jika ART bekerja dengan jenis pekerjaan Manajer Produksi Pertanian dan Kehutanan, Manajer 
+Produksi
+Penangkapan dan Budidaya Ikan, Teknisi Pertanian, Teknisi Kehutanan, Pekerja Terampil Pertanian, 
+atau
+Kehutanan dan Perikanan atau Buruh Pertanian (MJJ_KBJI kode 1311, 1312, 3142, 3143, 6111-6340 atau
+9211-9216) maka lapangan usaha harus A. Pertanian, Kehutanan dan Perikanan (MJJ_KBLI pada
+rentang 1111-3279).
+
+□  Jika ART bekerja dengan jenis pekerjaan TNI/POLRI (MJJ_KBJI kode 111-315) maka lapangan 
+usaha
+Lembaga Pertahanan dan Angkatan Bersenjata, Angkatan Darat, Angkatan Udara, Angkatan Laut,
+Kepolisian atau Pertahanan Sipil (MJJ_KBLI pada rentang 84221-84233).
+
+□ Jika ART bekerja dengan jenis pekerjaan Pengawas Bea Cukai dan Perbatasan, Petugas Pajak 
+dan
+Retribusi Pemerintah, Pegawai Pemerintah Bidang Jaminan Sosial, Pegawai Pemerintah Bidang Perijinan,
+Profesional Pemerintahan YTDL, Petugas Pemadam Kebakaran, Penjaga Lembaga Pemasyarakatan,
+Masinis  Mesin Lokomotif (MJJ_KBJI kode 3351, 3352, 3353, 3354, 3359, 5411, 5413 atau 8311) maka
+
+lapangan usaha harus O. Adminstrasi Pemerintahan (MJJ_KBLI pada rentang 84111-84300).   ₅₄
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.7 MJJ_KBJI
+
+Cek MJJ_KBJI dengan MJJ_EMPREL (Kesesuaian Jabatan dengan Status Pekerjaan)
+
+□ Jika ART bekerja dengan status pekerjaan "membantu anggota keluarga yang bekerja untuk orang 
+lain"
+
+(MJJ_EMPREL kode 5) maka jenis pekerjaan tidak boleh berada di Golongan 0-4.
+
+□  Jika ART bekerja dengan jenis pekerjaan Dosen/guru, Pegawai/Juru (MJJ_KBJI kode 2310, 2320, 
+2330,
+2341, 2612, 3152, 3153, 3154, 3118, 3155, 3315, 3323, 3351, 3352, 3353, 3359, 4131, 4211, 4213, 
+4223,
+
+4224, 4311-4419, 5120, 5411, 5413, 5414, 8311, 8312) maka status pekerjaan tidak boleh Berusaha atau
+Membantu dalam usaha keluarga (MJJ_EMPREL selain kode 2 atau 3).
+
+Cek MJJ_KBJI dengan DEM_REL (Kesesuaian Jabatan dengan Hubungan dengan KRT)
+
+□ Jika hubungan dengan Kepala Rumah Tangga kode 10 (sopir/tukang kebun) maka jenis pekerjaan 
+harus
+berhubungan (MJJ_KBJI harus berkode 8321,8322,8331,8341,92119216,9613,9629).
+
+□ Jika hubungan dengan Kepala Rumah Tangga kode 9 (pembantu rumah tangga) maka jenis 
+pekerjaan
+harus berhubungan (MJJ_KBJI berkode 5120, 5131, 5151, 5152, 5153, 5162, 5311, 5321, 5322, 5414, 
+9111,
+
+9112, 9121, 9122, 9123, 9129, 9411, 9412, 9613, 9629).
+
+55
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.7 MJJ_KBJI
+
+Cek MJJ_KBJI dengan DEM_AGE (Kesesuaian Jabatan dengan Umur)
+
+□ Cek jika ART bekerja dengan jenis pekerjaan Bintara atau Tamtama TNI/POLRI (MJJ_KBJI kode 
+211-315)
+
+tetapi umur kurang dari 16 tahun (DEM_AGE terisi 0-15 tahun) → seharusnya minimal 16 tahun.
+
+□ Cek jika ART bekerja dengan jenis pekerjaan golongan Manajer, Profesional atau Teknisi dan 
+Asisten
+Profesional (MJJ_KBJI kode 1111-1431, 2111-2356, 2411-2643 atau 31113413) tetapi umur kurang dari 15
+tahun (DEM_AGE terisi 0-14 tahun) → seharusnya minimal 15 tahun.
+
+□ Cek jika ART bekerja dengan jenis pekerjaan Perwira TNI/POLRI (MJJ_KBJI kode 111115) tetapi 
+umur
+
+kurang dari 18 tahun (DEM_AGE terisi 0-17 tahun) → seharusnya minimal 18 tahun.
+
+Nomor 10.8 MJJ_CFWCHK dan Nomor 10.9 MJJ_CFWINC
+
+□ Responden pekerja keluarga (dengan umur relatif muda) → mengaku mengambil semua keputusan 
+sendiri,
+
+cek kembali, padahal biasanya pemilik usaha yang memutuskan.
+
+□ Cek kembali apabila keputusan dibuat oleh “orang lain saja” tetapi usaha kecil keluarga yang 
+sifatnya
+
+domestik (toko rumahan, warung, produksi rumahan).
+
+□ Cek dengan 10.2 deskripsi pekerjaan → Jika responden tidak memiliki peran pengelolaan, wajar 
+jika
+
+keputusan oleh keluarga lain atau orang lain → Jika responden berperan dalam pengelolaan, wajar 
+jika
+
+memutuskan sebagian pendapatan.                                            56
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.10 MJJ_HIRES
+
+Cek kembali jika pekerjaan usaha rumah tangga mikro kecil (warung kecil, ojek, pedagang
+
+keliling) mengaku mempekerjakan “buruh tetap”.
+
+Nomor 10.11 MJJ_JMLBRH
+
+□  Harus ≥ 1 jika menjawab mempekerjakan pekerja tetap.
+
+□ Jumlah buruh tetap harus sesuai skala usaha. Jumlah sangat besar tidak wajar untuk usaha mikro 
+(misal
+pedagang cilok dengan 1 gerobak keliling punya 20 pegawai tetap).
+
+Nomor 10.12 MJJ_PTT
+
+Jika 10.12 berkode 2 atau 3, cek kembali dengan isian ART lain apakah ada yang MJJ_EMPREL berstatus 
+3.
+Membantu dalam usaha keluarga atau rumah tangga.
+
+Nomor 10.13 MJJ_JPTT
+
+□  Nilai harus ≥ 1 jika memilih opsi yang menyatakan ada pekerja tidak tetap.
+
+□ Jumlah sangat besar pada usaha perorangan → tidak wajar.
+
+57
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.14 MJJ_REM_T
+
+□ Pastikan jawaban yang ditulis pada Nomor 10.14.i (lainnya) bukan merupakan salah satu jawaban 
+dari
+
+Nomor 10.14.a sampai Nomor 10.14.h yang ditulis ulang dengan kalimat yang berbeda.
+
+□  Cek kembali jika Status pekerjaan sebagai magang/praktik kerja dibayar (MJJ_EMPREL=4) tetapi 
+bentuk
+
+pembayaran/pengupahan terisi Tidak dibayar (MJJ_REM_TJ=1) → tidak wajar, konfirmasi kembali.
+
+□ Buruh/karyawan biasanya menerima upah/gaji uang.
+
+□ Pekerja bebas/kontrak → lebih mungkin menerima berdasarkan hasil/komisi.
+
+□ Petani/pelaku usaha → mungkin menerima dalam bentuk barang.
+
+□  PNS/guru/karyawan menerima “komisi”, “borongan”, atau “barang” → konfirmasi kembali.
+
+□  Semua opsi “Tidak” tetapi orang tersebut bekerja — harusnya jatuh ke “tidak dibayar” (jika benar 
+sukarela).
+
+□ 10.14J – Tidak dibayar (MJJ_REM_TJ) = ya → Hanya wajar untuk pekerja keluarga atau pekerja 
+sukarela.
+
+□ Cek kembali apabila Responden memilih semua bentuk pembayaran sekaligus.
+
+Nomor 10.15.a MJJ_P_UPH Periode Pembayaran/Pengupahan
+
+□  Pastikan jawaban yang ditulis pada kode 5 bukan merupakan jawaban dari kode 1 sampai 4 yang 
+ditulis
+ulang dengan kalimat yang berbeda.
+
+□ Untuk pekerjaan yang sudah terindikasi sebagai pekerja bebas, isian 10.15.A adalah berkode 
+3
+
+58
+
+(harian).
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.15.a MJJ_P_UPH Periode Pembayaran/Pengupahan
+
+□  Anomali: ART bekerja di lapangan usaha O. Administrasi Pemerintahan (MJJ_KBLI di rentang 
+84111-
+84300) dan status pekerjaan Buruh/karyawan/Pegawai (MJJ_EMPREL kode 4) tetapi periode
+pembayaran/pengupahan selain bulanan (MJJ_P_UPH selain kode 1) → Status pekerjaan
+buruh/karyawan/pegawai           → Pegawai pemerintahan (PNS, PPPK, Honorer/Non-ASN) secara standar
+dibayar           bulanan. Biasanya tidak ada sistem pembayaran mingguan/harian/jam untuk pegawai 
+sektor
+pemerintahan.
+
+□ Buruh bangunan/ Pegawai toko UMKM → biasanya harian / mingguan. Tidak mungkin “per jam” 
+untuk
+
+pekerjaan yang umumnya harian.
+
+□  Ojek/pedagang → biasanya harian atau per pekerjaan. Tidak mungkin “per jam” untuk pekerjaan 
+yang
+
+umumnya harian.
+
+□ Guru les, instruktur, freelancing → per jam / per hari.
+
+Nomor 10.15.b MJJ_C_UPH Cara Pembayaran/Pengupahan
+
+□ Cek PNS/pegawai formal → banyak yang via transfer.
+
+□ Cek Pekerja informal tradisional → lebih banyak tunai.
+
+59
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.16 MJJ_UPAH
+
+□ Cek kembali jika Status pekerjaan sebagai pekerja (MJJ_EMPREL=1) tetapi upah/gaji
+
+(MJJ_UPAH_U+MJJ_UPAH_B) kurang dari 100.000.
+
+□ Upah pokok tidak boleh nol jika bentuk pembayaran utamanya “gaji uang”.
+
+□ Jika pendapatan tidak rutin jauh berkali-kali lipat melebihi upah pokok → perlu 
+probing.
+
+□ Cek jika Petugas informal (buruh harian) mengisi THR besar/bonus besar.
+
+Nomor 10.16.a MJJ_UPAH Gaji/upah pokok dan tunjangan rutin
+
+□ Periksa kewajaran nilai gaji/upah bersih yang diterima selama sebulan yang lalu baik berupa uang 
+atau
+barang.
+
+□ Jika ART bekerja di KBLI 84111–84300 (Administrasi Pemerintahan), maka: menerima gaji dalam 
+bentuk
+uang, baik tunai maupun transfer.
+
+□ Pengecekan kewajaran isian nilai upah dengan deskripsi pekerjaan, misal ASN, PNS, TNI/POLRI 
+tidak
+
+memasukan nominal tunjangan kinerja pada 10.16.a.
+
+□ Jika seorang ASN/PNS/TNI/Polri [Jika 10.2 (MJJ_OCCTLE) atau 10.3 (MJJ_OCCMTD) atau
+MJJ_BIDANG (10.4) memuat kata "ASN" atau "PNS" atau "Pegawai Negeri" atau "TNI" atau "Polisi" atau
+"Polri"], pastikan bahwa upahnya tidak terisi kurang dari 4.000.000 dan pastikan juga tunjangan
+
+kinerja/sertifikasi/tunjangan rutin per bulan sudah diperhitungkan di 10.16.A.             60
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.16.b MJJ_PLUS Gaji/upah pokok dan tunjangan lainnya
+
+□ Periksa kewajaran nilai pendapatan tidak rutin yang diterima selama sebulan terakhir baik berupa 
+uang
+
+atau barang.
+
+□ Pengecekan kewajaran isian nilai upah lainnya dengan deskripsi pekerjaan, misal ASN, PNS, 
+TNI/POLRI
+tapi nilai nol pada 10.16.b.
+
+□ Jika seorang ASN/PNS/TNI/Polri [10.2 (MJJ_OCCTLE) atau 10.3 (MJJ_OCCMTD) atau 
+MJJ_BIDANG
+
+(10.4) memuat kata "ASN" atau "PNS" atau "Pegawai Negeri" atau "TNI” atau "Polisi" atau "Polri"]:
+
+•  Cek jika Upah/Tunjangan lainnya 10.16.A (MJJ_PLUS) terisi nol (0), pastikan bahwa pendapatan lain
+seperti uang lembur, uang makan, THR dan gaji 13 yang sudah dibagi 12 bulan, serta tunjangan
+lainnya sudah diperhitungkan di 10.16.B.
+
+•  Cek jika Upah/Tunjangan lainnya 10.16.A (MJJ_PLUS) terisi lebih besar atau sama dengan
+Rp2.000.000, pastikan bahwa tunjangan kinerja/sertifikasi/ tunjangan rutin per bulan terkait
+pekerjaan dimasukkan/diperhitungkan di 10.16.A (MJJ_UPAH).
+
+Nomor 10.17 MJJ_LABA
+
+□ Periksa kewajaran nilai keuntungan/pendapatan bersih yang diterima selama sebulan terakhir 
+baik
+berupa uang atau barang.
+
+□ Jawaban harus berupa pendapatan bersih, bukan omzet. Jika responden mengaku tahu 
+detail
+
+usaha (10.8 = 1/2), wajar jika tahu laba atau bisa memperkirakan dari omzet & biaya.          ⁶¹
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.17 MJJ_LABA
+
+□ Laba wajarnya tidak negatif (pastikan kembali bila masih mengalami kerugian). Laba nol mungkin, 
+tetapi
+
+cek apakah usaha benar-benar tidak menghasilkan.
+
+□ Jika usaha kecil (warung kecil, jasa rumahan) → laba biasanya realistis (nominal kecil sampai 
+menengah).
+
+Nomor 10.18 MJJ_TI
+
+□ Jika Nomor 10.7 MJJ_KBJI terisi kode 3511, 3512, 3513, 3514, 3521, 3522 dan Nomor 10.18.a 
+sampai
+
+10.18.d seluruhnya berkode 3, maka pastikan kembali kebenaran isiannya.
+
+□ Petani/nelayan/buruh kasar mungkin tidak memakai komputer tetapi bisa memakai HP untuk 
+komunikasi.
+
+□  Cek kembali jika → Pekerjaan online shop, driver ojol, atau admin toko → tidak wajar mengisi 
+“tidak
+
+menggunakan internet” → sangat wajar menggunakan HP, internet, media sosial.
+
+□  Pekerjaan kantor tetapi menjawab tidak pernah menggunakan komputer/HP → perlu konfirmasi → 
+wajar
+
+menggunakan komputer & internet (A, B, D).
+
+□ Responden yang sudah memakai teknologi (6.2) seharusnya konsisten, minimal ada YA pada salah 
+satu
+10.18.
+
+62
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.19.a sampai Nomor 10.19.i MJJ_INET
+
+□  Jika Nomor 10.18.d = 1, maka Nomor 10.19.a sampai Nomor 10.19.i harus ada yang berkode = 
+1.
+
+□ Promosi (10.19.b) dan Penjualan barang/jasa (10.19.d & e): cek kembali kewajaran untuk 
+pedagang
+
+online/UMKM/pekerja kreatif/marketplace.
+
+□ Jika Nomor 10.18.d = 2, maka Nomor 10.19.a sampai Nomor 10.19.i harus ada yang berkode = 
+2.
+
+□ Pastikan jawaban yang ditulis pada 10.19.i. bukan merupakan salah satu jawaban dari 10.19.a. 
+sampai
+
+10.19.h. yang ditulis ulang dengan kalimat yang berbeda.
+
+Nomor 10.20 WKT_U Hari kerja dan jam kerja per minggu
+
+□ Periksa kewajaran jumlah hari kerja dan jumlah jam kerja dalam seminggu.
+
+□ Hari kerja yang dilakukan pada seminggu terakhir sebelum pendataan, bukan yang 
+biasanya.
+
+□ Pastikan jam kerja yang diinput merupakan jam kerja sesuai harinya pada 7 hari 
+terakhir.
+
+□ Jika sementara tidak bekerja (ABS_JOB=1), maka jumlah hari kerja dan jam kerja terisi 
+nol.
+
+□  Jika seminggu terakhir bekerja dan hanya memiliki 1 pekerjaan, maka jumlah hari kerja tidak 
+boleh terisi
+nol dan jumlah jam kerja minimal 1 jam.
+
+63
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.20 WKT_U Hari kerja dan jam kerja per minggu
+
+□  Pastikan jumlah maksimal jam kerja sesuai dengan jumlah hari kerja (pertimbangkan waktu 
+istirahat juga).
+Jam kerja harus proporsional dengan hari kerja. Jika hari kerja besar tetapi jamnya terlalu kecil 
+(misal 7
+hari tapi hanya 1 jam total), perlu ditanyakan lagi. Pola sebaliknya juga diperiksa: Jam kerja 
+besar tetapi
+hari kerja sedikit → mungkin tidak wajar.
+
+□ Jika jam kerja kurang dari 5 jam per minggu → cek kembali jam kerja yang diisi apakah merupakan 
+total
+
+jam kerja dalam seminggu.
+
+□ Pedagang keliling, petani, tukang → jam kerja lebih panjang/bervariasi.
+
+□ Lembur harus masuk total jam.
+
+□ Pekerja formal → biasanya jam kerja 35–48 jam/minggu.
+
+□ Jam kerja sangat ekstrem untuk pekerjaan tidak mungkin (misal: buruh pabrik bekerja 20 jam/hari) 
+→ Jam
+
+kerja > 112 jam/minggu (maksimum realistis 16 jam × 7 hari).
+
+Nomor 10.21 WKT_MJJ Jam kerja biasanya per minggu
+
+□  Pastikan isian jumlah jam kerja biasanya dalam seminggu minimal 1 jam.
+
+□ Cek jam kerja biasanya bukan sekedar penjumlahan dari hari kerja dengan jam kerja (khususnya 
+untuk
+
+pekerja yang seminggu terakhir memiliki jam kerja lebih dari 40 jam seminggu sesuaikan dengan jenis
+
+pekerjaannya).                                                           64
+
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+Nomor 10.21 WKT_MJJ Jam kerja biasanya per minggu
+
+□ Jam kerja biasanya tidak mungkin 0 jika seseorang memiliki pekerjaan.
+
+□ Nilai terlalu ekstrem (misal 100 jam/minggu) tidak wajar.
+
+□  Jam kerja biasanya harus masuk akal dibanding jam kerja minggu lalu: Jika minggu lalu bekerja 
+sangat
+sedikit (misal 1 jam) tetapi biasanya 60 jam → cek kewajaran. Jika minggu lalu bekerja 40 jam tetapi
+biasanya hanya 1 jam → cek kewajaran.
+
+□ WKT_MJJ tidak boleh sangat jauh dari WKT_UB kecuali responden baru memulai/mengurangi
+
+pekerjaannya karena hal tertentu → pastikan ada catatan.
+
+□ Jam kerja biasanya seharusnya konsisten dengan 10.20 kecuali minggu terakhir ada kejadian 
+khusus
+(sakit, libur, lembur besar).
+
+□ Pekerja formal memiliki jam kerja stabil (umumnya 35–48 jam/minggu).
+
+□ Pekerja tidak tetap/jasa informal → jam kerja bervariasi, tapi masih masuk akal.
+
+65
+
+
+Modul 11
+
+PEKERJAAN UTAMA –
+
+TEMPAT KERJA (MJU)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+66
+
+
+PEKERJAAN UTAMA – TEMPAT KERJA (MJU)
+
+Nomor 11.1 MJU_INS
+
+□ Jenis instansi harus sesuai dengan jenis pekerjaan. Contoh kewajaran:
+
+•  ASN/guru/perawat → wajar kode 1 (Pemerintah)
+
+•  Karyawan toko, pabrik → wajar kode 5
+
+•  Petani, nelayan → wajar kode 6
+
+•  Pedagang kecil, UMKM rumah tangga → wajar kode 7
+
+•  ART, tukang kebun, babysitter → wajar kode 9
+
+□ Jika ART bekerja di lapangan usaha O. Administrasi Pemerintahan (MJJ_KBLI di rentang 
+84111-
+
+84300) atau Pemerintah (MJJ_KBLI kode 59111, 59121, 59131, 60101, 60201, 63911, 78411-78419,
+
+85111, 85112, 85131, 85210, 85230, 85270, 85311, 85312, 85331, 85430, 86101, 86102, 86104, 87301,
+
+87901, 88101, 88991, 91011, 91021, 91023 maka instansi/lembaga/institusi tempat kerja/usaha harus
+pemerintah (MJU_INS kode 1).
+
+□ Jika ART bekerja dengan jenis pekerjaan Pengawas Bea Cukai dan Perbatasan, Petugas Pajak 
+dan
+Retribusi Pemerintah, Pegawai Pemerintah Bidang Jaminan Sosial, Pegawai Pemerintah Bidang
+Perijinan, Profesional Pemerintahan YTDL, Petugas Pemadam Kebakaran, Penjaga Lembaga
+Pemasyarakatan, Masinis Mesin Lokomotif (MJJ_KBJI kode 3351, 3352, 3353, 3354, 3359, 5411,
+5413 atau 8311) maka instansi/lembaga/institusi tempat kerja/usaha harus pemerintah (MJU_INS
+
+berkode 1).                                                               ₆₇
+
+
+PEKERJAAN UTAMA – TEMPAT KERJA (MJU)
+
+Nomor 11.1 MJU_INS
+
+□ Jika pembantu/sopir/tukang kebun, maka jenis instansi tempat kerja seharusnya rumah 
+tangga
+
+(MJU_INS berkode 9).
+
+□ Bila pekerjaan bersifat informal (pedagang keliling, tukang parkir, tukang bakso), tidak wajar 
+jika
+MJU_INS = 1–3.
+
+□  Cek lagi hal yang tidak wajar: Pekerjaan yang jelas dengan nama perusahaan swasta, tetapi 
+dipilih
+kode pemerintah. ART rumah tangga memilih kode perusahaan. Usaha perorangan tapi memilih
+PT/BUMN.
+
+□ Jika Nomor 10.5 MJJ_EMPREL= 2, 3, atau 5 maka Instansi/lembaga/institusi tempat kerja tidak 
+boleh
+terisi opsi pemerintah/negeri, BUMD/BUMN, Lembaga Internasional (MJU_INS=1, 2 atau 3) → wajar
+bila status pekerjaan pekerja atau magang/praktik kerja dibayar (MJJ_EMPREL=1 dan 4).
+
+Nomor 11.2 MJU_SIZ
+
+□  Cek konsistensi Instansi/lembaga/institusi tempat kerja adalah pemerintah/negeri, 
+BUMD/BUMN,
+Lembaga Internasional (MJU_INS = 1, 2, atau 3) → tidak wajar jika total orang yang bekerja ditempat
+kerja hanya 1 orang (Nomor 11.2 MJU_SIZ tidak boleh berkode 1).
+
+68
+
+
+PEKERJAAN UTAMA – TEMPAT KERJA (MJU)
+
+Nomor 11.2 MJU_SIZ
+
+Yang dicek – kewajaran:
+
+□  Usaha perorangan → biasanya 1–2 atau 3–4.
+
+□  Toko kecil/warung → 1–4 atau sampai 5–9.
+
+□  Perusahaan/pabrik/kantor → bisa 10+, 50+.
+
+□  Lembaga pemerintah → hampir selalu > 10 orang.
+
+Konsistensi yang diperiksa:
+
+□ Jika MJU_INS = 6/7 (usaha perorangan), tidak wajar jika MJU_SIZ = 50+.
+
+□ PNS di sekolah besar memilih jumlah pekerja 1–2 → tidak wajar.
+
+□ Usaha rumahan kecil diberi jumlah pekerja 50 → tidak wajar.
+
+Nomor 11.3 MJU_PLC Tempat Kerja
+
+□ Jika Nomor 2.9 = 9 atau 10, maka Nomor 11.3 MJU_PLC berkode 3 → Pembantu rumah
+
+tangga/sopir/tukang kebun harus terisi kode 3 (bekerja di rumah majikan/pemberi kerja).
+
+□  Jika Nomor 11.1 = 1, maka isian Nomor 11.3 MJU_PLC tidak boleh kode 3 → Jenis instansi tempat 
+kerja
+
+adalah pemerintah maka tempat biasanya bekerja tidak boleh di rumah majikan/pemberi kerja.
+
+69
+
+
+PEKERJAAN UTAMA – TEMPAT KERJA (MJU)
+
+Nomor 11.3 MJU_PLC Tempat Kerja
+
+□ Perhatikan jika responden mempunyai pekerjaan dengan sifat berpindah-pindah dan mempunyai
+kantor 
+tetap/pangkalan/sejenisnya, tempat bekerjanya adalah lokasi kantor tetap/pangkalan/
+sejenisnya tersebut, misal driver ojek, kurir, sopir, dll.
+
+□  Pastikan jawaban yang ditulis pada kode 10 (lainnya) bukan merupakan jawaban dari kode 1 sampai 
+9
+yang ditulis ulang dengan kalimat yang berbeda.
+
+□  Jika responden bekerja di bidang pertanian maka isian 11.3 (MJU_PLC) tidak boleh terisi kode 01. 
+Di
+rumah sendiri. → Responden merupakan peternak sapi, karena di daerahnya rawan maling, maka
+kandang sapinya berada di dalam rumah. Untuk kondisi tersebut isian 11.3 = 04. di lokasi pertanian
+(mengacu pada kandang).
+
+□ Jika nomor urut ART sama dengan nomor urut ART Pemberi Informasi, maka pertanyaan ini tidak
+boleh 
+terisi TIDAK TAHU.
+
+Yang dicek – kewajaran Jenis lokasi harus cocok dengan jenis pekerjaan.
+
+□ Petani/nelayan → kode 04.
+
+□ Pedagang di pasar → kode 05 atau 06.
+
+□ Ojek online → 07 atau 08 tergantung pola kerja.
+
+□ ART → 03 (rumah majikan).                                                       70
+
+
+PEKERJAAN UTAMA – TEMPAT KERJA (MJU)
+
+Nomor 11.3 MJU_PLC Tempat Kerja
+
+□ Penjahit di rumah → 01.
+
+Konsistensi yang diperiksa:
+
+□ Bila jenis pekerjaan pertanian → tidak wajar bila lokasi kerja = 01 (rumah sendiri).
+
+□ Pekerjaan kantor (HRD, admin, teller bank) → tidak wajar jika lokasi = 07 (jalan 
+umum).
+
+□ Supir/kurir → harus punya lokasi pangkalan/ kantor/terminal dalam 05 atau 07/08.
+
+□ PNS → tidak mungkin bekerja di pasar tanpa bangunan.
+
+Red flag:
+
+□ Nelayan memilih “rumah sendiri”.
+
+□ Pedagang kaki lima memilih “sentra usaha dengan bangunan”.
+
+□ Ojek online memilih “rumah sendiri” sebagai tempat kerja.
+
+71
+
+
+PEKERJAAN UTAMA – TEMPAT KERJA (MJU)
+
+Nomor 11.4 MJU_KOMU dan Nomor 11.5 MJU_LOKASI
+
+Di 11.4 ditambahkan kode 5: Tidak relevan (sehari-hari tinggal di tempat lain tetapi menurut konsep
+kependudukan dianggap tinggal di rumah tangga ini) → Terdapat penambahan filter di 11.11 agar tidak
+ditanyakan untuk mereka yang menjawab 11.4= 4 atau 5, Hanya ditanyakan jika 11.4 = 1.
+
+Nomor 11.6 MJU_PROV dan Nomor 11.7 MJU_KAB
+
+Cek untuk kode provinsi dan kode kab wilayah kerja komuter bergantung pada relasi komuter dari
+kab/kota asal/tempat tinggal yang jarak tempuh dan waktu tempuhnya masih memungkinkan untuk
+pulang pergi dalam 1 hari bila 11.4 = 1.
+
+Nomor 11.8 MJU_NEG
+
+Cek untuk kode negara wilayah kerja komuter bergantung pada relasi komuter dari kab/kota
+asal/tempat tinggal yang jarak tempuh dan waktu tempuhnya masih memungkinkan untuk pulang pergi
+dalam   1 hari bila 11.4 = 1.
+
+Nomor 11.9 MJU_MODA
+
+□ Cek kewajaran jarak ke lokasi kegiatan, moda transportasi, dan waktu tempuh.
+
+□ Bila 11.11 (waktu tempuh) sangat lama (misal 120 menit), tapi moda = “jalan kaki” → tidak 
+wajar.
+
+72
+
+
+PEKERJAAN UTAMA – TEMPAT KERJA (MJU)
+
+Nomor 11.9 MJU_MODA
+
+□ Bedakan: Jika pengemudi ojek/taksi online berangkat dengan motor/mobil milik sendiri yang 
+dijadikan
+transportasi online maka MJU_MODA_A = YA atau MJU_MODA_B = YA. Jika pengemudi ojek/taksi
+online berangkat dengan motor/mobil milik orang lain yang dijadikan transportasi online maka
+MJU_MODA_F = YA lalu tuliskan keterangan yang sesuai.
+
+□ Bedakan: Jika pengemudi transportasi umum berangkat dengan kendaraan milik sendiri yang
+dijadikan 
+transportasi umum maka MJU_MODA_A = YA atau MJU_MODA_B = YA atau
+MJU_MODA_C  = YA. Jika pengemudi transportasi umum berangkat dengan kendaraan milik orang
+lain    yang dijadikan transportasi umum maka MJU_MODA_F = YA lalu tuliskan keterangan yang
+sesuai.
+
+Nomor 11.10 MJU_MODA_U
+
+Pastikan jawaban yang ditulis pada kode 6 (lainnya) bukan merupakan jawaban dari kode 1 sampai 5
+
+yang ditulis ulang dengan kalimat yang berbeda.
+
+Nomor 11.11 MJU_WKT
+
+Cek kembali jika waktu pulang jauh lebih lama/lebih cepat dari waktu pergi. Contoh: pergi 10 menit,
+
+pulang 200 menit → flag, perlu klarifikasi.
+
+73
+
+
+Modul 12
+
+PEKERJAAN UTAMA –
+
+MASA KERJA (MJT)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+PEKERJAAN UTAMA – MASA KERJA (MJT)
+
+Nomor 12.1 MJT_SYR Bulan & Tahun Mulai Bekerja
+
+Kewajaran umur saat mulai bekerja:
+
+□ Selisih tahun sekarang dikurangi tahun mulai bekerja harus lebih dari penghitungan umur dikurangi 
+5
+tahun (DEM_AGE > 2026 - MJT_SYR_Y + 5) → minimal mulai bekerja di usia 5 tahun.
+
+□ Usia mulai bekerja kurang dari 10 tahun → perlu dicek, terutama untuk pekerjaan 
+nonpertanian.
+
+□  Usia mulai bekerja 10-14 tahun → masih mungkin untuk pekerjaan:
+
+−  membantu usaha keluarga sangat sederhana,
+
+−  pertanian keluarga,
+
+−  pekerjaan informal yang sangat ringan.
+
+□ Usia mulai bekerja > 80 tahun (atau sangat tua sekali) → perlu pengecekan apakah benar 
+masih
+
+memulai pekerjaan baru.
+
+75
+
+
+PEKERJAAN UTAMA – MASA KERJA (MJT)
+
+Nomor 12.1 MJT_SYR Bulan & Tahun Mulai Bekerja
+
+Kewajaran bulan & tahun:
+
+□ Bulan & Tahun tidak boleh tidak tahu → harus ada perkiraan.
+
+□ Tahun jauh sebelum tahun lahir → tidak mungkin → Tahun tidak boleh lebih kecil dari tahun 
+lahir
+
+responden.
+
+□  Tahun tidak boleh lebih besar dari tahun survei berjalan (2026) → Bulan dan tahun mulai bekerja 
+tidak
+
+boleh melebihi Februari 2026.
+Kewajaran terkait jenis pekerjaan:
+
+□  PNS → tahun mulai harus sesuai tahun CPNS, bukan tahun PNS.
+
+□ Petani/pekebun hortikultura/tanaman pangan → walaupun ganti komoditas, dianggap masih 
+pekerjaan
+
+yang sama; jadi tahun mulai tidak boleh berubah-ubah.
+
+□  Karyawan perusahaan → tahun mulai bekerja biasanya sesuai masa percobaan/masa kontrak 
+pertama.
+
+76
+
+
+PEKERJAAN UTAMA – MASA KERJA (MJT)
+
+Nomor 12.1 MJT_SYR Bulan & Tahun Mulai Bekerja
+
+Konsistensi dengan variabel lain:
+
+□ Jika pernah melaporkan pengalaman kerja sebelumnya di Modul 23 (PKLN atau pengalaman 
+luar
+
+negeri) → tahun mulai bekerja harus masuk akal terhadap riwayat tersebut.
+
+Nomor 12.2 MJT_LAMA Lama Mencari Kerja / Mempersiapkan Usaha
+
+Konsistensi selang waktu:
+
+□ Lama mencari kerja/persiapan usaha tidak boleh lebih lama dari selang waktu antara: tanggal 
+mulai
+mencari kerja (perkiraan) hingga bulan mulai bekerja. Jika 12.1 = Maret 2025 → nilai 12.2 lebih 
+dari 14–15
+bulan masih harus dicek apakah logis.
+
+Kewajaran isi:
+
+□ Nilai boleh 0 bulan beri catatan jika: diterima kerja sangat cepat, dipanggil langsung, 
+meneruskan usaha
+keluarga, pindah posisi dalam satu perusahaan, atau lainnya.
+
+77
+
+
+PEKERJAAN UTAMA – MASA KERJA (MJT)
+
+Nomor 12.2 MJT_LAMA Lama Mencari Kerja / Mempersiapkan Usaha
+
+Konsistensi dengan usia:
+
+□ Jika usia responden 15 tahun dan mulai mencari kerja “36 bulan” → tidak wajar (karena berarti 
+mencari
+
+kerja sejak usia 12 tahun).
+
+□  Lama mencari pekerjaan ketika dibandingkan dengan umur mengindikasikan responden mulai 
+mencari
+
+pekerjaan saat umur < 5 tahun → tidak wajar.
+
+Nomor 12.3 MJT_UPAH Upah/gaji bersih pertama pada pekerjaan ini
+
+□ Tanyakan apakah PPL kesulitan mendapatkan jawaban ini dari responden karena reponden 
+kesulitan
+mengingat.
+
+Kewajaran nominal:
+
+□ Periksa kewajaran besarnya upah/gaji bersih pertama yang diterima per bulan → Tidak terlalu 
+tinggi
+untuk gaji awal pekerja baru. Misalnya: Gaji awal Rp 15 juta untuk pekerjaan entry-level perlu 
+dicek →
+Tidak terlalu rendah: gaji awal = Rp 0 atau Rp 10.000 tidak wajar, kecuali pekerja menerima barang
+
+sebagai upah.                                                             ⁷⁸
+
+
+PEKERJAAN UTAMA – MASA KERJA (MJT)
+
+Nomor 12.3 MJT_UPAH Upah/gaji bersih pertama pada pekerjaan ini
+
+Konsistensi dengan jenis pekerjaan (R.10.1 & R.10.4)
+
+□ Pekerja berupah di sektor formal → gaji awal biasanya sesuai UMR/UMK tahun terkait.
+
+□ Pekerja informal → gaji awal bisa lebih rendah, tetapi tetap harus masuk akal.
+
+Konsistensi dengan upah sekarang (R.10.16 / R.10.17)
+
+□  Cek lagi jika gaji pertama lebih tinggi dibanding gaji sekarang, karena umumnya gaji pertama 
+lebih
+rendah gaji sekarang (Gaji pertama biasanya ≤ gaji sekarang). Jika gaji pertama jauh lebih besar 
+dari
+gaji sekarang → perlu dicek apakah ada penurunan pendapatan.
+
+Konsistensi waktu (tahun mulai bekerja)
+
+□ Jika mulai bekerja tahun 2016 → gaji awal harus mengikuti kisaran upah waktu itu, bukan upah 
+masa
+
+kini.
+
+Kasus khusus yang perlu dicek
+
+□ CPNS → gaji pertama adalah gaji saat CPNS, bukan saat sudah PNS.
+
+□ Pekerja yang pindah dari part-time ke full-time → gaji pertama dalam pekerjaan utama yang 
+sekarang,
+
+bukan dari pekerjaan paruh waktu sebelumnya.
+
+79
+
+
+Modul 13
+
+PEKERJAAN UTAMA –
+
+PERJANJIAN KERJA (MJC)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+80
+
+
+Nomor 13.1 . Apakah (NAMA) memiliki perjanjian/ kontrak kerja?
+
+Periksa kewajaran:
+
+▪   Jawaban 1 (tertulis) → wajar untuk PNS, PPPK, karyawan perusahaan, outsourcing, BUMN,
+karyawan 
+tetap/kontrak.
+
+▪   Jawaban 2 (lisan) → wajar untuk asisten rumah tangga, pekerja informal, pekerja kecil 
+UMKM,
+
+pekerja rumah tangga.
+
+▪   Jawaban 3 (tidak ada perjanjian) → wajar pada pekerja bebas, pekerja lepas, buruh 
+musiman,
+sektor informal.
+
+▪  Jika pemberi informasi adalah responden yang bersangkutan, maka jawaban Nomor 13.1
+MJC_CONTRA tidak boleh berkode 97 (Tidak Tahu).
+
+▪    Jika Instansi/lembaga/institusi tempat kerja adalah pemerintah/negeri, BUMD/BUMN, 
+Lembaga
+Internasional (MJU_INS = 1, 2, atau 3) maka MJC_CONTRA tidak boleh tidak ada perjanjian atau
+tidak tahu.
+
+Cek inkonsistensi potensial:
+
+▪   PNS/PPPK → tidak wajar jika isi kode 2 atau 3 (harusnya punya SK).
+
+▪  Buruh pabrik/perusahaan formal → jarang sekali “tidak ada perjanjian” (kode 3).
+
+▪   Asisten Rumah Tangga → wajar kode 2 atau 3, jarang kode 1.
+
+81
+
+
+Nomor 13.2. Bagaimana periode waktu kontrak atau perjanjian kerja (NAMA)?
+
+▪  Jika responden merupakan pekerja tetap/permanen atau sampai pensiun (MJJ_CONOP =
+3), maka harus mempunyai kotrak/surat keputusan tertulis (MJC_CONTRA selain kode 1).
+
+▪  Jika 13.1 = 1 (tertulis) tapi 13.2 = 4 (belum ditentukan) → perlu dicek (kontrak tertulis 
+biasanya
+pasti punya durasi)
+
+Cek kewajaran jenis kontrak dengan pekerjaan:
+
+▪   Kode 1: jangka waktu tertentu → wajar untuk kontrak/PPPK/outsourcing/proyek.
+
+▪  Kode 2: sampai pekerjaan selesai → wajar untuk borongan/konstruksi/perangkat desa.
+
+▪  Kode 3: tetap/permanen → wajar untuk PNS, pegawai tetap, TNI/Polri.
+
+▪  Kode 4: belum ditentukan → wajar untuk pekerja bebas, ART, informal.
+
+▪  Kode 97 tidak tahu → Jika pemberi informasi adalah responden yang bersangkutan, maka
+jawaban Nomor ini tidak boleh berkode 97 (Tidak Tahu).
+
+82
+
+
+Nomor 13.3 Berapa lama lagi (NAMA) memperkirakan untuk terus bekerja
+pada pekerjaan ini?
+
+Kewajaran jawaban:
+
+▪   Kode 1–5 (durasi pendek ≤ 6 bulan) → wajar untuk pekerja musiman, kontrak pendek, pekerja 
+tidak
+tetap.
+
+▪   Kode 6 (≥ 6 bulan) → wajar untuk yang merasa aman dalam hubungan kerja.
+
+▪   Kode 7: “hingga pemberitahuan lebih lanjut” → wajar untuk pekerja tanpa perjanjian, 
+pekerja
+bebas, pekerja lisan.
+
+▪  Kode 97 hanya jika pemberi info bukan ART yang bersangkutan → Jika pemberi informasi 
+adalah
+responden yang bersangkutan, maka jawaban Nomor ini tidak boleh berkode 97 (Tidak Tahu).
+
+Konsistensi:
+
+▪   Jika 13.1 = 3 (tidak ada perjanjian) → kode 7 umumnya lebih wajar daripada 1–5.
+
+▪  Jika 13.2 = 3 (tetap) → 13.3 seharusnya ≥ 6 bulan atau kode 7.
+
+▪   Jika 13.2 = 1 (kontrak tertentu) → jika sisa kontrak masih panjang, tidak wajar jika 13.3 = 
+“harian”
+
+atau “kurang dari sebulan”.
+
+83
+
+
+Nomor 13.4. Berapa lama total kontrak atau perjanjian kerja (NAMA) saat ini?
+
+Cek kewajaran:
+
+▪   Kode 1 (harian) → pekerja harian lepas dengan perjanjian harian.
+
+▪  Kode 2–4 → wajar untuk kontrak pendek, proyek, borongan.
+
+▪   Kode 5–7 → wajar untuk pegawai formal yang dikontrak tahunan/multi-tahun.
+
+▪  Kode 8 (tidak ada durasi tertentu) → wajar untuk pekerja informal.
+
+Konsistensi:
+
+▪   Jika 13.2 = 1 (jangka waktu tertentu) → tidak wajar bila mengisi 8 (tidak ada 
+durasi).
+
+▪   Jika 13.2 = 3 (tetap/permanen) → seharusnya tidak ditanyakan; jika muncul, pastikan
+
+diisi 7 (dua tahun atau lebih).
+
+▪  Jika pegawai borongan → durasi biasanya 1–6 bulan.
+
+84
+
+
+
+Nomor 13.5. Dalam sebulan terakhir,
+apakah (NAMA) memiliki lebih dari
+satu majikan/pemberi kerja?
+
+▪    Untuk pekerjaan yang sudah terindikasi
+sebagai pekerja bebas/pekerja
+event/MC/freelance, isian 13.5 adalah
+berkode 1 (ya).
+
+▪   Jika responden bekeja di instansi
+pemerintah/negeri dan memiliki kontrak
+tertulis       yang bersifat tetap/permanen, isian
+
+13.5 tidak boleh berkode 2 TIDAK. (MJC_PKJ
+
+= 2 DAN MJU_INS = 1 DAN MJC_CONTRA = 1
+DAN MJC_CONOP = 3).
+
+Konsistensi:
+
+▪   Jika 13.2 = 3 (tetap/permanen) → umumnya
+jawab 2 (tidak punya lebih dari satu majikan).
+
+▪  Jika 13.3 = harian (kode 1) → wajar jika 13.5 =
+YA.
+
+Nomor 13.6. Apakah pekerjaan
+(NAMA) bersifat musiman?
+
+Kewajaran:
+
+▪  Kode 1 → wajar untuk:
+
+- pertanian, panen, tanam,
+
+- penjual lebaran/ramadhan,
+
+- pekerjaan pariwisata musim liburan,
+
+- buruh konstruksi jangka pendek.
+
+▪   Kode 2 → wajar untuk pegawai kantor, tetap,
+toko, pabrik.
+
+Konsistensi:
+
+▪   Bila kontrak ≤ 3 bulan (13.4 = 1–4) → musiman
+lebih mungkin.
+
+▪   Bila 13.3 menunjukkan harian/kurang 2 bulan →
+
+musiman wajar.
+
+▪   Pekerja PNS atau pegawai tetap → biasanya 2
+(tidak).
+
+85
+
+
+
+Nomor 13.7. Apakah kontrak atau
+perjanjian kerja (NAMA)
+menyebutkan/menyepakati
+jumlah jam kerja?
+
+Nomor 13.8. Berapa jam kerja yang
+disepakati atau yang tertulis pada
+kontrak  kerja (NAMA) per minggu dalam
+pekerjaan ini?
+
+
+Cek kewajaran:
+
+▪   PNS → selalu kode 2 (tidak dicantumkan dalam SK).
+
+▪    Outsourcing/perusahaan → sering kode 1
+(dicantumkan).
+
+▪   Perjanjian lisan → biasanya kode 2.
+
+Konsistensi:
+
+▪   Jika 13.1 = 1 (tertulis) → kode 1 atau 2 sama-sama
+mungkin.
+
+▪   Jika 13.1 = 2 (lisan) → kode 2 lebih wajar.
+
+Jika pemberi informasi adalah responden yang
+bersangkutan, maka jawaban Nomor ini tidak boleh
+berkode 997 (Tidak Tahu)
+
+Cek kewajaran:
+
+▪   Jam kerja umumnya 35–48 jam/minggu untuk
+pekerjaan formal.
+
+▪   Nilai > 80 jam/minggu → tidak wajar, perlu dicek.
+
+▪   0–10 jam pekerjaan berkontrak → perlu dicek
+(jarang ada kontrak formal jam sekecil itu).
+
+Konsistensi:
+
+▪   Jika 10.20 (jam kerja seminggu) sangat jauh
+dari jam kontrak → perlu dipertanyakan (misal
+kontrak 40 jam, tapi laporan kerja 95
+jam/minggu).
+
+86
+
+
+
+Nomor 13.9. a. Apakah kontrak kerja
+menjamin jumlah jam atau jumlah kerja
+minimum untuk (NAMA)?
+
+dan
+
+Nomor 13.9.b. Apakah memiliki jumlah
+jam kerja atau pekerjaan minimum yang
+disepakati dengan pemberi
+kerja/perusahaan (NAMA)?
+
+Nomor 13.10. Apakah (NAMA) terdaftar
+sebagai anggota dalam serikat pekerja?
+(Contoh: KSPSI, FSBDSI, SBSI, SPNI, dll)
+
+Jika pemberi informasi adalah responden yang
+bersangkutan, maka jawaban Nomor ini tidak boleh
+berkode 997 (Tidak Tahu)
+
+Kewajaran:
+
+Kewajaran:                                     ▪   Kode 1 (YA) wajar untuk:
+
+- buruh pabrik,
+
+
+▪    Kode 1 (jam minimum) → wajar untuk pekerja
+shift/lisan informal.
+
+▪   Kode 2 (tugas minimum) → wajar untuk tukang
+bangunan, borongan, per proyek.
+
+▪   Kode 3 (kontrak 0 jam) → wajar untuk:
+
+- pekerja panggilan,
+
+- freelance dipanggil jika ada job.
+
+Konsistensi:
+
+▪    PNS → selalu kode 1 pada 13.9.A (walau tidak
+tertulis, jamnya diatur nasional).
+
+▪  Jika 13.1 = 2 (lisan) → lebih mungkin 13.9.B kode
+2 atau 3.
+
+- pekerja formal industri besar,
+
+- BUMN tertentu.
+
+▪  Jarang untuk: pekerja rumahan, ART, pekerja
+informal.
+
+Konsistensi:
+
+▪  TNI/Polri → harus 2 (tidak).
+
+▪   PNS → umumnya 2 (KORPRI bukan serikat
+pekerja).
+
+87
+
+
+Nomor 13.11. a. Apakah (NAMA) pernah mengalami cedera atau kondisi yang membahayakan
+kesehatan karena pekerjaan selama 12 bulan terakhir? (misal: retak/patah tulang, keseleo/terkilir, 
+luka
+bakar, masalah pernafasan, masalah penglihatan, lainnya)
+
+dan
+
+Nomor 13.11.b. Apakah (NAMA) pernah mengalami keluhan kesehatan sakit karena pekerjaan selama
+12 bulan terakhir? (misal: nyeri otot dan pegal linu, gatal-gatal di kulit, merasa cemas terkait 
+pekerjaan,
+lainnya)
+
+Kewajaran:
+
+▪  Cedera (13.11a) lebih wajar pada: konstruksi, pabrik, sopir, pertanian.
+
+▪  Keluhan kesehatan (13.11b) wajar untuk semua pekerjaan.
+
+Inkonsistensi:
+
+▪   Jika 13.12 = YA (lingkungan tidak aman) tetapi 13.11a & b = TIDAK → masih mungkin, tetapi 
+perlu
+dipastikan apakah responden lupa atau tidak melaporkan.
+
+▪   Jika pekerja kantor dengan lingkungan aman tapi mengisi banyak cedera berat → perlu 
+dicek.
+
+88
+
+
+Nomor 13.12. Apakah (NAMA) bekerja dalam lingkungan yang tidak aman atau tidak
+sehat? (misal: suara sangat bising, lingkungan kerja dengan suhu sangat panas,
+penggunaan zat kimia, mengangkat beban berat, penggunaan alat bergetar, kontak
+dengan orang sakit atau ternak/hewan, jam kerja terlalu panjang (lebih dari 12 jam
+per hari), lainnya)
+
+Kewajaran:
+
+▪  Cedera (13.11a) lebih wajar pada: konstruksi, pabrik, sopir, pertanian.
+
+▪  Keluhan kesehatan (13.11b) wajar untuk semua pekerjaan.
+
+Inkonsistensi:
+
+▪   Jika 13.12 = YA (lingkungan tidak aman) tetapi 13.11a & b = TIDAK → masih mungkin,
+
+tetapi perlu dipastikan apakah responden lupa atau tidak melaporkan.
+
+▪   Jika pekerja kantor dengan lingkungan aman tapi mengisi banyak cedera berat →
+
+perlu dicek.
+
+
+Nomor 13.13.
+
+Kewajaran:
+
+▪  Jarang diisi YA, tetapi dapat terjadi
+pada: ART, pekerja hotel/restoran,
+pekerja retail, driver,
+
+guru, tenaga kesehatan.
+
+▪  Kode 2 (lebih dari setahun lalu) masih
+wajar.
+
+Inkonsistensi:
+
+▪  Jika 13.12 = sangat aman (TIDAK) tetapi
+ada kekerasan → perlu dicek apakah
+kekerasan berasal dari rekan/pelanggan,
+bukan lingkungan fisik.
+
+▪   Jika usia sangat muda (5–14) → harus
+sensitif memastikan kebenaran isian.
+
+90
+
+
+Modul 14
+
+PEKERJAAN UTAMA –
+PEKERJA INFORMAL
+(MIE)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+Nomor 14.1. Sehubungan dengan pekerjaan/usaha ini, apakah
+
+instansi/ perusahaan/usaha tempat (NAMA) bekerja memberikan/
+menyediakan jaminan sosial dan hak ketenagakerjaan berikut ini:
+
+a.  Jaminan Kesehatan (MIE_SOC_A)
+
+b.  Jaminan kecelakaan kerja (MIE_SOC_B)
+
+c.  Jaminan kematian (MIE_SOC_C)
+
+d.  Jaminan hari tua (MIE_SOC_D)
+
+e.  Jaminan pensiun (MIE_SOC_E)
+
+f.  Jaminan kehilangan pekerjaan (MIE_SOC_F)
+
+g.  Cuti tahunan tanpa memotong upah/gaji pokok (MIE_SOC_G)
+
+h.  Cuti bersalin/mendampingi istri melahirkan tanpa memotong upah/gaji pokok
+(MIE_SOC_H)
+
+i.  Cuti sakit tanpa memotong upah/gaji pokok (MIE_SOC_I)
+
+Nomor 14.1.a sampai Nomor 14.1.i MIE_SOC Jaminan Sosial
+
+▪  Pastikan untuk Pekerja pemerintah dengan kontrak tertulis dan periode waktu kontrak
+tetap berstatus sebagai ASN/TNI/Polri, isian jawaban pada pertanyaan nomor 14.1.a –
+
+14.1.i berkode 1 (YA), kecuali pertanyaan nomor 14.1.f. Jaminan Kehilangan Pekerjaan.
+
+92
+
+
+Nomor 14.1.a sampai Nomor 14.1.i MIE_SOC Jaminan Sosial (lanjutan)
+
+▪  Status pekerjaan (R.10.5 / R.10.14A) selaras dengan kemungkinan respon 
+mendapatkan/membayar
+jaminan sosial.
+
+▪  Jika pekerjaan responden jelas formal (ASN, pegawai tetap, BUMN, bank, Perusahaan besar) 
+🡪
+
+Wajar jika banyak item dijawab YA. 🡪 Tidak wajar jika semua TIDAK atau TIDAK TAHU.
+
+▪  Jika responden adalah pekerja mandiri / berusaha sendiri 🡪 Wajar jika semua item TIDAK (karena
+tidak ada 
+pemberi kerja). 🡪 Tidak wajar jika ada "cuti tahunan", "cuti bersalin/damping istri", "cuti
+sakit", 
+karena pekerja usaha sendiri tidak memiliki hak cuti seperti pekerja upahan.
+
+▪  Jika statusnya buruh harian lepas / freelance / pekerja keluarga tidak dibayar 🡪 Umumnya tidak
+memiliki 
+jaminan. 🡪 Jawaban “YA” untuk paket jaminan lengkap perlu dipastikan kembali.
+
+▪  Jika perusahaan sangat kecil/UMKM rumahan 🡪 Biasanya tidak menyediakan jaminan sosial. 
+🡪
+
+Jawaban “YA” banyak perlu dikonfirmasi kewajarannya.
+
+▪   Jika ada campuran, misal: a, b, c = YA dan d, e, f = Tidak → Masih mungkin (beberapa 
+perusahaan
+hanya memberi BPJS kesehatan & JKK), tetapi perlu cek kewajaran.
+
+▪   “Tidak tahu (97)” 🡪 Tidak wajar untuk pegawai kantor/ASN/pemerintahan. Jika pemberi 
+informasi
+
+adalah responden yang bersangkutan, maka jawaban Nomor ini tidak boleh berkode 97 (Tidak Tahu).
+
+93
+
+
+Nomor 14.2. Sehubungan dengan pekerjaan/usaha ini, apakah (NAMA)
+membayar sendiri sepenuhnya untuk jaminan sosial berikut ini:
+
+a.  Jaminan kesehatan (MIE_SELF_A)
+
+b.  Jaminan kecelakaan kerja (MIE_SELF_B)
+
+c.  Jaminan kematian (MIE_SELF_C)
+
+d.  Jaminan hari tua (MIE_SELF_D)
+
+e.  Jaminan pensiun (MIE_SELF_E)
+
+f.  Jaminan kehilangan pekerjaan (MIE_SELF_F)
+
+Nomor 14.2.a sampai Nomor 14.2.f MIE_SELF
+
+▪  Jika pemberi informasi adalah responden yang bersangkutan, maka jawaban Nomor 14.2.a. 
+sampai
+Nomor 14.2.f. tidak boleh berkode 97 (Tidak Tahu).
+
+▪  Pekerja berusaha sendiri: Wajar jika menjawab “YA”, terutama jaminan kesehatan atau JHT. 
+Wajar
+jika “TIDAK” pada jaminan pensiun (karena jarang diakses pekerja mandiri).
+
+▪   Jika semua jaminan pada 14.1 = TIDAK, tetapi pada 14.2 semua “TIDAK” juga: → Cek 
+apakah
+responden sebenarnya memiliki jaminan kesehatan non-pekerjaan (BPJS mandiri/PBI).→ Hal ini akan
+terjawab di 14.4.
+
+▪   Jika pekerja harian lepas tapi menjawab YA pada banyak jaminan (JHT, pensiun, JKP) → 
+Perlu
+dicermati kembali kewajarannya.
+
+94
+
+
+Nomor 14.3. Apakah jaminan kesehatan tersebut berasal dari BPJS
+
+Kesehatan?
+
+Pemeriksaan kewajaran:
+
+•   Jika pada 14.1.a atau 14.2.a jawab YA, tetapi pada 14.3 jawab TIDAK:
+
+- berarti jaminan kesehatannya berasal dari asuransi swasta → wajar bila memang perusahaan swasta 
+besar.
+
+- untuk ASN/PPPK, harusnya YA (BPJS).
+
+▪    Jika 14.3 = YA tetapi tempat kerja berupa usaha keluarga kecil/warung/UMKM: → Perlu dicek 
+apakah itu benar
+BPJS PPU (pemberi kerja membayarkan), atau sebenarnya BPJS mandiri/PBI (harusnya masuk 14.4).
+
+Nomor 14.4. Apakah (NAMA) memiliki jaminan kesehatan yang
+tidak terkait dengan pekerjaan/usaha?
+
+Hal yang perlu dicek:
+
+1.   Jika pada 14.1.a dan 14.2.a keduanya = TIDAK, tetapi 14.4 = “Tidak punya jaminan
+
+kesehatan”: → Wajar, jika responden memang tidak punya BPJS. → Tidak wajar untuk kondisi keluarga 
+miskin yang
+biasanya masuk PBI → perlu konfirmasi.
+
+2.  Jika pada 14.3 sudah “YA (BPJS Kesehatan)”, tapi 14.4 diisi BPJS lagi → Jangan dobel. Salah 
+satu pasti terkait
+pekerjaan, satunya tidak perlu.
+
+3.  BPJS Mandiri (kode 2) Wajar untuk pekerja informal atau freelance. Tidak wajar untuk pekerja 
+dengan pemberi
+
+kerja besar (biasanya difasilitasi perusahaan)
+
+95
+
+
+Nomor 14.5. Apakah jaminan ketenagakerjaan tersebut berasal dari
+BPJS Ketenagakerjaan?
+
+Hal yang harus diperiksa:
+
+•    Jika 14.1 (b–f) ada yang YA, tapi 14.5 = TIDAK → berarti jaminan berasal dari asuransi 
+swasta/perusahaan. → Wajar
+untuk perusahaan tertentu. → Tidak wajar untuk: BUMN/BUM; Pekerja pabrik menengah-besar
+
+•   Kontrak formal → mayoritas menggunakan BPJS TK
+
+•   Jika 14.2 (b–f) ada YA, tetapi 14.5 = YA → berarti responden membayar sendiri BPJS TK → sangat 
+jarang dan perlu
+konfirmasi.
+
+•   Jika 14.1 dan 14.2 seluruh jaminan = TIDAK, tetapi 14.5 = YA → Tidak konsisten → harus 
+dikoreksi.
+
+Konsistensi dengan Status Pekerjaan (R.10.5)
+
+•    Buruh/karyawan/pegawai (kode 1) → wajar mendapat jaminan dari pemberi kerja.
+
+•   Usaha sendiri (kode 2) → wajar jika 14.1 semua TIDAK, 14.2 sebagian YA.
+
+•   Bekerja membantu keluarga (kode 3) → biasanya tidak punya jaminan dari pemberi kerja.
+
+•    Pekerja bebas pertanian/nonpertanian (kode 4/5) → biasanya tidak memiliki jaminan formal.
+
+Konsistensi dengan R.10.14 (Memiliki pembukuan)
+
+•    Jika pekerjaan punya pembukuan formal, usaha cenderung lebih mapan → jaminan swasta/BPJS 
+mandiri
+mungkin muncul.
+
+Konsistensi dengan jenis pekerjaan (R.10.6) & lapangan usaha (R.10.12)
+
+•   ASN, guru, tenaga kesehatan, pegawai kantor → seharusnya banyak jaminan sosial tersedia.
+
+•   Petani, pedagang kecil, jasa pribadi → sebagian besar tanpa jaminan dari pemberi kerja
+
+96
+
+
+Modul 15
+
+PEKERJAAN UTAMA –
+INDEPENDENT WORKER
+RELATIONSHIP (MJI)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+97
+
+
+Nomor 15.1. Apakah sebagian besar pendapatan usaha/ kegiatan tersebut
+berasal dari …?
+
+dan
+
+Nomor 15.2. Apakah (NAMA) mendapatkan pelanggan/konsumen/ pembeli
+melalui pihak lain, misalnya dari perusahaan lain, perantara, atau orang lain…?
+
+Nomor 15.1 MJD_SINGLE dan Nomor 15.2 MJD_SOURCE Dependent Contractors
+
+•   Pastikan untuk driver ojek online, isian 15.1 kode 2, 15.2 berkode 1.
+
+•   Jika driver murni ojek online, 15.2 kode 2 jika drivernya merupakan ojek online sekaligus ojek 
+offline
+
+Nomor 15.3.                              Nomor 15.4.
+
+•  -
+
+•  -                              98
+
+
+Modul 16
+
+PEKERJAAN UTAMA -
+STATUS TEMPAT KERJA
+(MJL)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+99
+
+
+Nomor 16.1. Apakah usaha/perusahaan tempat (NAMA) bekerja terdaftar di sistem
+perizinan?
+
+•  Jika pemberi informasi adalah responden yang bersangkutan dan Nomor 10.5 terisi kode 2, maka
+jawaban Nomor ini tidak boleh berkode 97 (Tidak Tahu).
+
+•    Jika MJJ_EMPREL = 2,3 DAN MJU_INS = 4,5 yaitu Status berusaha/membantu usaha dengan
+tempat usaha adalah PT/Persero/koperasi/CV/Firma/Persekutuan Perdata, maka usaha tersebut
+harus terdaftar di sistem perizinan atau MJJ_REGI ≠ 1.
+
+Nomor 16.2. Apakah usaha (NAMA) berbadan hukum:
+
+•  Jika pemberi informasi adalah responden yang bersangkutan dan Nomor 10.5 terisi kode 2, maka
+jawaban Nomor ini tidak boleh berkode 97 (Tidak Tahu).
+
+Nomor 16.3. Sejak kapan usaha ini terdaftar pada sistem
+perizinan?
+
+•  Pastikan isian bulan dan tahun sudah sesuai.
+
+•   Bulan dan tahun terdaftar di sistem perizinan terisi tidak boleh lebih dari Februari 2026.
+
+100
+
+
+Nomor 16.4. Sudahkah tempat kerja/usaha (NAMA) terdaftar
+
+sebagai wajib pajak?
+
+•  Jika pemberi informasi adalah responden yang bersangkutan dan Nomor 10.5 terisi kode 2, maka
+jawaban Nomor ini tidak boleh berkode 97 (Tidak Tahu).
+
+Nomor 16.5. Bagaimana instansi/lembaga/institusi
+perusahaan/usaha tempat (NAMA) bekerja/berusaha melakukan
+pembukuan keuangan?
+
+•  Jika pemberi informasi adalah responden yang bersangkutan dan Nomor 10.5 terisi kode 2, maka
+jawaban Nomor ini tidak boleh berkode 97 (Tidak Tahu).
+
+•  Cek instansi/tempat kerja responden jika 16.5 berkode 1 (Pembukuan lengkap untuk keperluan
+perpajakan), biasanya instansi pemerintah atau perusahaan cukup besar.
+
+•   Cek kembali jika jumlah pekerja tetap yang dibayar > 100 (MJJ_JMLBRH>=100) tetapi tidak ada
+catatan pembukuan yang disimpan (MIS_BOOK=5).
+
+101
+
+
+Modul 17
+
+PEKERJAAN TAMBAHAN
+UTAMA - KARAKTERISTIK
+(SJJ)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+Nomor 17.1. Sekarang saya ingin memastikan kembali, apakah (NAMA) memilki pekerjaan
+
+atau kegiatan usaha tambahan lain yang dilakukan untuk menghasilkan uang?
+
+•  -
+
+Nomor 17.2. Apa yang dikerjakan (NAMA) di tempat kerja pada pekerjaan/usaha tambahan utama?
+Nomor 17.3. Apa komoditas utama yang diproduksi/dihasilkan/dijual/ dilayani dari kegiatan
+
+usaha/perusahaan/kantor tempat bekerja pada pekerjaan/usaha tambahan utama (NAMA)?
+
+Nomor 17.4. Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA) bekerja pada
+pekerjaan/usaha tambahan utama?
+
+•  Jika isian deskripsi masih meragukan atau kurang jelas, dapat mengonfirmasi kepada
+petugas pencacah
+
+Nomor 17.5. Apa status pekerjaan (NAMA) pada pekerjaan/usaha tambahan utama?
+
+•  -
+
+103
+
+
+Nomor 17.6. Kode KBLI (DIISI OLEH PML): _ _ _ _ _
+
+•  Pastikan isian KBLI sudah sesuai antara deskripsi pada Nomor 17.2 sampai Nomor 17.4
+
+dengan Buku Kode.
+
+Cek SJJ_KBLI dengan SJJ_EMPREL (Kesesuaian Lapus dengan Status Pekerjaan)
+
+•  Jika ART bekerja di lapangan usaha O. Administrasi Pemerintahan (SJJ_KBLI di rentang
+84111-84300) maka status pekerjaan tidak boleh Berusaha atau Membantu dalam usaha
+keluarga (SJJ_EMPREL selain kode 2 atau 3).
+
+•  Jika ART bekerja dengan status pekerjaan "membantu anggota keluarga yang bekerja untuk
+orang lain" (SJJ_EMPREL kode 5) maka bidang pekerjaan tidak boleh di sektor pekerjaan
+Pemerintahan, Pendidikan (SD/SMP/SMA/Perguruan Tinggi), Kesehatan (Puskesmas/Rumah
+Sakit),   dan BUMN/BUMD.
+
+Cek SJJ_KBLI dengan DEM_EDL (Kesesuaian Lapus dengan Pendidikan Tertinggi)
+
+•  Jika ART bekerja di lapangan usaha perbankan, administrasi pemerintahan atau lembaga
+internasional (SJJ_KBLI kode 64110-64132, 84111-84234 atau 99000) maka pendidikan
+tertinggi yang ditamatkan tidak boleh Tidak/belum tamat SD (DEM_EDL selain kode 1)
+
+104
+
+
+Nomor 17.7. Kode KBJI (DIISI OLEH PML): _ _ _ _ _
+
+Cek SJJ_KBJI dengan SJJ_KBLI (Kesesuaian Jabatan dengan Lapus)
+
+•  Jika SJJ_KBJI terisi kode 6111-6340 dan 9211-9216, maka Nomor 17.6 SJJ_KBLI harus terisi 
+01111-03279
+(Kategori A).
+
+•  Jika ART bekerja dengan jenis pekerjaan Guru Pendidikan Menengah (SJJ_KBJI kode 2330) maka 
+lapangan
+usaha harus Pendidikan SMP/Madrasah Tsanawiyah, SMU/Madrasah Aliyah, SMK/MA baik dari
+Pemerintah/Swasta, atau Satuan Pendidikan Kerjasama Menengah Atas/Kejuruan/Keagamaan Menengah
+(SJJ_KBLI harus berkode kode 85112, 85122,85210, 85220, 85230, 85240, 85251, 85252, atau 85270).
+
+•  Jika ART bekerja dengan jenis pekerjaan Hakim (SJJ_KBJI kode 2612) maka lapangan usaha harus 
+Lembaga
+Peradilan (SJJ_KBLI harus kode 84233).
+
+•   Jika ART bekerja dengan jenis pekerjaan Manajer Produksi Pertanian Dan Kehutanan, Manajer 
+Produksi
+Penangkapan Dan Budidaya Ikan, Teknisi Pertanian, Teknisi Kehutanan, Pekerja Terampil Pertanian, 
+atau
+Kehutanan dan Perikanan atau Buruh Pertanian (SJJ_KBJI kode 1311, 1312, 3142, 3143, 6111-6340 atau
+9211-9216) maka lapangan usaha harus A. Pertanian, Kehutanan dan Perikanan (SJJ_KBLI pada rentang
+1111-3279).
+
+•  Jika ART bekerja dengan jenis pekerjaan Pengajar Pendidikan Kejuruan (SJJ_KBJI kode 2320) maka
+lapangan usaha harus Pendidikan Menengah Kejuruan atau Pendidikan Tinggi Program Akademik/Non
+Akademik Pemerintah/Swasta (SJJ_KBLI berkode 85230, 85240, 85311, 85312, 85321, atau 85321).
+
+•   Jika ART bekerja dengan jenis pekerjaan TNI/POLRI (SJJ_KBJI kode 111-315) maka lapangan usaha 
+harus
+Lembaga Pertahanan dan Angkatan Bersenjata, Angkatan Darat, Angkatan Udara, Angkatan Laut,
+Kepolisian atau Pertahanan Sipil (SJJ_KBLI pada rentang 84221-84233).
+
+105
+
+
+Nomor 17.7. Kode KBJI (DIISI OLEH PML): _ _ _ _ _
+
+Cek SJJ_KBJI dengan SJJ_EMPREL (Kesesuaian Jabatan dengan Status Pekerjaan)
+
+•  Jika ART bekerja dengan status pekerjaan "membantu anggota keluarga yang bekerja untuk orang
+
+lain" (SJJ_EMPREL kode 5) maka jenis pekerjaan SJJ_KBJI tidak boleh berada di Golongan 0-4
+
+Cek SJJ_KBJI dengan DEM_AGE (Kesesuaian Jabatan dengan Umur)
+
+•  Cek jika ART bekerja dengan jenis pekerjaan Bintara atau Tamtama TNI/POLRI (SJJ_KBJI kode 211-
+
+315) tetapi umur kurang dari 16 tahun (DEM_AGE terisi 0-15 tahun) 🡪 seharusnya minimal 16 
+tahun.
+
+•  Cek jika ART bekerja dengan jenis pekerjaan golongan Manajer, Profesional atau Teknisi dan 
+Asisten
+Profesional (SJJ_KBJI kode 1111-1431, 2111-2356, 2411-2643 atau 3111- 3413) tetapi umur kurang dari
+15 tahun (DEM_AGE terisi 0-14 tahun) 🡪 seharusnya minimal 15 tahun.
+
+•  Cek jika ART bekerja dengan jenis pekerjaan Perwira TNI/POLRI (SJJ_KBJI kode 111-115) tetapi umur
+kurang dari 18 tahun (DEM_AGE terisi 0-17 tahun) 🡪 seharusnya minimal 18 tahun
+
+106
+
+
+Nomor 17.7. Kode KBJI (DIISI OLEH PML): _ _ _ _ _
+
+Cek SJJ_KBJI dengan DEM_EDL (Kesesuaian Jabatan dengan Pendidikan Tertinggi)
+
+•  Jika ART bekerja dengan jenis pekerjaan Bintara atau Tamtama TNI/POLRI (SJJ_KBJI kode 211-315)
+maka pendidikan tertinggi yang ditamatkan tidak boleh SD kebawah (DEM_EDL SELAIN kode 1 atau 2).
+
+•   Jika ART bekerja dengan jenis pekerjaan golongan pokok manajer (SJJ_KBJI kode 1111, 1112, 2111-
+2356, 2411-2643) maka pendidikan tertinggi yang ditamatkan tidak boleh SMA kebawah (DEM_EDL
+SELAIN kode 1,2 atau 3).
+
+•  Jika ART bekerja dengan jenis pekerjaan golongan pokok manajer (SJJ_KBJI kode 1113-1431) maka
+pendidikan tertinggi yang ditamatkan tidak boleh Tidak/belum tamat SD (DEM_EDL SELAIN kode 1).
+
+•   Jika ART bekerja dengan jenis pekerjaan Perwira TNI/POLRI (SJJ_KBJI kode 111-115) maka 
+pendidikan
+tertinggi yang ditamatkan tidak boleh SMP kebawah (DEM_EDL SELAIN kode 1, 2, atau 3).
+
+•  Jika jenis jabatan SJJ_KBJI adalah tenaga profesional (kode 2211, 2212, 2250, 2261, 2262, 2310,
+
+2330, 2341, 2411, 2611, 2631, 2632, 2634) maka pendidikan tertinggi yang ditamatkan minimal
+Diploma IV (Nomor 3.2 DEM_EDL berkode 8-12).
+
+•  Jika ART bekerja dengan jenis pekerjaan Dosen/guru, Pegawai/Juru (SJJ_KBJI kode 2310, 2320,
+2330, 2341, 2612, 3152, 3153, 3154, 3118, 3155, 3315, 3323, 3351, 3352, 3353, 3359, 4131, 4211, 
+4213,
+
+4223, 4224, 4311-4419, 5120, 5411, 5413, 5414, 8311, 8312) maka status pekerjaan tidak boleh
+
+Berusaha atau Membantu dalam usaha keluarga (SJJ_EMPREL selain kode 2 atau 3).
+
+107
+
+
+Nomor 17.8. Apakah (NAMA) mempekerjakan buruh/karyawan/pegawai berbayar
+secara rutin pada usaha tambahan utama?
+
+•  Jika umur kurang dari 15 tahun maka SJJ_HIRES tidak boleh berkode 1.
+
+Nomor 17.9. Apakah mempekerjakan pekerja tidak tetap atau pekerja keluarga pada
+usaha tambahan utama?
+
+• -
+
+Nomor 17.10. Dalam seminggu terakhir, berapa jumlah jam (NAMA) bekerja di pekerjaan/usaha
+tambahan utama ini SELAMA SEMINGGU (setelah dikurangi waktu istirahat)?
+
+•  Periksa kewajaran jumlah jam kerja per hari
+
+•  Pastikan jam kerja yang diinput merupakan jam kerja sesuai harinya pada 7 hari terakhir.
+
+•  Pastikan jumlah jam kerja tambahan tidak melewati range jam kerja dalam seminggu.
+
+•  Memiliki pekerjaan tambahan tetapi total jam kerja per hari selama seminggu < 1 jam 🡪 
+tidak
+sesuai dengan konsep bekerja, cek kembali.
+
+108
+
+
+Nomor 17.11. Berapa jumlah jam biasanya (NAMA) bekerja selama seminggu di
+pekerjaan/usaha tambahan utama ini (setelah dikurangi waktu istirahat)?
+
+•   Pastikan isian jumlah jam kerja biasanya dalam seminggu minimal 1 jam.
+
+•  Cek kembali. Jumlah jam kerja biasanya pada pekerjaan tambahan utama
+tidak boleh lebih besar dari jumlah jam kerja biasanya pada pekerjaan
+utama
+
+109
+
+
+Modul 18
+
+PEKERJAAN TAMBAHAN
+UTAMA - DEPENDENT
+CONTRACTORS (SJD)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+110
+
+
+
+Nomor 18.1. Apa bentuk pembayaran/
+pengupahan dari pekerjaan/ usaha
+tambahan utama yang diterima oleh
+(NAMA) dalam sebulan terakhir?
+
+•   Pastikan untuk ASN terisi kode berstatus
+sebagai ASN/TNI/Polri, isian jawaban pada
+pertanyaan nomor 18.1.a – 18.1.i berkode 1
+(YA), kecuali pertanyaan nomor 18.1.f.
+Jaminan Kehilangan Pekerjaan.
+
+Nomor 18.3. Apakah (NAMA)
+mendapatkan pelanggan/konsumen/
+pembeli melalui orang lain, misalnya dari
+perusahaan lain, perantara, atau orang
+lain?
+
+•  -
+
+
+Nomor 18.2. Apakah sebagian besar
+pendapatan usaha/kegiatan tersebut
+berasal dari …?
+
+•  -
+
+Nomor 18.4. Apakah
+perusahaan/perantara/orang tersebut?
+
+•  -
+
+111
+
+
+MODUL 19.
+
+JAM KERJA SELURUH
+PEKERJAAN DAN
+SITUASI PEKERJAAN
+(WKI)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+Nomor 19.1. Dalam seminggu terakhir, berapa jumlah jam (NAMA) bekerja pada seluruh
+
+pekerjaan/usaha SELAMA SEMINGGU (setelah dikurangi waktu istirahat)?
+
+•  Periksa kewajaran jumlah jam kerja per hari
+
+•  Pastikan jam kerja yang diinput merupakan jam kerja sesuai harinya pada 7 hari terakhir.
+
+•  Pastikan jumlah jam kerja seluruhnya tidak melewati range jam kerja dalam seminggu.
+
+•  Jika jumlah jam kerja sleuruhnya >18 jam per hari maka cek kembali
+
+•  Jika Nomor 17.1 = 1, jumlah jam kerja seluruh pekerjaan harus sama atau lebih besar dari 
+penjumlahan
+Nomor 10.20 dengan Nomor 17.10.
+
+•  Jika Nomor 17.1 = 2, jumlah jam kerja seluruh pekerjaan harus sama dengan Nomor 10.20.
+
+Nomor 19.2. Berapa jumlah jam biasanya (NAMA) bekerja selama seminggu pada seluruh
+
+pekerjaan/usaha (setelah dikurangi waktu istirahat)?
+
+•   Pastikan isian jumlah jam kerja biasanya dalam seminggu minimal 1 jam.
+
+•   Jika Nomor 17.1 = 1, jumlah jam kerja biasanya seluruh pekerjaan harus sama atau lebih besar 
+dari
+
+penjumlahan Nomor 10.21 dengan Nomor 17.11.
+
+•   Jika Nomor 17.1 = 2, ketika hanya memiliki 1 pekerjaan, jumlah jam kerja biasanya seluruh 
+pekerjaan
+harus sama dengan Nomor 10.21.
+
+113
+
+
+Nomor 19.3. Selama empat minggu terakhir sampai dengan kemarin, apakah (NAMA)
+mencari pekerjaan tambahan atau pekerjaan untuk mendapatkan penghasilan lainnya?
+
+• -
+
+Nomor 19.4. Apakah (NAMA) ingin menambah jam kerja dalam seminggu dibandingkan jam
+kerja biasanya untuk menambah penghasilan?
+
+• -
+
+Nomor 19.5. Apakah alasan utama (NAMA) tidak ingin menambah jam kerja?
+
+• -
+
+Nomor 19.6. Apakah (NAMA) siap/bersedia menambah jam kerja dalam rentang 2
+minggu ke depan?
+
+• -
+
+Nomor 19.7. Berapa jam yang dapat (NAMA) tambahkan untuk bekerja dalam seminggu?
+
+• -
+
+114
+
+
+Nomor 19.8. Dalam seminggu terakhir, jika ada penawaran pekerjaan apakah (NAMA) mau
+menerima?
+
+• -
+
+Nomor 19.9. Apakah (NAMA) ingin mengubah kondisi pekerjaan saat ini, misalnya ganti
+
+pekerjaan, menambah pekerjaan, mengubah situasi lingkungan kerja, dll?
+
+• -
+
+Nomor 19.10. Apakah alasan utama (NAMA) ingin mengubah kondisi pekerjaan saat ini?
+
+•  Pastikan jawaban yang ditulis pada kode 9 (selain alasan di atas) bukan merupakan
+jawaban dari kode 1 sampai 8 yang ditulis ulang dengan kalimat yang berbeda.
+
+115
+
+
+MODUL 20.
+
+MENCARI PEKERJAAN
+DAN KESIAPAN BEKERJA
+(SRH)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+Nomor 20.1. Dalam seminggu terakhir, apakah (NAMA) mencari pekerjaan?
+
+•  Cek dengan pertanyaan 6.2.d, apakah ada menggunakan internet.
+
+Kewajaran :
+
+•  Wajar YA jika responden tidak bekerja atau jam kerjanya rendah.
+
+•  Wajar YA bagi yang sedang menunggu panggilan.
+
+•  Tidak wajar YA untuk pekerja tetap dengan jam kerja penuh tanpa alasan tambahan.
+
+Konsistensi :
+
+•  Jika 20.1 = YA tetapi responden menyatakan “tidak ingin kerja” di 20.11 → tidak konsisten.
+
+Nomor 20.2. Dalam seminggu terakhir, apakah (NAMA) sedang mempersiapkan suatu
+kegiatan usaha yang baru?
+
+•  Cek dengan pertanyaan 6.2.d, apakah ada menggunakan internet.
+
+Kewajaran
+
+•  Wajar bagi responden yang tidak punya usaha berjalan.
+
+•  Tidak wajar jika responden sudah punya usaha aktif, karena ini bukan “persiapan usaha baru”.
+
+Konsistensi
+
+•  Jika 20.2 = YA, pastikan cerita responden: ada aktivitas nyata (mengurus izin, beli alat, cari 
+modal).
+
+•  Jika 20.2 = YA tetapi alasan 20.4 nantinya “mengurus RT/sekolah” → tidak konsisten.
+
+117
+
+
+Nomor 20.3. Sudah berapa lama (NAMA) mencari pekerjaan/mempersiapkan
+
+usaha?
+
+•  Pastikan kembali kebenaran isian kepada PPL apabila isian TAHUN terisi lebih dari
+5 tahun 🡪 Pastikan isian merupakan lama dalam tahun, range pengisian 0-5. Jika
+diatas 5 tahun, isikan batas maksimal (5 tahun).
+
+•  Cek kembali jika penghitungan umur dikurangi lama mencari pekerjaan kurang dari
+
+15 tahun.
+
+Kewajaran
+
+•  Lama bulan/tahun harus logis (tidak negatif, tidak sangat besar untuk usia
+responden).
+
+•  Wajar range waktu 0–5 tahun.
+
+Konsistensi
+
+•  Jika baru mulai minggu lalu → isian bulan = 0 atau 1.
+
+•  Jika mengaku mencari kerja lama, tetapi 20.1 = TIDAK → periksa narasi (jangan
+
+memaksa rule).
+
+118
+
+
+Nomor 20.4. Apakah alasan utama (NAMA) tidak mencari pekerjaan dan memulai
+kegiatan usaha dalam rentang waktu seminggu terakhir?
+
+•  Jika alasan “Selain alasan di atas” dipilih, maka harus ada isian pada tempat yang tersedia. 
+Pastikan
+jawaban yang ditulis pada “Selain alasan di atas” bukan merupakan jawaban dari kode 1 sampai 7
+yang ditulis ulang dengan kalimat yang berbeda.
+
+Kewajaran tiap kode
+
+•  1 & 2 (menunggu mulai kerja/usaha) → wajar jika responden cerita sudah diterima kerja/usaha.
+
+•  3 (putus asa) → wajar jika banyak kegagalan mencari pekerjaan.
+
+•  5 (RT/sekolah) → wajar untuk ibu RT, pelajar/mahasiswa.
+
+•  7 (tidak mampu) → harus sesuai kondisi fisik/mental yang berat.
+
+•  8 (lainnya) → harus ada deskripsi masuk akal.
+
+Konsistensi
+
+•  Jika 20.4 = 4 (sudah punya pekerjaan/usaha) tetapi di modul 10 atau 17 responden jelas tidak
+
+bekerja → tidak konsisten.
+
+•  Jika 20.4 = 7 (tidak mampu) tapi responden sebelumnya mengaku sedang mencari kerja → tidak
+
+konsisten.
+
+•  Jika 20.4 = 3 (putus asa) tapi responden menyatakan tidak ingin bekerja (20.11 = 2) → tidak 
+logis.
+
+119
+
+
+Nomor 20.4. Apakah alasan utama (NAMA) tidak mencari pekerjaan dan memulai
+kegiatan usaha dalam rentang waktu seminggu terakhir?
+
+Cek kembali jika
+
+•  Memiliki satu atau lebih pekerjaan (MJJ_MULT=1) tetapi alasan tidak mencari
+pekerjaan terisi tidak mampu melakukan pekerjaan 🡪 tidak wajar seharusnya
+SRH_ALSN selain kode 7.
+
+•  Tidak memiliki satu pekerjaan tetapi alasan tidak mencari pekerjaan terisi sudah
+mempunyai pekerjaan 🡪 tidak wajar, perbaiki SRH_ALSN selain kode 4.
+
+•  ART usia 65 tahun ke atas alasan tidak mencari pekerjaan/usaha karena putus
+
+asa 🡪 tidak wajar, perbaiki SRH_ALSN selain kode 3.
+
+•  Alasan sementara tidak bekerja adalah menunggu untuk memulai pekerjaan
+atau usaha baru (ABS_JOB = 1 dan ABS_WHY = 1), maka isian alasan harus
+sudah diterima bekerja tapi belum mulai bekerja atau sudah mempunyai usaha
+tapi belum memulainya 🡪 perbaiki SRH_ALSN kode 1 atau 2.
+
+120
+
+
+Nomor 20.5. Dalam sebulan terakhir, apakah (NAMA) aktif mencari pekerjaan?
+
+Kewajaran
+
+•  Wajar YA jika 20.1 = YA.
+
+•  Jika 20.1 = TIDAK tapi 20.5 = YA → wajar, karena rentang waktunya berbeda (minggu vs bulan).
+
+Konsistensi
+
+•  Jika 20.5 = YA tetapi 20.11 (ingin kerja) = TIDAK → tidak konsisten.
+
+•  Jika 20.5 = YA tetapi 20.9 (durasi tidak bekerja) = “<1 bulan”, padahal usaha pencarian kerja 
+sudah
+lama → perlu dicek (kronologi).
+
+Nomor 20.6. Dalam sebulan terakhir, apakah (NAMA) aktif mempersiapkan suatu kegiatan
+usaha yang baru?
+
+Kewajaran
+
+•  Sama seperti 20.2 tapi untuk periode 1 bulan.
+
+•  Wajar jika ada bukti: mengurus izin, mencari lokasi, mengajukan pinjaman.
+
+Konsistensi
+
+•  20.6 = YA tetapi 20.11 = TIDAK (tidak ingin bekerja) → tidak wajar.
+
+121
+
+
+Nomor 20.7. Dalam sebulan terakhir, apakah upaya utama yang (NAMA) lakukan untuk
+
+mendapatkan pekerjaan/ mempersiapkan usaha?
+
+•  Jika upaya “Lainnya” dipilih, maka harus ada isian pada tempat yang tersedia. Pastikan jawaban 
+yang
+ditulis pada “Lainnya” bukan merupakan jawaban dari kode 1 sampai 12 yang ditulis ulang dengan
+kalimat yang berbeda.
+
+Kewajaran
+
+•  Upaya utama harus masuk akal dengan situasi responden:
+
+•  Jika menyiapkan usaha → kode 10–12 lebih masuk akal.
+
+•  Jika mencari kerja → kode 1–9 lebih masuk akal.
+
+Konsistensi
+
+•   Jika responden pelajar full-time tapi upaya utama “wawancara” → boleh, tapi pastikan narasinya 
+masuk
+
+akal.
+
+•  Jika 20.7 = 12 (izin usaha) tetapi 20.2 = TIDAK → periksa kewajaran.
+
+Nomor 20.8. Selain membaca iklan lowongan kerja, apakah (NAMA) melakukan hal lain
+
+dalam sebulan terakhir untuk mencari pekerjaan/memulai usaha?
+
+Kewajaran
+
+•  Wajar YA jika ada aktivitas aktif lainnya.
+
+Konsistensi
+
+•  Jika 20.7 = 3 tetapi 20.8 = YA → berarti ada aktivitas aktif → wajar.
+
+•  Jika 20.7 = 3 dan 20.8 = TIDAK → berarti murni pasif → pastikan tidak ada klaim aktivitas aktif 
+di
+
+pertanyaan lain.
+
+122
+
+
+Nomor 20.9. Sudah berapa lama (NAMA) tidak bekerja dan berusaha menemukan
+pekerjaan/memulai usaha?
+
+Kewajaran
+
+•  Durasi harus wajar dengan usia.
+
+•  Durasi > 10 tahun wajar untuk ibu RT yang tidak bekerja lama.
+
+Konsistensi
+
+•  Jika 20.9 = “kurang 1 bulan” tetapi 20.3 menyatakan sudah mencari kerja 2 tahun → tidak 
+konsisten
+
+(kategori berbeda, tapi harus tetap masuk akal).
+
+•  Jika 20.9 menunjukkan pengangguran panjang tetapi 20.1 = YA hanya 1 minggu → tetap wajar.
+
+Nomor 20.10. Selama setahun terakhir, apakah (NAMA) mencari pekerjaan/mempersiapkan
+
+usaha?
+
+Kewajaran
+
+•  Jika 20.10 = YA tapi di 20.5 & 20.6 responden sangat pasif → mintakan konfirmasi narasi.
+
+Konsistensi
+
+•  Jika 20.10 = YA namun 20.11 = TIDAK (tidak ingin pekerjaan) → masih mungkin (karena konteks 
+berbeda
+
+waktu).
+
+123
+
+
+Nomor 20.11. Saat ini, apakah (NAMA) menginginkan pekerjaan?
+
+• -
+
+Nomor 20.12. Apakah alasan utama (NAMA) tidak mencari pekerjaan dan tidak memulai
+kegiatan usaha dalam sebulan terakhir?
+
+•   Pastikan jawaban yang ditulis pada kode 13 (Lainnya) bukan merupakan jawaban dari kode 1 sampai 
+12
+yang ditulis ulang dengan kalimat yang berbeda.
+
+Nomor 20.13. Berapa lama (NAMA) berharap mulai dapat bekerja pada pekerjaan atau
+kegiatan usaha baru ini?
+
+• -
+
+Nomor 20.14. Jika keputusan untuk memulai pekerjaan/usaha bergantung pada (NAMA),
+bisakah (NAMA) memulainya dalam rentang seminggu terakhir?
+
+• -
+
+Nomor 20.15. Jika peluang bekerja/usaha telah tersedia, apakah (NAMA) siap/bersedia
+mulai bekerja/usaha dalam rentang seminggu terakhir?
+
+• -
+
+124
+
+
+Nomor 20.16. Apakah (NAMA) siap/bersedia mulai bekerja/usaha dalam
+rentang 2 minggu ke depan?
+
+• -
+
+Nomor 20.17. Mengapa (NAMA) tidak siap/bersedia mulai bekerja/usaha dalam
+
+rentang 2 minggu ke depan?
+
+• -
+
+Nomor 20.18. Manakah dari pernyataan berikut yang paling menggambarkan kegiatan
+utama yang sedang (NAMA) lakukan saat ini?
+
+•  Pastikan jawaban yang ditulis pada kode 8 (Lainnya) bukan merupakan jawaban dari kode 1
+
+sampai 7 yang ditulis ulang dengan kalimat yang berbeda.
+
+125
+
+
+MODUL 21.
+
+PENGALAMAN KERJA
+(MPK)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+Nomor 21.1. Kapan (NAMA) memperoleh pekerjaan/memulai usaha setelah lulus dari
+pendidikan tertinggi yang ditamatkan?
+
+Konsistensi dengan usia (DEM_AGE)
+
+Anomali: Umur terlalu muda untuk jenis pekerjaan tertentu
+
+Jika MPK_MULAI = 1/2 dan pekerjaan terdahulu (MPK_KBJI) termasuk:
+
+✓  Bintara/Tamtama (211–315) → tetapi DEM_AGE saat mulai < 16 🡪 Umur minimal adalah 16
+tahun ke 
+atas.
+
+✓  Perwira TNI/POLRI (111–115) → DEM_AGE saat mulai < 18 🡪 Umur minimal anggota TNI/Polri
+adalah 18 
+tahun ke atas.
+
+✓ Manajer/Profesional/Teknisi (1111–1431, 2111–2356, 2411–2643, 3111–3413) → DEM_AGE
+
+saat mulai < 15 🡪 Umur minimal adalah 15 tahun ke atas.
+
+✓  Tidak mungkin anak < 15 tahun menjadi: manajer, dokter, perawat, teknisi, dan profesional
+lain 🡪 
+Pastikan bahwa: Anak tersebut membantu usaha keluarga → KBJI 9211–9216
+
+.
+
+Cek dengan rumus: Umur saat mulai bekerja = Tahun survei – MPK_WKT_Y
+
+Umur terlalu tua untuk “belum pernah bekerja” (kode 3)
+
+R21.1 = 3 tetapi:
+
+•  Umur > 40 tahun
+
+•  Pendidikan rendah (SD–SMA)
+
+•  Di Modul 20 sekarang bekerja
+
+Harusnya tidak mungkin “belum pernah bekerja”.
+
+127
+
+
+Nomor 21.1. Kapan (NAMA) memperoleh pekerjaan/memulai usaha setelah lulus dari
+pendidikan tertinggi yang ditamatkan?
+
+Konsistensi dengan pendidikan terakhir (DEM_EDL)
+
+Konsistensi dengan Pendidikan
+
+Jika MPK_MULAI = 1 (setelah lulus), maka:
+
+✓  Tahun mulai kerja (MPK_WKT_Y) ≥ tahun tamat pendidikan
+
+✓ Jika pendidikan = SD, dan MPK_KBJI = profesional → anomali
+
+Contoh Kasus Masih Wajar: Anak 15 tahun bantu usaha keluarga sebelum lulus sekolah →
+
+MPK_MULAI = 2 (wajar untuk petani kecil/pedagang kecil).
+
+✓  ART mengaku bekerja sebagai Bintara/Tamtama TNI/Polri, tetapi pendidikan tertinggi hanya
+SD/sederajat atau 
+tidak tamat SD 🡪 Masuk TNI/POLRI mensyaratkan minimal SMA/sederajat,
+sehingga SD tidak mungkin.
+
+✓  Jika Responden saat ini bekerja (MJJ_MULT = 1,2), maka isian 21.1 MPK_MULAI tidak boleh
+berkode 
+3.BELUM PERNAH BEKERJA/MEMULAI USAHA SEJAK LULUS PENDIDIKAN
+TERTINGGI.
+
+✓  Jika responden bekerja 🡪 Tidak wajar belum bersekolah tetapi mengaku bekerja setelah lulus
+dari pendidikan 
+yang ditamatkan 🡪 Jika DEM_SKLH = 1 (belum bersekolah) atau DEM_EDL = 1
+(tidak/belum tamat SD), maka MPK_MULAI = 2 (memperoleh pekerjaan sebelum lulus
+pendidikan tertinggi)
+
+128
+
+
+Nomor 21.2. Bulan dan tahun bekerja setelah lulus dari pendidikan tertinggi:
+
+✓ Periksa kembali kewajaran isian bulan dan tahun.
+
+✓ Logika umur saat pertama kali bekerja (umumnya ≥ 15 tahun), kecuali membantu usaha
+
+keluarga.
+
+✓ MPK_WKT_Y harus ≥ tahun tamat pendidikan DEM_LLS_Y 🡪 Bekerja setelah lulus
+pendidikan tertinggi (MPK_MULAI=1) maka tahun bekerja lebih besar dari tahun lulus.
+
+✓ Anomali:
+
+Tahun mulai bekerja terlalu muda. Jika:
+
+✓  MPK_KBJI = manajer/profesional → umur saat mulai < 15
+
+✓ MPK_KBJI = Bintara/Tamtama → umur saat mulai < 16
+
+✓ MPK_KBJI = Perwira → umur saat mulai < 18
+
+Tahun mulai kerja sebelum lulus
+
+✓ MPK_WKT_Y < tahun pendidikan tamat → tidak logis jika MPK_MULAI = 1.
+
+MPK_WKT_Y sangat jauh dari usia (misal umur 30 tahun, mulai kerja tahun 1998 → umur 3
+
+tahun).
+
+✓ Contoh Tidak Wajar: MPK_WKT_Y = 2005, DEM_AGE = 20 → mulai kerja umur 0–1 tahun.
+
+129
+
+
+Nomor 21.5. Jika YA, kapan (NAMA) berhenti bekerja?
+
+(Jika berhenti bekerja lebih dari satu kali maka yang dicatat adalah pekerjaan yang terakhir
+berhenti)
+
+✓ Periksa kembali kewajaran isian bulan dan tahun.
+
+✓ Cek kronologi: MPK_WKT_HY ≥ MPK_WKT_Y.
+
+✓  Selisih jangan > 12 bulan jika MPK_HENTI = 1 (definisi: berhenti dalam 12 bulan 
+terakhir).
+
+Nomor 21.6 s.d 21.11
+
+✓ Jika isian deskripsi masih meragukan atau kurang jelas dapat mengonfirmasi kepada 
+petugas
+pendataan.
+
+✓    MPK_DETAIL (Uraian Pekerjaan). Anomali Terkait:
+
+•  Uraian tidak sesuai dengan status (misal “pegawai pabrik” tetapi status “berusaha sendiri”)
+
+•  Uraian sangat umum: “kerja biasa”, “serabutan” → terlalu kabur
+
+•  Isi detail: tugas utama, alat kerja, tempat kerja.
+
+✓    MPK_OUTPUT (Komoditas/Produk/Jasa). Anomali:
+
+•  Tidak sesuai jabatan (misalnya guru → produk “beras”)
+
+•  Jika Jasa beri keterangan jasa yang dilakukan apa atau dalam bentuk apa.
+
+✓    MPK_BIDANG (Lapangan Usaha):
+
+•  Cek keterangan lengkap terkait tempat kerja berikut nama perusahaan/tempat kerjanya
+
+bila ada untuk crosscheck bidang usaha/
+
+130
+
+
+Nomor 21.10. Kode KBLI (DIISI OLEH PML): _ _ _ _ _
+
+Cek MPK_KBLI dengan MPK_STATUS (Kesesuaian Lapus dengan Status Pekerjaan).
+
+✓ Jika MPK_KBLI terisi 84111-84300 (Kategori O), maka isian Nomor 21.9 MPK_STATUS 
+(status
+pekerjaan) harus berkode 4 (buruh/karyawan/pegawai).
+
+✓  Jika pengalaman kerja ART bekerja dengan status pekerjaan "membantu anggota keluarga 
+yang
+bekerja untuk orang lain" (MPK_STATUS kode 9) maka bidang pekerjaan tidak boleh di sektor
+pekerjaan Pemerintahan, Pendidikan (SD/SMP/SMA/Perguruan Tinggi), Kesehatan
+(Puskesmas/Rumah Sakit), dan BUMN/BUMD.
+
+✓  Jika ART bekerja dengan status pekerjaan Pekerja Bebas Non Pertanian (MPK_STATUS kode 6)
+maka 
+lapangan usaha BUKAN A. Pertanian, Kehutanan dan Perikanan (MPK_KBLI di luar rentang
+1111-3279).
+
+✓  Jika ART bekerja dengan status pekerjaan Pekerja Bebas Pertanian (MPK_STATUS kode 5) 
+maka
+lapangan usaha harus A. Pertanian, Kehutanan dan Perikanan (MPK_KBLI pada rentang 1111-
+3279).
+
+Cek MPK_KBLI dengan DEM_EDL (Kesesuaian Lapus dengan Pendidikan Tertinggi).
+
+✓ ART bekerja di lapangan usaha perbankan, administrasi pemerintahan atau lembaga 
+internasional
+(MPK_KBLI kode 64110-64132, 84111-84234 atau 99000) tetapi pendidikan tertinggi yang
+ditamatkan Tidak/belum tamat SD (DEM_EDL kode 1).
+
+131
+
+
+Nomor 21.11. Kode KBJI (DIISI OLEH PML): _ _ _ _ _
+
+Cek MPK_KBJI dengan MPK_KBLI (Kesesuaian Jabatan dengan Lapus).
+
+✓ Jika MPK_KBJI terisi kode 3351 Pengawas Bea Cukai dan Perbatasan, 3352 Petugas Pajak dan 
+Retribusi
+Pemerintah, 3353 Pegawai Pemerintah Bidang Jaminan Sosial, 3354 Pegawai Pemerintah Bidang
+Perijinan, maka Nomor 21.10 MPK_KBLI harus terisi 84111-84300 (Kategori O).
+
+✓ Jika ART bekerja dengan jenis pekerjaan Guru Pendidikan Menengah (MPK_KBJI kode 2330) 
+maka
+lapangan usaha harus pada salah satu dari Pendidikan SMP/Madrasah Tsanawiyah, SMU/Madrasah
+Aliyah, SMK/MA baik dari Pemerintah/Swasta, atau Satuan Pendidikan Kerjasama Menengah
+Atas/Kejuruan/Keagamaan Menengah (MPK_KBLI harus berkode 85112, 85122,85210, 85220, 85230,
+
+85240, 85251, 85252, atau 85270).
+
+✓ Jika ART bekerja dengan jenis pekerjaan Hakim (MPK_KBJI kode 2612) maka lapangan usaha 
+harus
+Lembaga Peradilan (MPK_KBLI berkode 84233).
+
+✓  Jika ART bekerja dengan jenis pekerjaan Manajer Produksi Pertanian Dan Kehutanan, Manajer 
+Produksi
+Penangkapan Dan Budidaya Ikan, Teknisi Pertanian, Teknisi Kehutanan, Pekerja Terampil Pertanian, 
+atau
+Kehutanan dan Perikanan atau Buruh Pertanian (MPK_KBJI kode 1311, 1312, 3142, 3143, 6111-6340 atau
+9211-9216) maka lapangan usaha harus Kategori A. Pertanian, Kehutanan dan Perikanan (MPK_KBLI
+berada pada rentang 01111-03279).
+
+✓ Jika ART bekerja dengan jenis pekerjaan Pengajar Pendidikan Kejuruan (MPK_KBJI kode 2320) 
+maka
+lapangan usaha harus Pendidikan Menengah Kejuruan atau Pendidikan Tinggi Program Akademik/Non
+Akademik Pemerintah/Swasta (MPK_KBLI harus berkode 85230, 85240, 85311, 85312, 85321, atau
+
+85321).
+
+✓ Jika ART bekerja dengan jenis pekerjaan TNI/POLRI (MPK_KBJI kode 0111-0315) maka lapangan 
+usaha
+harus Lembaga Pertahanan dan Angkatan Bersenjata, Angkatan Darat, Angkatan Udara, Angkatan Laut,
+Kepolisian atau Pertahanan Sipil (MPK_KBLI berada pada rentang 84221-84233).
+
+132
+
+
+Nomor 21.11. Kode KBJI (DIISI OLEH PML): _ _ _ _ _
+
+Cek MPK_KBJI dengan MPK_STATUS (Kesesuaian Jabatan dengan Status Pekerjaan).
+
+✓ Jika pengalaman kerja ART bekerja dengan status pekerjaan "membantu anggota keluarga yang
+bekerja 
+untuk orang lain" (MPK_STATUS kode 9) maka jenis pekerjaan MPK_KBJI tidak boleh
+berada di Golongan 0-4.
+
+✓ Jika ART bekerja dengan jenis pekerjaan Dosen/guru, Pegawai/Juru (MPK_KBJI kode 2310, 
+2320,
+
+2330, 2341, 2612, 3152, 3153, 3154, 3118, 3155, 3315, 3323, 3351, 3352, 3353, 3359, 4131, 4211,
+
+4213, 4223, 4224, 4311-4419, 5120, 5411, 5413, 5414, 8311, 8312) maka status pekerjaan tidak
+boleh Berusaha atau Membantu dalam usaha keluarga atau pekerja bebas (MPK_STATUS selain
+kode 1, 2, 3, 5, 6, atau 7).
+
+Cek MPK_KBJI dengan DEM_AGE (Kesesuaian Jabatan dengan Umur).
+
+✓  Cek jika ART bekerja dengan jenis pekerjaan Bintara atau Tamtama TNI/POLRI (MPK_KBJI kode
+211-315) tetapi 
+umur kurang dari 16 tahun (DEM_AGE terisi 0-15 tahun 🡪 seharusnya minimal 16
+tahun.
+
+✓  Cek jika ART bekerja dengan jenis pekerjaan golongan Manajer, Profesional atau Teknisi dan
+Asisten 
+Profesional (MPK_KBJI kode 1111-1431, 2111-2356, 2411-2643 atau 3111-3413) tetapi umur
+kurang dari 15 tahun (DEM_AGE terisi 0-14 tahun) 🡪 seharusnya minimal 15 tahun.
+
+✓ Cek jika ART bekerja dengan jenis pekerjaan Perwira TNI/POLRI (MPK_KBJI kode 111-115) 
+tetapi
+
+umur kurang dari 18 tahun (DEM_AGE terisi 0-17 tahun) 🡪 seharusnya minimal 18 tahun.
+
+133
+
+
+Nomor 21.11. Kode KBJI (DIISI OLEH PML): _ _ _ _ _
+
+Cek MPK_KBJI dengan DEM_EDL (Kesesuaian Jabatan dengan Pendidikan Tertinggi).
+
+✓ Jika jenis jabatan adalah:
+
+� Perwira TNI/POLRI (0111, 0112, 0113, 0114, 0115)
+
+� Pejabat Tinggi Pemerintah (1112)
+
+� Tenaga profesional (kode 2211, 2212, 2250, 2261, 2262, 2310, 2330, 2341, 2411, 2611, 
+2631,
+
+2632, 2634)
+
+maka pendidikan tertinggi yang ditamatkan minimal Diploma IV (Nomor 3.2 berkode 8-12).
+
+✓  Jika ART bekerja dengan jenis pekerjaan Perwira atau Bintara atau Tamtama TNI/POLRI
+(MPK_KBJI kode 0111-0315) maka pendidikan tertinggi yang ditamatkan tidak boleh SD kebawah
+(DEM_EDL selain kode 1 atau 2).
+
+✓  Jika ART bekerja dengan jenis pekerjaan golongan pokok manajer (MPK_KBJI kode 1111, 1112, 
+2111-
+2356, 2411-2643) maka pendidikan tertinggi yang ditamatkan tidak boleh SMP kebawah
+(DEM_EDL selain kode 1,2 atau 3).
+
+✓  Jika ART bekerja dengan jenis pekerjaan golongan pokok manajer (MPK_KBJI kode 1113-1431) 
+maka
+pendidikan tertinggi yang ditamatkan tidak boleh Tidak/belum tamat SD (DEM_EDL selain kode 1).
+
+✓ Jika ART bekerja dengan jenis pekerjaan Perwira TNI/POLRI (MPK_KBJI kode 111-115) 
+maka
+
+pendidikan tertinggi yang ditamatkan tidak boleh SMP kebawah (DEM_EDL selain kode 1, 2, atau 3).
+
+134
+
+
+Nomor 21.12. Apakah alasan utama (NAMA) berhenti bekerja?
+
+✓ Pastikan jawaban yang ditulis pada kode 8 bukan merupakan jawaban dari kode 1
+sampai 7 yang ditulis ulang dengan kalimat yang berbeda.
+
+✓ Cek alasan berhenti dengan status pekerjaan (21.9). Anomali: Alasan berhenti tidak
+sesuai dengan status (misal tidak mungkin “habis kontrak” tetapi status berusaha
+sendiri).
+
+✓ Jika: MPK_ALSN=1,2 maka MPK_STATUS selain kode 4 🡪 Alasan berhenti bekerja
+karena PHK dan diberhentikan hanya untuk yang berstatus
+buruh/karyawan/pegawai.
+
+135
+
+
+MODUL 22.
+
+KEGIATAN LAIN (MKL)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+Nomor 22.1. Dalam seminggu terakhir, apakah (NAMA) bersekolah? (baik tatap muka maupun
+pembelajaran jarak jauh)
+
+Nomor 22.2. Dalam seminggu terakhir, apakah (NAMA) mengurus rumah tangga?
+Nomor 22.3. Dalam seminggu terakhir, apakah (NAMA) melakukan kegiatan lainnya?
+
+•  Jika Nomor 22.1 s.d. 22.3 semua berkode 2 atau Nomor 22.4 berkode 4. TIDAK MELAKUKAN
+KETIGA KEGIATAN DI ATAS, pastikan kembali kondisi kesehatan responden, kecil kemungkinkan
+responden sehat tidak melakukan kegiatan apapun dalam seminggu terakhir.
+
+Nomor 22.1. Dalam seminggu terakhir, apakah (NAMA) bersekolah? (baik tatap muka
+
+maupun pembelajaran jarak jauh)
+
+✓  Jika isian Nomor 3.1 bersekolah = 1 “BELUM BERSEKOLAH” atau 3 “TIDAK BERSEKOLAH
+LAGI”, maka Nomor 22.1 seharusnya 2 “TIDAK” begitu pula sebaliknya Jika Nomor 22.1 = 1 “YA”
+maka pastikan lagi isian Nomor 3.1.
+
+✓ ART lanjut usia “bersekolah”, cek apakah salah tafsir belajar/kursus pengajian/ibadah
+
+dianggap sekolah 🡪 Koreksi ke Nomor 22.3.
+
+✓ Jika semua ART anak usia 5-18 tahun tidak sekolah 🡪 cek apakah anak sekolah
+nonformal/belum masuk 
+sekolah/libur.
+
+✓  Jika ART bekerja penuh waktu dan Nomor 22.1 “YA”, maka cek apakah bersekolah yang
+
+dimaksud pelatihan/kursus/sejenisnya atau memang melanjutkan studi atau salah input.
+
+137
+
+
+Nomor 22.2. Dalam seminggu terakhir, apakah (NAMA) mengurus rumah tangga?
+
+✓  “Mengurus rumah tangga” tapi umur <10 tahun, harap dipastikan kembali.
+
+✓ Tekankan perbedaan antara “mengurus rumah tangga” (non-ekonomi) dan “membantu
+
+usaha keluarga bekerja di warung” (ekonomi → masuk modul bekerja).
+
+Nomor 22.3. Dalam seminggu terakhir, apakah (NAMA) melakukan kegiatan lainnya?
+
+✓ Usahakan PPL memberi keterangan/catatan kegiatan lainnya itu apa.
+
+✓  Untuk anak kecil (<10 tahun), pastikan PPL tidak menganggap kegiatan bermain sebagai
+
+“kegiatan lainnya”.
+
+Nomor 22.4. Dari kegiatan bersekolah, mengurus rumah tangga, dan kegiatan lainnya,
+kegiatan mana yang menggunakan waktu terbanyak dalam seminggu terakhir?
+
+✓ Pastikan kembali jika responden berjenis kelamin laki-laki dan kegiatan yang
+menggunakan waktu terbanyak dalam seminggu terakhir adalah mengurus rumah
+tangga.
+
+138
+
+
+MODUL 23.
+
+PENGALAMAN KERJA DI
+LUAR NEGERI (PKLN)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+Cek kembali isian secara rinci pada modul ini terutama apabila pemberi informasi bukan
+ART yang bersangkutan.
+
+Nomor 23.1. Apakah (NAMA) pernah berangkat ke luar negeri untuk bekerja sebagai
+buruh/karyawan/pegawai?
+
+Cek kewajaran isian:
+
+✓ Jika pada Modul Migrasi ada isian pernah bermigrasi ke luar negeri 5 tahun terakhir, 
+pastikan
+apakah tujuannya bekerja.
+
+Nomor 23.2. Kapan (NAMA) berangkat ke luar negeri untuk bekerja?
+
+Jika (NAMA) berangkat keluar negeri beberapa kali, catat keberangkatan terakhir.
+
+✓ Cek konsistensi masa kerja pada modul 12 dengan tahun keberangkatan.
+
+✓  Cek tahun keberangkatan dengan tahun lahir 🡪 untuk mendapat umur saat berangkat. Umur yang
+wajar seharusnya 
+minimal 15 tahun (Umur berangkat ≥ 15 th). 🡪 Koreksi umur/lamanya kerja jika
+tidak masuk akal.
+
+✓  Jika tahun keberangkatan pada rentang 2016 s.d. 2021 (dengan asumsi lama kerja rata-rata
+pekerja 
+migran Indonesia 2-4 tahun), maka cek apakah pada modul migrasi ada isian pernah
+bermigrasi ke luar negeri dalam 5 tahun terakhir.
+
+✓ Umur saat keberangkatan yang ideal adalah 18 - 45 tahun. Jika umur saat berangkat > 50 tahun 
+→
+
+perlu klarifikasi (mungkin berusaha).
+
+140
+
+
+Nomor 23.3. Di negara mana (NAMA) bekerja (pada keberangkatan terakhir)?
+
+Jika pada keberangkatan terakhir bekerja di beberapa negara, catat negara tujuan pertama.
+
+✓ Pastikan isian “negara” sudah sesuai. Periksa kewajaran negara tujuan penempatan pekerja 
+migran
+
+yang lazim di daerah masing-masing.
+
+✓  Untuk isian negara Republik Rakyat Tiongkok, pastikan kembali apakah sudah sesuai atau 
+justru
+negara lain yang sejenis seperti Hongkong, Taiwan, dan sebagainya.
+
+✓ Untuk isian negara Arab, pastikan kembali apakah Arab Saudi atau Uni Emirat Arab.
+
+✓  Jika ada isian Korea Utara, harap dicek kembali. Seharusnya tidak ada pekerja migran 
+Indonesia
+(PMI) di Korea Utara; program penempatan PMI secara resmi hanya ditujukan untuk Korea Selatan.
+
+✓  Apabila isian negara termasuk daftar negara yang tidak lazim/tidak masuk dalam daftar negara
+penempatan pada 
+https://www.kp2mi.go.id/dashboard-publik (periode data 2007-2025) 🡪 lakukan
+konfirmasi ulang.
+
+Nomor 23.4 s.d Nomor 23.6
+
+✓ Jika isian deskripsi masih meragukan atau kurang jelas, dapat mengonfirmasi kepada petugas 
+pencacah.
+
+✓ Cek kewajaran jabatan, komoditas, dan bidang pekerjaan dengan pendidikan ART 
+tersebut.
+
+✓ Jenis Pekerjaan: PRT, operator pabrik, perawat, buruh kebun, pekerja konstruksi, pelayan restoran,
+caregiver. 
+Pekerjaan tidak sesuai konteks (misal: “petani sawah” dan “penjual warung sendiri” di luar
+negeri) 🡪 cek lagi.
+
+✓ Sektor Usaha: Rumah tangga, manufaktur, jasa perawatan, konstruksi, pertanian, perikanan. 
+Tambahkan
+keternagan lengkap uraian pekerjaan.
+
+✓ Cek konsistensi gender: Pekerja PRT umumnya perempuan; konstruksi laki-laki.
+
+141
+
+
+Nomor 23.7. KODE KBLI (DIISI OLEH PML): ______
+
+✓  Pastikan isian KBLI sudah sesuai antara deskripsi pada Nomor 23.4 sampai Nomor 23.6
+dengan Buku Kode.
+
+Nomor 23.8. KODE KBJI (DIISI OLEH PML): ______
+
+✓ Jika jenis jabatan adalah tenaga profesional (kode 2211, 2212, 2250, 2261,
+
+2262, 2310, 2330, 2341, 2411, 2611, 2631, 2632, 2634) maka pendidikan
+
+tertinggi yang ditamatkan minimal Diploma IV (Nomor 3.2 berkode 8-12).
+
+✓ Jika Nomor ini terisi kode 6111-6340 dan 9211-9216, maka Nomor 23.7 harus
+terisi 01111-03279 (Kategori A).
+
+Nomor 23.9. Bagaimana (NAMA) mendapatkan pekerjaan tersebut?
+
+✓ Pastikan jawaban yang ditulis pada kode 10 bukan merupakan jawaban dari kode 1
+sampai 9 yang ditulis ulang dengan kalimat yang berbeda.
+
+142
+
+
+Nomor 23.10. Bagaimana (NAMA) masuk ke (NEGARA TERAKHIR) untuk
+mendapatkan pekerjaan tersebut?
+
+✓ Jika pemberi informasi adalah responden yang bersangkutan, maka jawaban Nomor ini
+
+tidak boleh berkode 97 (Tidak Tahu).
+
+Nomor 23.11. Secara total, berapa rupiah biaya yang (NAMA) bayarkan untuk
+mendapatkan pekerjaan pertama di negara tersebut?
+
+Periksa kewajaran besarnya uang yang dibayarkan untuk mendapatkan pekerjaan di luar negeri:
+
+✓ Jika isiannya 0 (nol), pastikan telah ada catatan yang menjelaskan bagaimana ART dapat
+memperoleh pekerjaan di luar negeri tanpa mengeluarkan biaya apapun, meskipun hanya
+biaya transportasi.
+
+✓ Biaya yang bayarkan sewajarnya berada dalam range Rp300.000 s.d. Rp200.000.000.
+
+✓ Catatan: Jika terdapat potongan atau pengembalian yang harus dibayarkan dari gaji bulanan
+kepada 
+pemberi kerja untuk seluruh atau sebagian komponen biaya rekrutmen, maka biaya
+tersebut tetap harus diperkirakan.
+
+✓ Syarat biaya rekrutmen bisa terisi 0 (nol) adalah:
+
+� Biaya ditanggung oleh pemberi kerja, terlepas dari siapa yang membayar uang pembelian
+tiket, visa dll.
+
+� Tidak ada potongan/pengembalian seluruh atau sebagian komponen biaya rekrutmen
+
+yang harus dibayarkan oleh pekerja dari gaji bulanannya.
+
+143
+
+
+Nomor 23.12. Berapa rupiah rata-rata upah/gaji bulanan yang (NAMA) peroleh dalam tahun
+pertama bekerja?
+
+Periksa kewajaran gaji bulanan yang diperoleh dalam tahun pertama bekerja tersebut.
+
+✓ Isian tidak mungkin 0 (nol) karena meskipun seluruh upah/gaji ditahan oleh
+majikan/perusahaan/pemberi kerja karena biaya rekrutmen, penghasilan bulanan
+pekerja yang akan dicatat adalah berapa penghasilannya jika tidak ada pemotongan
+tersebut.
+
+✓ Upah/gaji bulanan berada dalam range Rp300.000 s.d. Rp200.000.000.
+
+✓ Cek nilai ekstrem rendah misal nilai upah <Rp 300 ribu tidak realistis → apakah belum
+
+dibayarkan/masih mengandung potongan? Klarifikasi nilai & konversi kurs.
+
+✓  Cek nilai ekstrem tinggi misal nilai upah (>Rp200 juta) → harus dicek satuan atau 
+konteks
+pekerjaan. Apakah ini nilai upah tahunan atau upah yang dirapel dalam beberapa bulan,
+cek juga kewajaran dengan jabatan dan bidang usahanya saat bekerja di luar negeri.
+Klarifikasi nilai & konversi kurs.
+
+✓ Bandingkan biaya rekrutmen (23.11) dengan upah bulanan (23.12): Idealnya, jika biaya
+sangat besar, maka upah bulanan harus cukup untuk membayar balik atau minimal
+wajar. Jika upah yang diisi sangat rendah sementara biaya rekrutmen tingginya besar →
+inkonsistensi.
+
+144
+
+
+MODUL 24.
+
+SUMBER PENDAPATAN
+RUMAH TANGGA (HLL)
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+
+Nomor 24. Dalam 12 bulan terakhir, apa saja sumber pendapatan rumah tangga ini?
+
+✓  Nomor 24.1.a s.d. Nomor 24.1.d merupakan sumber pendapatan dari usaha/pekerjaan.
+
+✓  Nomor 24.1.e s.d. Nomor 24.1.i merupakan pendapatan berupa transfer (kiriman) dan
+pendapatan pasif lainnya.
+
+✓  Periksa konsistensi isian Nomor 24.1 dengan seluruh pekerjaan ART, misal dalam 1 rumah
+tangga 
+ada yang bekerja di usaha pertanian, usaha warung, dan satpam, maka minimal 24.1.a,
+24.1.b, atau 24.1.c berkode 1
+
+✓  Nomor 24.1.j Sumber pendapatan lainnya. Pastikan jawaban yang ditulis pada kode 24.1.j
+bukan 
+merupakan jawaban dari Nomor 24.1.a sampai 24.1.i yang ditulis ulang dengan kalimat
+yang berbeda.
+
+✓  Pastikan minimal salah satu sumber pendapatan “YA”.
+
+✓ Cek apakah Nomor 24.1.a (Pendapatan usaha rumah tangga pertanian) seharusnya “YA”, 
+jika
+
+terdapat minimal salah satu ART dengan isian:
+
+� Nomor 7.2 (menjalankan usaha, bertani atau melakukan kegiatan lainnya untuk
+memperoleh keuntungan/pendapatan yang dilakukan paling sedikit satu jam) = “YA” dan
+Nomor 9.1.a s.d. 9.1.g (AGF_CHK atau bidang pekerjaan pertanian) minimal salah satu
+berisi “YA”
+
+146
+
+
+Nomor 24. Dalam 12 bulan terakhir, apa saja sumber pendapatan rumah tangga ini?
+
+✓ Cek apakah Nomor 24.1.b (Pendapatan usaha rumah tangga non-pertanian) seharusnya
+
+“YA”, jika terdapat minimal salah satu ART dengan isian:
+
+� Nomor 7.2 (ATW_PFT atau menjalankan usaha, bertani atau melakukan kegiatan
+lainnya untuk memperoleh keuntungan/pendapatan yang dilakukan paling sedikit
+satu jam) = “YA” dan Nomor 9.1.h (AGF_CHK atau bidang pekerjaan nonpertanian)
+berisi “YA”
+
+✓ Cek apakah Nomor 24.1.c (Penghasilan dari pekerjaan yang dibayar (dikerjakan oleh
+anggota rumah tangga atau Anda sendiri)) seharusnya “YA”, jika terdapat minimal salah
+satu ART dengan isian:
+
+� Nomor 10.14.a – 10.14.i (bentuk pembayaran/pengupahan dari pekerjaan/usaha
+
+utama yang diterima) minimal salah satu berisi “YA”
+
+� Nomor 18.1.a – 18.1.i (bentuk pembayaran/pengupahan dari pekerjaan/usaha
+
+tambahan utama yang diterima) minimal salah satu berisi “YA”
+
+147
+
+
+Nomor 24. Dalam 12 bulan terakhir, apa saja sumber pendapatan rumah tangga ini?
+
+✓ Cek apakah Nomor 24.1.d (Bahan pangan yang dihasilkan oleh rumah tangga dari
+pertanian, peternakan atau perikanan) seharusnya “YA”, jika terdapat minimal salah satu
+ART dengan isian:
+
+� Nomor 9.2 (barang/produk yang dihasilkan dari pekerjaan/ kegiatan di bidang
+pertanian digunakan untuk) = 2 atau 3 atau 4 (sebagain atau seluruhnya dikonsumsi
+rumah tangga)
+
+✓  Cek kembali jika Nomor 24.1.e (Uang atau kiriman dari orang yang tinggal di luar negeri) =
+“YA” 
+dan Modul 23.1 (pernah berangkat ke luar negeri untuk bekerja sebagai
+buruh/karyawan/pegawai) = “YA”:
+
+� Apakah yang dimaksud dengan kiriman dari luar negeri itu dari ART bersangkutan
+(pada modul 23) 🡪 jika iya, ubah 24.1.e menjadi “TIDAK” karena ART yang tercatat di
+modul 23 sudah dipastikan telah kembali ke Indonesia dalam 12 bulan terakhir. 🡪 jika
+tidak dan ternyata kiriman tersebut dari anggota keluarga/kerabat lain yang di luar
+negeri, maka isian Nomor 24.1.e sudah tepat
+
+148
+
+
+CATATAN
+
+� Selalu catat hasil klarifikasi.
+
+� PML wajib menuliskan “catatan pemeriksaan” di
+catatan jika menemukan nilai ekstrem tapi
+sudah dikonfirmasi benar.
+
+
+150
+

@@ -1,0 +1,370 @@
+09
+
+TATA CARA PENGISIAN
+
+E-FORM SAK.FEB26  -AK
+
+
+STRUKTUR E-FORM SAK.FEB26-AK
+
+
+E-Form SAK.FEB26-AK digunakan untuk
+
+mencatat:
+
+•  keterangan  semua  anggota  rumah
+tangga,
+
+•  informasi lebih lanjut untuk setiap
+anggota rumah tangga usia 5 tahun
+ke atas dan 15 tahun ke atas, serta
+
+•  keterangan sumber pendapatan dari
+rumah tangga terpilih
+
+WAKTU MULAI
+
+I. PENGENALAN TEMPAT, WAKTU PENDATAAN,
+RINGKASAN
+
+II. KETERANGAN ANGGOTA RUMAH TANGGA
+
+III. KETERANGAN RUMAH TANGGA, CATATAN,
+NAMA DAN NOMOR HP PEMBERI INFORMASI
+
+UTAMA
+
+WAKTU SELESAI WAWANCARA
+
+2
+
+
+PETUNJUK PENGISIAN E-FORM SAK.FEB26-AK [1]
+
+
+1  • Seluruh isian pada
+aplikasi FASIH
+Pendataan wajib
+menggunakan
+Bahasa Indonesia
+
+yang baik dan benar.
+
+• Singkatan harus
+mengikuti bentuk
+baku.
+
+• Nama yang terlalu
+panjang boleh
+disingkat, selama
+bentuk singkatnya
+tetap mudah
+dikenali.
+
+2   Sebelum pendataan
+di SLS sampel, PPL
+harus memeriksa
+keterangan wilayah
+yang muncul
+
+otomatis pada E-
+Form SAK.FEB26-AK.
+
+3   • Wawancara dimulai dengan mencatat
+waktu mulai serta memeriksa kembali isian
+pengenalan tempat rumah tangga sampel.
+
+• Isi terlebih dahulu hasil kunjungan, nama
+kepala rumah tangga (hasil pendataan), dan
+alamat lengkap rumah tangga.
+
+• Tandai lokasi rumah tangga sampel
+
+melalui fitur penandaan lokasi.
+
+• Lanjutkan dengan mengisi daftar anggota
+
+rumah tangga.
+
+• Kumpulkan informasi untuk setiap anggota
+berusia 5 tahun ke atas, termasuk
+keterangan tambahan yang diperlukan.
+
+3
+
+
+PETUNJUK PENGISIAN E-FORM SAK.FEB26-AK [2]
+
+
+4  PPL harus teliti dalam melakukan
+pengisian jawaban dan memperbaiki
+jika terdapat kesalahan sebelum
+melakukan pengiriman atau submit.
+
+5  • Pertanyaan harus disampaikan sesuai
+alur yang muncul pada E-Form
+SAK.FEB26-AK di aplikasi FASIH
+Pendataan.
+
+• Pastikan setiap pertanyaan diisi dengan
+
+benar sebelum melanjutkan.
+
+• Lanjutkan ke pertanyaan berikutnya
+mengikuti aturan (rule) yang telah
+ditetapkan dalam aplikasi.
+
+4
+
+
+PETUNJUK PENGISIAN E-FORM SAK.FEB26-AK [3]
+
+6  PPL membacakan setiap kalimat pada pilihan jawaban jika menggunakan huruf kecil dan tidak
+membacakan kalimat pada pilihan jawaban jika menggunakan HURUF KAPITAL.
+
+HURUF
+
+KAPITAL
+
+Huruf kecil
+
+5
+
+
+PETUNJUK PENGISIAN E-FORM SAK.FEB26-AK [4]
+
+• Daftar anggota rumah tangga diisi berdasarkan
+keterangan  kepala  rumah  tangga  atau  anggota
+rumah tangga lain yang berusia minimal 10 tahun.
+
+• Keterangan setiap anggota berusia 5 tahun ke
+atas  diambil  langsung  dari  anggota  yang
+bersangkutan.
+
+•  Jika  tidak  memungkinkan,  informasi  dapat
+diperoleh dari anggota rumah tangga lain yang
+memahami kondisi ketenagakerjaan responden.
+
+6
+
+
+KONSEP KEPENDUDUKAN DAN CAKUPAN PENDATAAN
+
+• Konsep kependudukan Sakernas Februari 2026
+
+mengacu pada konsep SP2020.
+
+• Dua konsep digunakan sekaligus, yaitu:
+
+– De jure: seseorang dianggap penduduk di tempat
+
+biasa ia tinggal (usual residence).
+
+– De facto: seseorang dicatat sesuai lokasi
+keberadaannya saat pendataan.
+
+7
+
+
+PENDUDUK [1]
+
+
+• Responden Sakernas adalah penduduk yang
+
+tinggal di SLS sampel.
+
+• Penduduk mencakup WNI dan orang asing
+
+yang bertempat tinggal di wilayah Indonesia.
+
+• Orang yang tinggal tetap di SLS sampel,
+termasuk penghuni rumah kontrak atau sewa
+(tahunan/bulanan), dianggap sebagai
+penduduk     setempat dan didata.
+
+• Anggota rumah tangga yang bepergian atau
+tinggal di tempat lain selama 1 tahun atau lebih
+tidak dikategorikan sebagai penduduk setempat
+dan tidak didata di Sakernas.
+
+• Orang tersebut dianggap sebagai penduduk di
+
+lokasi tempat tinggal lain yang ditempatinya.
+
+8
+
+
+PENDUDUK [2]
+
+
+Termasuk penduduk setempat
+(dicacah dalam Sakernas):
+
+• Tinggal menetap di lokasi
+
+selama 1 tahun atau lebih.
+
+• Tinggal kurang dari 1 tahun,
+tetapi memiliki rencana menetap
+minimal 1 tahun.
+
+• Sedang bepergian ke wilayah
+lain kurang dari 1 tahun dan tidak
+berniat menetap di wilayah
+tujuan.
+
+Tidak termasuk penduduk setempat (tidak didata dalam Sakernas):
+
+• Tamu yang menginap kurang dari 1 tahun dan tidak berniat
+
+menetap.
+
+• Orang yang bepergian ke wilayah lain selama 1 tahun atau lebih.
+
+• Orang yang pindah dan berniat menetap di wilayah baru meskipun
+
+belum 1 tahun meninggalkan tempat asal.
+
+• Orang yang mengontrak/sewa/kos di wilayah lain meskipun
+
+sesekali pulang ke rumah asal.
+
+• Anggota Korps Diplomatik negara asing beserta anggota rumah
+
+tangganya yang tinggal di Indonesia.
+
+9
+
+
+RUMAH TANGGA BIASA [1]
+
+• Rumah tangga sampel Sakernas adalah rumah
+tangga biasa, yaitu seseorang atau sekelompok
+orang yang menempati sebagian/seluruh bangunan
+dan biasanya tinggal serta makan bersama dari satu
+dapur.
+
+• Anggota rumah tangga mencakup semua orang
+yang biasanya bertempat tinggal di rumah tersebut
+atau makan dari satu dapur, baik yang hadir saat
+pendataan maupun yang sedang tidak berada di
+rumah.
+
+• Satu dapur berarti pengurusan kebutuhan sehari-
+
+hari dikelola secara bersama.
+
+10
+
+
+RUMAH TANGGA BIASA [2]
+
+• Satu rumah tangga biasa dapat berisi satu atau
+
+lebih anggota.
+
+• Rumah tangga dapat terdiri dari keluarga inti
+(bapak, ibu, anak), tetapi rumah tangga tidak selalu
+sama dengan keluarga, dan sebaliknya keluarga
+tidak selalu merupakan satu rumah tangga.
+
+• Unit sampel Sakernas menekankan pada
+pengelolaan kebutuhan sehari-hari secara bersama
+(satu dapur), bukan pada hubungan kekeluargaan.
+
+11
+
+
+RUMAH TANGGA BIASA [3]
+
+
+Termasuk rumah tangga biasa dan didata
+dalam Sakernas:
+
+• Seseorang yang menyewa kamar/sebagian
+bangunan dan mengurus makan sendiri
+dianggap satu rumah tangga biasa.
+
+• Keluarga yang tinggal di dua bangunan
+berbeda tetapi masih dalam SLS yang sama
+dan makan dari satu dapur dihitung sebagai
+satu rumah tangga biasa.
+
+• Indekos dengan fasilitas makan dan
+jumlah penyewa kurang dari 10 orang
+dianggap satu rumah tangga biasa;
+penyewa dihitung sebagai anggota rumah
+tangga pemilik kos.
+
+• Jika indekos dengan fasilitas makan memiliki 10
+penyewa atau lebih, maka pemilik kos menjadi satu
+rumah tangga biasa, sedangkan para penyewa dihitung
+sebagai rumah tangga khusus dan tidak dicacah.
+
+• Sekelompok orang yang tinggal satu kamar tetapi
+masing-masing mengatur makan sendiri tetap dicatat
+sebagai satu rumah tangga biasa; KRT ditentukan
+berdasarkan kesepakatan (misal yang dituakan).
+
+• Pengurus asrama, panti asuhan, lembaga
+pemasyarakatan, dan sejenisnya yang tinggal sendiri atau
+bersama keluarga dihitung sebagai satu rumah tangga
+biasa.
+
+12
+
+
+KASUS TERTENTU
+
+
+a. Orang yang bekerja di luar SLS
+
+• Jika pulang minimal seminggu sekali secara rutin,
+
+tetap dianggap penduduk setempat dan dicacah.
+
+• Jika pulang lebih jarang dari seminggu sekali, tidak
+
+dianggap penduduk setempat dan tidak dicacah.
+
+b. Anak SD/SMP/SMA yang sekolah di tempat lain dan
+tidak tinggal bersama orang tuanya/rumah tangganya
+
+• Tetap dicatat sebagai anggota rumah tangga orang
+tuanya, termasuk yang bersekolah di boarding school
+atau pesantren.
+
+• Jika sejak lahir tinggal dengan keluarga lain (misal
+
+nenek), dicatat di rumah tangga keluarga lain tersebut.
+
+• Jika bersekolah dan menetap di luar negeri, tidak
+
+dicatat sebagai ART.
+
+c. Sekolah berasrama non-formal (misal
+pesantren non-ijazah)
+
+• Usia < 18 tahun: dicatat di rumah
+
+keluarganya.
+
+• Usia ≥ 18 tahun: tidak dicatat di
+
+rumah keluarganya.
+
+d. Mahasiswa/mahasiswi
+
+• Yang kuliah di daerah lain dan tidak
+tinggal bersama keluarga (misal kos),
+tidak dianggap penduduk SLS asal.
+
+• Mereka dicatat sebagai penduduk
+
+di tempat tinggalnya saat kuliah.
+
+13
+
+
+14
+

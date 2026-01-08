@@ -1,0 +1,754 @@
+02
+
+METODOLOGI ROTASI PANEL
+SAKERNAS FEBRUARI 2026
+
+
+
+Outline
+
+Pendahuluan
+Jumlah Sampel
+Stratifikasi
+Kerangka        Sampel
+
+Prosedur Penarikan Sampel
+Sampling Scheme
+Sampling Weight
+
+Estimator
+
+Pembentukan
+Paket Sampel BS
+
+Rotasi Kelompok
+Sampel Rumah
+Tangga
+
+Pemutakhiran
+Frame Rumah
+Tangga
+
+Pemilihan
+Sampel Rumah
+Tangga
+
+Adeolu Eletu              Unsplash
+
+Photo by Adeolu Eletu on Unsplash
+
+
+SAKERNAS FEBRUARI 2026
+
+PENDAHULUAN
+
+
+Kegiatan Sakernas 2026-2028 dilakukan 4
+kali  dalam  setahun  yaitu  pada  bulan
+Februari, Mei, Agustus, dan November.
+
+Unit Observasi
+
+Rumah tangga
+
+Unit Analisis
+
+
+Level
+
+Estimasi
+
+Februari
+Mei
+Agustus
+
+November
+
+provinsi dan nasional
+
+provinsi dan nasional
+kab/kota, provinsi,
+
+dan nasional
+
+provinsi dan nasional
+
+Rumah tangga dan individu
+
+Enumeration Area
+
+Satuan Lingkungan
+Setempat (SLS)
+
+
+JUMLAH SAMPEL
+
+Jumlah sampel Sakernas Februari, Mei, dan November masing-masing 7.740 SLS dengan
+
+77.400 sampel rumah tangga. Sedangkan jumlah sampel untuk Sakernas Agustus sebanyak
+
+30.780 SLS dengan jumlah sampel rumah tangga sebanyak 307.800 rumah tangga.
+
+Pada setiap SLS terpilih dilakukan pemilihan sampel sebanyak 10 rumah tangga.
+
+Sampel SLS Februari merupakan subsampel dari SLS Sakernas Agustus.
+
+Sampel SLS Mei dan November juga merupakan subsampel dari SLS Sakernas Agustus
+
+yang belum terpilih pada Sakernas Februari.
+
+Setiap periode pencacahan juga menghasilkan estimasi untuk level IKN
+
+
+STRATIFIKASI (1)
+
+Stratifikasi   dilakukan   pada  level  EA  SLS  dan  rumah  tangga   di  EA  SLS  terpilih
+
+untuk  menghasilkan   representative   sample  .
+
+1   Stratifikasi   SLS
+
+
+Eksplisit
+
+Seluruh     populasi     SLS    dikelompokkan      menurut     klasifikasi
+
+perkotaan  /pedesaan
+
+
+Implisit
+
+Stratifikasi   didasarkan    indeks   kesejahteraan     rumah   tangga   yang
+bersumber   dari  data  Regsosek   dengan   metode  Index  of Concentration
+
+of  Extreme   (ICE)  dan  strata   lapangan   usaha   yang  bersumber   dari
+DTSEN  .
+
+
+STRATIFIKASI (2)
+
+2   Stratifikasi   Rumah  Tangga
+
+Implisit
+
+Stratifikasi   rumah   tangga   di  SLS   terpilih   yang   didasarkan    tingkat
+pendidikan   kepala  rumah  tangga   untuk  meningkatkan    keterwakilan
+dan  keragaman   karakteristik   social  ekonomi   rumah  tangga  .
+
+
+Kerangka   Sampel
+
+1    Kerangka   Sampel  Pemilihan   Tahap  Pertama
+
+a.  Daftar  EA  SLS  yang  dilengkapi   dengan   informasi   klasifikasi   perkotaan  /pedesaan  , 
+strata
+lapangan   usaha , dan  strata  kesejahteraan   , yang  disebut  sebagai  Master  Frame  .
+
+b.  Daftar  50 %  EA  SLS  yang  terpilih  sebagai   Master  Sampling   Frame   yang  dilengkapi
+dengan   informasi   klasifikasi   perkotaan  /pedesaan  , strata  lapangan   usaha , dan  strata
+kesejahteraan   .
+
+2    Kerangka   Sampel  Pemilihan   Tahap  Kedua
+
+Daftar  populasi  rumah  tangga   yang  dilengkapi   informasi   tingkat  Pendidikan   kepala  
+rumah
+
+tangga  hasil  pemutakhiran   di setiap  EA SLS  terpilih .
+
+
+Prosedur   Penarikan   Sampel   (1)
+
+
+Tahap  1
+
+Memilih sebanyak    𝒏𝒈𝒉 SLS  secara  PPS -systematic   , dengan  size  jumlah
+
+KK secara independen antara perkotaan dan pedesaan dengan terlebih
+dahulu mengurutkan    SLS berdasarkan strata lapangan usaha dan strata
+kesejahteraan   (MSF).
+
+Memilih sejumlah    𝑛′𝑔ℎ SLS sesuai alokasi secara     systematic sampling
+
+untuk kegiatan Sakernas     Agustus   202 6 .
+
+Memilih  3x 𝒏′′𝒈𝒉SLS secara   systematic   dari SLS Sakernas Agustus 202      6
+
+untuk kegiatan Sakernas     Februari, Mei, dan November      sesuai  alokasi  .
+
+Sampel    SLS   hasil   pemilihan    sebelumnya   ,  selanjutnya    diurutkan
+berdasarkan    strata   lapangan    usaha   (implicit  ),  pada   setiap   strata
+perkotaan   dan  strata  perdesaan   (explicit  ) di setiap  kabupaten   /kota  yang
+kemudian    diberikan    penomoran    1  s.d  3,  SLS   berkode    1  untuk
+pencacahan   bulan  Februari  , kode  2 untuk  bulan  Mei, dan  kode  3 untuk
+bulan  November  .
+
+
+Prosedur   Penarikan   Sampel   (2)
+
+Tahap  2
+
+Memilih  10 rumah  tangga  secara  systematic
+sampling   dari hasil  pemutakhiran   pada  setiap  SLS
+terpilih  dengan  terlebih  dahulu  melakukan   implicit
+stratification   menurut  tingkat  pendidikan   kepala
+rumah   tangga  . Sampel  rumah  tangga  untuk
+pelaksanaan   Sakernas  Mei dan November    dipilih
+
+sedemikian   rupa  sehingga   merupakan   rumah  tangga
+yang  berbeda  dengan   Sakernas   Agustus  .
+
+
+Skema  Sampling
+
+
+Tahap
+
+(1)
+
+Unit
+
+(2)
+
+Jumlah  Unit Strata h
+Populasi    Sampel
+
+(3)       (4)
+
+𝑁𝑔ℎ       𝑛𝑔ℎ
+
+Metode Pemilihan
+
+Sampel
+
+(5)
+
+PPS, size
+
+Peluang
+
+(6)
+
+𝑀𝑔ℎ𝑖
+
+𝑚𝑔ℎ
+
+Fraksi
+Sampling
+
+(7)
+
+𝑀𝑔ℎ𝑖
+
+𝑛𝑔ℎ
+
+𝑔ℎ
+
+Keterangan
+
+(8)
+
+Pembentukan        Master
+Sampling   Frame  SLS
+
+
+𝑛𝑔ℎ
+
+𝑛′𝑔ℎ
+
+Systematic
+
+1
+
+𝑛𝑔ℎ
+
+𝑛′𝑔ℎ
+
+𝑛𝑔ℎ
+
+Pemilihan  sampel  SLS  untuk
+Sakernas  Agustus
+
+
+1   SLS
+
+𝑛′𝑔ℎ
+
+3 𝑛′′𝑔ℎ
+
+Systematic
+
+1
+
+𝑛′𝑔ℎ
+
+3𝑛′′𝑔ℎ
+
+𝑛′𝑔ℎ
+
+Pemilihan   sampel  SLS  total
+untuk   Sakernas    Februari  ,
+Mei, dan November
+
+
+3 𝑛′′𝑔ℎ
+
+𝑛′′𝑔ℎ
+
+Systematic
+
+1
+
+3𝑛′′𝑔ℎ
+
+Pemilihan  sampel  SLS untuk
+
+1      Sakernas       Februari  /Mei
+
+3     /November
+
+
+Rumah
+
+2
+
+tangga
+
+𝑢𝑝
+
+𝑔ℎ𝑖
+
+𝑚ഥ
+
+Systematic
+
+1
+
+𝑢𝑝
+
+𝑔ℎ𝑖
+
+𝑚ഥ
+
+𝑢𝑝
+
+𝑔ℎ𝑖
+
+Pemilihan   sampel   rumah
+tangga
+
+
+SAMPLING WEIGHT
+
+
+NONCOVERAGE
+HOUSEHOLDS
+ADJUSTMENT
+
+Adjustment untuk
+mengatasi masalah
+undercoverage
+pemutakhiran
+
+CALIBRATION
+
+Penyesuaian distribusi
+sampel terhadap
+
+4    populasi yang diketahui
+
+
+NONRESPONSE
+ADJUSTMENT
+
+Adjustment untuk
+mengatasi masalah
+nonresponse
+
+DESIGN WEIGHT
+
+Weight berdasarkan
+prosedur pemilihan
+sampel
+
+TRIMMING WEIGHT
+
+Reduksi nilai weight
+
+yang outlier
+
+POST –STRATIFICATION
+
+ADJUSTMENT
+
+Kontrol ulang terhadap
+hasil proyeksi penduduk
+
+11
+
+
+ESTIMATOR
+
+
+𝑌෠ = ෍
+
+𝑊(𝑎𝑑𝑗) 𝑦
+
+• Sakernas  menerapkan  complex  sampling  design,
+
+sehingga  estimasi  standard  error  dapat  dilakukan
+
+
+𝑋෠
+
+𝑔ℎ𝑖𝑗
+
+= ෍
+
+𝑔ℎ𝑖𝑗
+
+𝑊(𝑎𝑑𝑗) 𝑥
+
+𝑔ℎ𝑖𝑗
+
+dengan   beberapa   pendekatan   seperti   Taylor
+Linearization,   Bootstrap,   Jackknife   Replication
+
+Technique, Balanced Repeated Replication, dsb.
+
+
+𝑅෠
+
+𝑔ℎ𝑖𝑗
+
+𝑌෠
+
+= 𝑋෠
+
+𝑔ℎ𝑖𝑗
+
+𝑔ℎ𝑖𝑗
+
+• Penghitungan  estimasi  dan  analisis  lebih  lanjut
+memperhatikan  desain  sampling  yang  diterapkan
+pada Sakernas.
+
+
+PEMBENTUKAN PAKET SAMPEL SLS (1)
+
+Banyaknya Sampel SLS Sakernas Februari Agustus 2026-2028
+Menurut                          Paket Sampel
+
+
+Kelompok
+
+Paket Sampel
+
+SLS
+
+Jumlah Sampel SLS
+
+Per Paket       Per Kelompok        Total
+
+
+1
+
+Estimasi         2
+
+Provinsi         3
+
+1.935
+
+1.935
+
+1.935
+
+7.740
+
+4           1.935                          30.780
+
+5          7.680
+
+
+Komplemen        6
+
+7.680
+
+23.040
+
+7          7.680
+
+
+PEMBENTUKAN PAKET SAMPEL SLS (2)
+
+Banyaknya Sampel SLS Sakernas Mei dan Sakernas November 2026-2028
+Menurut Paket Sampel
+
+
+Kelompok
+
+Paket Sampel
+SLS
+
+Jumlah Sampel SLS
+
+Per Paket     Per Kelompok       Total
+
+
+8
+
+Mei Estimasi        9
+
+Provinsi         10
+
+11
+
+12
+
+November         13
+
+Estimasi         14
+
+Provinsi
+
+15
+
+1.935
+
+1.935
+
+1.935
+
+1.935
+
+1.935
+
+1.935
+
+1.935
+
+1.935
+
+7.740
+
+7.740
+
+7.740
+
+7.740
+
+
+PEMUTAKHIRAN FRAME RUMAH TANGGA
+
+Untuk pelaksanaan Sakernas 2026—2028 pemutakhiran frame rumah tangga dilakukan
+
+pada setiap SLS terpilih pada setiap periode pencacahan.
+
+Selanjutnya frame hasil pemuktahiran digunakan untuk dasar penarikan sampel rumah
+tangga dan pembentukan kelompok sampel rumah tangga.
+
+Hasil pemutakhiran rumahtangga Februari 2026 akan dimutakhirkan lagi sebelum
+pelaksanaan triwulan-triwulan berikutnya.
+
+
+ROTASI DAN PEMBENTUKAN KELOMPOK SAMPEL
+
+RUMAH TANGGA (1)
+
+Pengaturan Rotasi Kelompok Sampel Rumah Tangga
+
+Sakernas Februari dan Agustus
+
+
+Kelompok SLS
+
+SLS untuk estimasi level
+provinsi
+
+SLS untuk estimasi level
+kab/kota
+
+Paket Sampel SLS
+1
+
+1.935 SLS
+
+2
+
+1.935 SLS
+
+3
+
+1.935 SLS
+
+4
+
+1.935 SLS
+
+5
+
+7.680 SLS
+
+6
+
+7.680 SLS
+
+7
+
+7.680 SLS
+
+2026
+
+Feb    Agst
+
+A     E+
+
+B     B+
+
+C     C+
+
+D     D+
+
+AA
+
+BB
+
+CC
+
+2027
+
+Feb    Agst
+
+E+     E+
+
+F+     F+
+
+C+     G+
+
+D+     D+
+
+DD+
+
+BB+
+
+CC+
+
+2028
+
+Feb    Agst
+
+E+     I+
+
+F+     F+
+
+G+    G+
+
+H+    H+
+
+DD+
+
+EE+
+
+CC+
+
+
+ROTASI DAN PEMBENTUKAN KELOMPOK SAMPEL
+
+RUMAH TANGGA (2)
+
+
+Kelompok SLS    Paket
+
+Pengaturan Rotasi Kelompok Sampel Rumah
+Tangga Mei dan November
+
+Mei              Kelompok SLS     Paket
+
+November
+
+
+Sampel SLS
+
+8
+
+1.935 SLS
+
+2026
+
+J
+
+2027
+
+N+
+
+2028
+
+N+
+
+Sampel SLS
+
+12
+
+1.935 SLS
+
+2026
+
+P
+
+2027
+
+T+
+
+2028
+
+T+
+
+
+SLS untuk
+estimasi level
+provinsi Mei
+
+9
+
+1.935 SLS     K      K+       O+
+
+10
+
+1.935 SLS     L      L+       L+
+
+SLS untuk
+estimasi level
+provinsi
+November
+
+13
+
+Q
+
+1.935 SLS
+
+14
+
+R
+
+1.935 SLS
+
+Q+     U+
+
+R+     R+
+
+
+11
+
+1.935 SLS     M      M+      M+
+
+15
+
+S
+
+1.935 SLS
+
+S+     T+
+
+
+18
+

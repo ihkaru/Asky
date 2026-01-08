@@ -1,0 +1,266 @@
+25
+
+MODUL 16 - PEKERJAAN UTAMA   –
+
+STATUS TEMPAT KERJA (MJL)
+
+
+PEKERJAAN UTAMA-STATUS TEMPAT KERJA (MJL)
+
+□ Modul ini mencakup pertanyaan untuk
+mengetahui legalitas dari unit ekonomi
+tempat pekerjaan utama responden umur 15
+tahun ke atas yang pekerjaan utamanya di
+sektor swasta.
+
+□ Modul ini dirancang untuk menerapkan
+definisi yang terkandung dalam Resolusi ILO
+ICLS ke-21 melalui penggabungan dengan
+modul lain yang berkaitan dengan pekerjaan
+di sektor informal dan pekerja independen.
+
+2
+
+
+Nomor 16.1 (MJL_REGI)
+
+� Tujuan dari pertanyaan nomor 16.1 adalah untuk:
+
+1)  Mengidentifikasi penduduk yang bekerja di sektor informal.
+
+2) Memperoleh informasi terkait pendaftaran usaha/perusahaan tempat responden
+bekerja pada sistem perizinan.
+
+3) Memperoleh  informasi  apakah  responden  adalah  Wirausaha  Pemula  atau
+
+Wirausaha Mapan.
+
+3
+
+
+Nomor 16.1 (MJL_REGI)
+
+Menurut Perpres No. 2 tahun 2022 tentang Pengembangan Kewirausahaan Nasional tahun
+
+2021-2024:
+
+� Wirausaha Pemula adalah Wirausaha yang merintis usahanya menuju Wirausaha Mapan
+dan  usahanya  telah  terdaftar  pada  sistem  perizinan  berusaha  terintegrasi  secara
+elektronik.
+
+� Wirausaha Mapan adalah Wirausaha yang usahanya telah berlangsung dalam jangka
+waktu lebih dari 42 (empat puluh dua) bulan sejak usahanya terdaftar pada sistem
+perizinan berusaha terintegrasi secara elektronik dan usahanya berkembang. Usaha yang
+berkembang ditandai dengan bertambahnya karyawan, investasi, omset, atau jumlah lokasi
+
+usaha. Isikan jawaban bulan dan tahun pada kotak yang disediakan.                   ₄
+
+
+Nomor 16.1 (MJL_REGI)
+
+Perizinan Berusaha
+
+Adalah legalitas yang diberikan kepada
+wirausaha untuk memulai dan menjalankan
+usaha dan/atau kegiatannya.
+
+Usaha/Perusahaan berstatus Terdaftar
+
+Jika telah melakukan pendaftaran nama perusahaan dan memenuhi persyaratan untuk
+memperoleh dokumen resmi, seperti Nomor Induk Berusaha (NIB), Tanda Daftar Perusahaan
+(TDP),     Izin Usaha Mikro Kecil (IUMK), Surat Keterangan Domisili Usaha (SKDU), Surat Izin Tempat
+Usaha (SITU), Surat Izin Prinsip, Surat Izin Usaha Industri (SIUI), Surat Izin Usaha Perdagangan
+(SIUP), Surat Izin Usaha Jasa Konstruksi (SIUJK), HO (Surat Izin Gangguan), Izin BPOM, Sertifikat
+Laik Fungsi (SLF), Tanda Daftar Usaha Pariwisata (TDUP), dan izin usaha lain.
+
+
+Peraturan Pemerintah (PP) Nomor 28 Tahun 2025
+
+Penyelenggaraan Perizinan Berusaha Berbasis Risiko
+
+Izin usaha diatur dalam Peraturan Pemerintah No 28 Tahun 2025. Salah satu
+penyelenggaraan perizinan berusaha berbasis risiko adalah melalui layanan Online
+Single Submission (OSS) dalam pengurusan izin berusaha oleh pelaku usaha dengan
+karakteristik sebagai berikut:
+
+a. Berbentuk badan usaha maupun perorangan;
+
+b. Usaha mikro, kecil, menengah maupun besar;
+
+c.  Usaha perorangan/badan usaha baik yang baru maupun yang sudah
+
+berdiri sebelum operasionalisasi OSS;
+
+d. Usaha dengan modal yang seluruhnya berasal dari dalam negeri,
+maupun terdapat komposisi modal asing.
+
+6
+
+
+Contoh Surat Izin Usaha
+
+
+Nomor Induk Berusaha      Tanda Daftar
+
+Perusahaan
+
+Surat Keterangan
+Usaha
+
+Surat Keterangan
+Domisili Usaha
+
+7
+
+
+Contoh Surat Izin Usaha
+
+
+Surat Izin Tempat
+Usaha
+
+Surat Izin Usaha
+Perdagangan
+
+Sertifikat Laik Fungsi     Surat Izin Edar BPOM
+
+Catatan:
+
+Pengusaha yang hanya mempunyai surat izin dari RT/RW/Desa/Kelurahan maka tidak termasuk memiliki
+
+8
+
+surat izin usaha karena tidak terdaftar dalam sistem perizinan yang ada.
+
+
+Nomor 16.2 (MJL_CORP)
+
+Pertanyaan ini bertujuan untuk mengetahui
+bentuk usaha/bisnis dari tempat bekerja
+responden dan diajukan jika status
+usaha/perusahaan tempat responden
+bekerja    terdaftar di sistem perizinan
+
+Usaha Berbadan Hukum
+
+Adalah jenis organisasi bisnis yang diakui sebagai entitas hukum terpisah dari pemiliknya,
+dengan kemampuan untuk memiliki aset, menuntut atau digugat, dan bertanggung jawab
+atas utang secara mandiri.
+
+Contoh usaha berbadan hukum di antaranya: Perseroan Terbatas (PT), Commanditaire
+Vennootschap (CV), firma, koperasi, yayasan, dan perusahaan terbuka/publik.
+
+
+Nomor 16.3 (MJL_WKT)
+
+Jika usaha/perusahaan responden
+terdaftar dalam sistem perizinan
+usaha (Nomor 16.1 berkode 1 (YA)),
+tanyakan sejak bulan dan tahun
+berapa usaha/perusahaan responden
+terdaftar dalam sistem perizinan.
+
+Tujuan pertanyaan ini adalah untuk
+mengetahui sejak kapan usaha responden
+terdaftar secara resmi, sebagai indikator
+tingkat formalitas dan durasi usaha dalam
+sistem perizinan.
+
+Isian bulan dan tahun terdaftar dalam
+sistem perizinan harus terisi meski dengan
+perkiraan terbaik.
+
+
+NOMOR 16.4 (MJL_REGP)
+
+□ Pertanyaan nomor 16.4 bertujuan untuk mengetahui
+apakah tempat kerja/usaha responden sudah
+terdaftar sebagai wajib pajak.
+
+□ Wajib pajak menurut UU No. 28 Tahun 2007 adalah
+orang pribadi atau badan, meliputi pembayar pajak,
+pemotong pajak, dan pemungut pajak, yang
+mempunyai hak dan kewajiban perpajakan sesuai
+dengan ketentuan peraturan perundang-undangan
+perpajakan.
+
+□  Pertanyaan ini ditanyakan kepada responden yang teridentifikasi sebagai dependent 
+contractor
+
+menurut ICSE 18.                                                          11
+
+
+NOMOR 16.5 (MIS_BOOK)
+
+□ Pertanyaan ini menjadi bagian dari rangkaian
+pertanyaan untuk mengidentifikasi orang yang
+bekerja di sektor informal melalui keberadaan
+dan jenis pembukuan keuangan.
+
+
+NOMOR 16.5 (MIS_BOOK)
+
+1. Pembukuan lengkap untuk keperluan perpajakan
+
+Yaitu merujuk pada pembukuan tertulis yang disimpan untuk keperluan perpajakan. Pembukuan
+tersebut dapat mencakup neraca bisnis, laporan laba rugi, daftar aset, dan sebagainya.
+
+Pilihan jawaban ini digunakan hanya jika instansi tempat bekerja responden menyimpan pembukuan/
+catatan untuk keperluan perpajakan secara lengkap, walaupun pembukuan tersebut mungkin tidak
+diajukan ke kantor pajak atau lembaga publik lainnya yang memiliki kewenangan atau tanggung jawab
+dalam regulasi atau pengawasan terhadap bisnis/usaha
+
+2. Pembukuan sederhana untuk keperluan pajak
+
+Yaitu, merujuk pada kondisi dimana terdapat pembukuan sederhana yang disimpan utk keperluan
+perpajakan, tetapi bukan pembukuan yang lengkap dan tidak mencakup semua aspek, seperti neraca
+bisnis terperinci, daftar semua aset, dan sebagainya
+
+Biasanya, pembukuan terbatas untuk keperluan pajak akan disimpan oleh perusahaan formal berskala
+
+kecil dengan sedikit atau tanpa karyawan yang memiliki omset di bawah ambang batas tertentu
+
+
+NOMOR 16.5 (MIS_BOOK)
+
+3. Pembukuan sederhana bukan untuk keperluan perpajakan
+
+Yaitu, merujuk pada kondisi dimana pembukuan tertulis disimpan hanya untuk keperluan internal dan
+bukan untuk diserahkan kepada otoritas pajak atau lembaga publik lainnya yang memiliki kewenangan
+atau tanggung jawab dalam regulasi atau pengawasan terhadap bisnis/usaha
+
+4. Catatan informal tentang pesanan, penjualan, pembelian
+
+Yaitu, mencakup kondisi dimana terdapat beberapa catatan seperti tanda terima pembelian, daftar
+pengeluaran atau pembayaran yang disimpan, tetapi tidak terdapat neraca bisnis yang dibuat.
+
+5. Tidak ada catatan yang disimpan
+
+Yaitu, kondisi dimana tidak ada catatan yang disimpan
+
+97. Tidak tahu
+
+Yaitu, jika pemberi informasi adalah bukan ART yang bersangkutan
+
+
+Contoh Jenis Pembukuan yang Berkaitan dengan Pajak
+
+□ Beberapa jenis pembukuan yang berkaitan dengan keperluan pajak di antaranya adalah
+neraca bisnis, laporan laba rugi, daftar aset, laporan arus kas, dan sebagainya.
+
+
+Laporan Neraca
+
+Keuangan
+
+Laporan Laba Rugi     Laporan Perubahan
+
+Modal
+
+Laporan Keuangan
+
+15
+
+
+16
+

@@ -1,0 +1,2476 @@
+03
+
+PEMUTAKHIRAN DAN PENARIKAN
+SAMPEL RUMAH TANGGA
+
+
+
+Pemutakhiran rumah
+tangga merupakan
+kegiatan untuk
+memperbarui informasi
+keluarga dan rumah
+tangga dengan
+mendatangi satu per
+satu bangunan tempat
+tinggal dalam cakupan
+Satuan Lingkungan
+Setempat atau SLS*
+(door   to door).
+
+SLS* wilayah sampel SLS/SubSLS atau non
+SLS
+
+PENJELASAN UMUM
+
+CAKUPAN KEGIATAN
+
+PEMUTAKHIRAN
+
+•  Mendapatkan jumlah dan
+daftar rumah tangga
+sebagai kerangka sampel
+untuk dasar pemilihan
+sampel rumah tangga
+
+•  Mendapatkan jumlah dan
+daftar keluarga ter-update
+
+WAKTU PELAKSANAAN
+
+•  Panel tahun 2026 – 2028
+
+•  Dalam satu tahun akan
+dilaksanakan 4 kali yaitu
+Februari, Mei, Agustus dan
+November
+
+•  Didahului dengan
+
+pemutakhiran rumah tangga
+
+SOP PEMUTAKHIRAN
+
+•  Door to door bangunan dalam
+
+cakupan wilayah sampel;
+
+•  Dimungkinkan ada perubahan
+batas SLS di lapangan;
+
+•  Metode pengumpulan data CAPI;
+
+PETUGAS PEMUTAKHIRAN
+
+•  PPL
+
+sebagai petugas pemutakhiran
+secara door to door dalam
+cakupan wilayah sampel;
+
+•  PML
+
+sebagai pengawas /pemeriksa
+hasil pemutakhiran PPL;
+
+Admin FASIH Kabupaten/Kota
+pengecekan akhir hasil dan tarik
+sampel rumah tangga;
+
+2
+
+
+KONSEP DAN DEFINISI
+
+
+WILAYAH KERJA STATISTIK
+
+Wilayah   kerja  statistik   (wilkerstat   ) terdiri  dari  provinsi  , kabupaten   /kota ,
+kecamatan   , desa /kelurahan   , blok  sensus   (BS), dan   satuan  lingkungan
+setempat   (SLS).
+
+Provinsi                Kabupaten   /Kota      Kecamatan
+
+
+Wilayah  administratif  yang menjadi
+
+wilayah  kerja bagi  gubernur  sebagai  wakil
+Pemerintah   Pusat dan wilayah   kerja bagi
+gubernur  dalam  menyelenggarakan
+
+urusan  pemerintahan   umum  di wilayah
+Daerah  provinsi
+
+Wilayah  administratif   yang  menjadi
+wilayah  kerja bagi  bupati / wali kota
+dalam  menyelenggarakan    urusan
+pemerintahan   umum  di wilayah
+Daerah  kabupaten  / kota .
+
+Nama wilayah yang   dipimpin  oleh
+seorang  kepala  kecamatan  yang  disebut
+camat  yang  berada  di bawah  dan
+bertanggung   jawab  kepada  bupati /wali
+kota  melalui  sekretaris  daerah .
+
+
+WILAYAH KERJA STATISTIK
+
+Wilayah   kerja  statistik   (wilkerstat   ) terdiri  dari  provinsi  , kabupaten   /kota ,
+kecamatan   , desa /kelurahan   , blok  sensus   (BS), dan   satuan  lingkungan    setempat
+(SLS).
+
+Desa                   Kelurahan              Nagari
+
+
+Kesatuan  masyarakat  hukum  yang  memiliki
+batas wilayah yang   berwenang  untuk
+mengatur  dan mengurus  urusan
+pemerintahan      , kepentingan   masyarakat
+
+setempat  berdasarkan   prakarsa  masyarakat  ,
+hak asal usul , dan/ atau hak tradisional  yang
+diakui  dan dihormati  dalam  sistem
+pemerintahan   Negara  Kesatuan  Republik
+Indonesia. Desa yang    dicakup  dalam  kegiatan
+ini , termasuk  desa  persiapan  .
+
+Wilayah  kerja lurah sebagai  Perangkat
+Daerah  Kabupaten  atau Kota. Kelurahan
+dipimpin  oleh seorang  kepala  kelurahan
+yang disebut  lurah selaku perangkat
+kecamatan  dan bertanggung   jawab
+kepada  camat . Lurah diangkat  oleh
+
+bupati /walikota  atas usul sekretaris  daerah
+dari pegawai  negeri sipil yang memenuhi
+persyaratan  sesuai dengan  ketentuan
+peraturan  perundang  -undangan
+
+Kesatuan  masyarakat  hukum  adat dalam  daerah
+Provinsi  Sumatera Barat, yang    terdiri dari himpunan
+beberapa  suku  yang  mempunyai   wilayah  dengan
+batas -batas  tertentu  , mempunyai   harta kekayaan
+sendiri , berhak  mengatur  dan mengurus
+rumahtangganya   , dan memilih  pimpinan
+pemerintahannya        . Dalam  MFD, nagari  setara
+dengan         desa . Contoh  : Gampong  (Aceh),  Kampung
+(Lampung, Kalimantan    Timur , dan Papua),  Pekon
+(Lampung),  dan Lembang  (Sulawesi Selatan).
+
+
+SATUAN LINGKUNGAN SETEMPAT (SLS)
+
+Wilayah   administrasi   desa /setingkatnya    dibagi  habis  menjadi  wilkerstat   terkecil
+sebagai  area  pencacahan    dalam  kegiatan   sensus  /survei , sekaligus   menjadi  wilayah
+kerja  petugas   lapangan   (sensus  / survei  )
+
+01 Pengertian                    02 Batas
+
+
+SLS  adalah  satuan  lingkungan   di
+bawah  desa /kelurahan  . Istilah  SLS
+bisa  berbeda  antar  daerah  , seperti
+rukun  tetangga   (RT), rukun  warga
+(RW),  jorong  , dusun  , lingkungan
+dan  banjar  .
+
+Batas SLS   bisa  berupa  batas  alam /buatan  ,
+tetapi  ada  juga  yang  hanya  berupa  dinding
+rumah  atau  batas  imajiner  . Wilkerstat   harus
+membagi   habis  wilayah  desa , namun  di
+lapangan   masih  terdapat  wilayah  yang  tidak
+tercakup   wilayah  SLS  manapun  , sehingga
+dibentuklah   wilayah  non -SLS.
+
+
+
+SATUAN LINGKUNGAN SETEMPAT (SLS)
+
+1 Tingkat SLS di Bawah Desa
+
+Desa Mekar Sari terdiri dari 2 dusun, yaitu Dusun Mekarjaya dan
+Dusun Sariraya. Di bawah dusun sudah tidak ada tingkatan yang lebih
+kecil. Sehingga dalam hal ini dusun adalah SLS terkecil di desa
+tersebut.
+
+2 Tingkat SLS di Bawah Desa
+
+Kelurahan Jakasampurna terdiri dari 2 RW, masing-masing RW terbagi
+
+dalam beberapa RT, sebagai berikut:
+
+▪  RW 001 terdiri dari 3 RT yaitu RT.001, RT 002 dan RT 003.
+
+▪  RW 002 terdiri dari 2 RT yaitu RT.001 dan RT.002.
+
+Dengan ini Kelurahan Jakasampurna merupakan kelurahan dengan 2
+tingkatan SLS, yaitu RW dan RT, sehingga SLS terkecilnya dimulai dari
+tingkatan terendahnya yaitu:
+
+▪  RT.001 RW.001
+
+▪  RT.002 RW.001
+
+▪  RT.003 RW.001
+
+▪  RT.002 RW.002
+
+▪  RT.001 RW.002
+
+Contoh lainnya dari 2 tingkatan SLS adalah Dusun – RT, Lingkungan –
+
+RT, dan sebagainya.
+
+3 Tingkat SLS di Bawah Desa
+
+Desa Lebakwangi terdiri dari tingkatan di bawah desa
+secara berjenjang yaitu Dusun – RW – RT, dengan SLS
+terkecil sebagai berikut:
+
+▪  RT 001 RW 001 DUSUN MANIS
+
+▪  RT 002 RW 001 DUSUN MANIS
+
+▪  RT 003 RW 002 DUSUN MANIS
+
+▪  RT 004 RW 002 DUSUN MANIS
+
+▪  RT 005 RW 003 DUSUN PAHING
+
+▪  RT 006 RW 003 DUSUN PAHING
+
+▪  RT 007 RW 003 DUSUN PAHING
+
+▪  RT 008 RW 003 DUSUN PAHING
+
+
+SATUAN LINGKUNGAN SETEMPAT (SLS)
+
+
+1 tingkat
+
+Dusun Mekarjaya
+Dusun Sariraya
+
+Jorong Sungai Limau
+Banjar Keselamatan
+
+2 tingkat
+
+RT 001 RW 001
+
+RT 002 RW 001
+
+RT 003 RW 001
+
+RT 001 RW 002
+
+RT 002 RW 002
+
+3 tingkat
+
+RT 001 RW 001 DUSUN MANIS
+
+RT 002 RW 001 DUSUN MANIS
+
+RT 003 RW 002 DUSUN MANIS
+
+RT 004 RW 002 DUSUN MANIS
+
+RT 005 RW 003 DUSUN PAHING
+
+RT 006 RW 003 DUSUN PAHING
+
+RT 007 RW 003 DUSUN PAHING
+
+RT 008 RW 003 DUSUN PAHING
+
+
+SATUAN LINGKUNGAN SETEMPAT (SLS)
+
+
+Wilayah Non SLS
+
+□  Wilkerstat harus membagi habis wilayah desa, namun di
+lapangan masih terdapat wilayah yang tidak tercakup
+wilayah SLS manapun, sehingga dibentuklah wilayah
+Non SLS.
+
+□ Wilayah Non SLS yang dicakup dalam kegiatan survei
+adalah wilayah yang berpenghuni, atau Kawasan
+Terbangun Permukiman.
+
+□ Wilayah ini biasanya merupakan wilayah baru yang mulai
+berkembang, didirikan bangunan, dan dihuni oleh
+keluarga-keluarga, baik sedang berproses untuk
+pembentukan SLS ataupun belum.
+
+Contoh wilayah Non SLS:
+
+▪  Kampung Babe di Kabupaten Puncak terbagi
+menjadi wilayah Non SLS yang berpenghuni, yaitu
+PERMUKIMAN PENDUDUK dengan jumlah
+keluarga   sebesar 112.
+
+▪  Desa Karang Tengah terbagi menjadi 10 Non SLS di
+mana 3 Non SLS merupakan kawasan terbangun
+permukiman yang berpenghuni, yaitu: AFDELING
+4 PT PAMOR GANDA, AFDELING 5 PT PAMOR
+GANDA dan AFDELING 7 PT PAMOR GANDA.
+
+
+
+SATUAN LINGKUNGAN SETEMPAT (SLS)
+
+Kombinasi SLS dan Non- SLS
+
+▪  Desa Kedongkedoan terbagi habis
+
+kedalam 5 SLS dan 2 non-SLS.
+
+▪  SLS tersebut terdiri atas RT 001
+RW 001, RT 002 RW 001, RT 003
+
+RW 001, RT 004 RW 002, RT 005
+
+RW 002.
+
+▪  Sedangkan non-SLS tersebut yaitu
+Rumpun Bambu dan Sawah.
+
+
+
+SATUAN LINGKUNGAN SETEMPAT (SLS)
+
+SLS yang Dibentuk Sub SLS
+
+□SLS dibentuk ketika memenuhi sejumlah keluarga /
+penduduk yang tinggal di suatu wilayah di bawah desa,
+berkisar  10 – 100 keluarga (bervariasi) sampai yang ribuan.
+
+□Untuk memudahkan operasional kegiatan sensus/survei
+maka dibentuklah Sub SLS sehingga SLS / non SLS
+bermuatan besar dibagi-bagi lagi kedalam Sub-sub dengan
+muatan lebih kecil.
+
+□Penamaan SLSnya adalah sama dengan nama SLSnya,
+namun secara kode wilkerstat akan memiliki urutan Sub SLS
+dari 01, 02, dst sampai banyaknya Sub SLS yang dibentuk.
+
+Contoh wilayah SLS yang dibentuk Sub SLS: Desa/Nagari
+Sungai Pua di Kabupaten Agam dengan SLS Jorong Kapalo
+Koto dibentuk 3 Sub SLS yaitu:
+
+▪Jorong Kapalo Koto (Sub SLS 01)
+
+▪Jorong Kapalo Koto (Sub SLS 02)
+
+▪Jorong Kapalo Koto (Sub SLS 03)
+
+Pembentukan Sub-SLS
+
+“Jumlah Muatan sub-SLS berkisar 120-180”
+
+Memperhatikan jumlah muatan sub-SLS berkisar 120-180
+
+� Persyaratan utama pembentukan sub-SLS mengacu
+pada muatannya.
+
+� SLS yang bermuatan lebih dari 240, dapat dipecah
+menjadi beberapa sub-SLS.
+
+� Sub-SLS dibentuk dengan menggabungkan 1 atau
+lebih segmen sehingga sub-SLS bermuatan sekitar
+120-180
+
+
+SATUAN LINGKUNGAN SETEMPAT (SLS)
+
+Cakupan SLS untuk kegiatan Survei (rumah tangga) dapat berupa wilayah SLS, Non
+SLS (bermuatan penduduk) atau Sub SLS, dimana SLS tersebut merujuk pada SLS
+terkecil di bawah desa yang sudah dijelaskan. Untuk mempermudah pengelolaan SLS,
+disusunlah tata cara pengkodean sebagai berikut
+
+
+Wilayah SLS/Non-SLS Berdasarkan
+Jenisnya
+
+Wilayah SLS
+
+Wilayah non-SLS
+
+Wilayah bervegetasi pertanian
+Wilayah bervegetasi bukan
+pertanian
+
+Lahan terbuka
+
+Kawasan terbangun pemukiman
+Kawasan terbangun bukan
+pemukiman
+
+Wilayah perairan
+
+Kode (Digit ke-
+11)
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+12
+
+
+SATUAN LINGKUNGAN SETEMPAT (SLS)
+
+Contoh Kode Wilkerstat dengan Wilayah SLS / Sub SLS
+
+13
+
+
+
+PERUBAHAN SLS
+
+1. Pemekaran SLS
+
+“SLS/non-SLS dapat mengalami pemekaran dan membentuk SLS baru sesuai ketentuan atau
+persyaratan yang berlaku di daerah masing-masing”
+
+
+SLS Baru Berasal dari 1 SLS
+
+SLS Baru Terbentuk dari
+Beberapa Bagian SLS Lain
+
+14
+
+
+
+PERUBAHAN SLS
+
+2. Penggabungan SLS
+
+“Penggabungan dua atau beberapa SLS menjadi satu SLS dapat terjadi karena ketentuan atau
+kesepakatan di suatu wilayah administrasi”
+
+
+Penggabungan Suatu SLS ke SLS Lain yang Ada
+
+dalam Master
+
+Penggabungan 2 SLS Menjadi 1 SLS dengan Nama
+
+SLS Baru
+
+15
+
+
+PERUBAHAN SLS
+
+3. Perubahan Tingkatan / Nama SLS
+
+
+Definisi
+
+Contoh Perubahan Tingkatan
+
+Contoh Perubahan Nama
+
+
+Perubahan tingkatan SLS adalah
+perubahan dimana wilayahnya
+tetap (kode tetap), tetapi terjadi
+perubahan tingkatan SLS,
+kesalahan penulisan nama SLS,
+atau penetapan perubahan
+nama
+
+SLS terkecil terdiri dari 2 tingkat, yaitu RT-
+RW berubah menjadi 3 tingkatan, yaitu RT-
+RW-Dusun, atau sebaliknya. Sedangkan
+perubahan tingkatan SLS tanpa
+perubahan jumlah tingkatan misalnya: RT
+001 RW 01 menjadi RT 001 Dusun 01.
+
+Dusun 01 menjadi Dusun
+Mekarsari, tanpa perubahan kode
+atau tingkatan SLS.
+
+16
+
+
+PERUBAHAN SLS
+
+4. Perubahan / Perbaikan Batas SLS
+
+
+Definisi
+
+SLS dikatakan berubah batas
+jika SLS tersebut ditemukan
+namun batas kondisi lapangan
+berbeda dengan kondisi pada
+Peta WS, di luar perubahan
+batas akibat
+pemekaran/penggabungan SLS
+
+Contoh Perubahan Batas
+
+Contoh perbaikan batas di sini adalah
+karena perubahan cakupan wilayah
+SLS, kesalahan/pergeseran cakupan,
+atau perbedaan informasi batas
+dengan Ketua/Pengurus SLS
+
+17
+
+
+PERUBAHAN SLS
+
+⮚ Pada pelaksanaan Sakernas 2026 jika wilayah sampel telah
+mengalami pemekaran atau penggabungan SLS , maka petugas
+tetap berpedoman pada SLS awal, sesuai identitas awal dan batas
+awal peta WS.
+
+⮚ Jika terdapat perbedaan informasi batas SLS antara peta WS dan
+kondisi                                              lapangan maka peta WS dapat disesuaikan oleh 
+petugas
+lapangan dengan menggambarkan perbaikan batasnya pada peta
+WS. Pada SLS yang mengalami perbaikan batas SLS di lapangan
+(bukan karena pemekaran atau penggabungan SLS) maka cakupan
+lapangan sesuai batas SLS yang telah diperbaiki
+
+18
+
+
+PENGENALAN PETA
+
+Fungsi   / Kegunaan   Peta
+
+
+Pengenalan Wilayah
+
+Membantu pengenalan d
+an penelusuran batas
+SLS;
+
+Instrumen Identifikasi
+Cakupan Wilayah Sampel
+
+Untuk menggambarkan
+informasi dan batas SLS
+yang mengalami
+perubahan;
+
+Penggambaran
+Titik Bangunan
+
+Untuk melakukan
+penggambaran / update
+titik    dan nomor urut
+bangunan pada SLS;
+
+1G
+
+
+PETA DESA (PETA WA)
+
+Peta wilayah administrasi setingkat Desa.
+Sebagai instrument pendukung / tambahan
+jika diperlukan melihat wilayah dengan
+cakupan lebih luas di atas SLS.
+
+•  Peta WA menampilkan batas wilayah
+
+desa/kelurahan.
+
+•  Peta WA dilengkapi batas SLS beserta
+nama SLS yang ada di dalam
+desa/kelurahan.
+
+•  Fungsi Peta WA adalah :
+
+•  Panduan posisi SLS dalam desa;
+
+•  Membantu identifikasi kondisi SLS
+terpilih
+
+20
+
+
+PETA SLS (PETA WS)
+
+Peta WS adalah peta wilayah SLS
+
+Nama Peta
+
+untuk Peta SLS ditunjukan dengan nama WS.
+
+Judul Peta
+
+Menerangkan nama Satuan Lingkungan
+Setempat (SLS) terkecil yang ditampilkan dan
+jumlah peta yang dibuat untuk SLS ini.
+
+Kode Identitas SLS
+
+Informasi kode identitas SLS (14 digit) yang
+ditampilkan, dan 2 digit Sub SLS.
+
+Peta Utama
+
+Menampilkan area SLS (garis merah putus-
+putus) dengan dilengkapi label nama SLS di area
+yang ditampilkan peta
+
+Identitas Wilayah Administrasi
+
+Keterangan tentang nama dan kode wilayah
+administrasi dari SLS.
+
+21
+
+
+PETA SLS (PETA WS)
+
+Peta WS adalah peta wilayah SLS
+
+Orientasi dan Skala
+
+Keterangan arah Utara Peta dan skala peta
+
+Legenda
+
+Penjelasan mengenai simbolisasi yang
+ditampilkan pada peta utama, Batas SLS
+ditandai dengan warna merah putus-putus.
+
+Identitas Kegiatan
+
+Nama dan période kegiatan saat peta ini
+digunakan
+
+Petunjuk Letak Peta
+
+Informasi posisi lokasi SLS di wilayah desa,
+
+ditunjukan dengan polygon berwarna merah
+
+Logo BPS
+
+Menampilkan logo BPS sebagai instansi
+pembuat peta
+
+Keterangan Lain
+
+Menampilkan informasi tambahan yang perlu
+
+dijelaskan serta sumber pembuatan peta WS
+
+22
+
+
+PETA SLS (PETA WS) DENGAN BATAS SUB SLS
+
+Pada sampel yang
+merupakan wilayah Sub
+SLS,   maka instrumen yang
+digunakan adalah Peta WS
+yang telah dilengkapi batas
+dan identitas Sub SLS.
+
+Wilayah tugas PPL adalah di
+dalam batas Sub SLS
+terpilih saja.
+
+23
+
+
+PENGENALAN WILAYAH TUGAS
+
+
+Identifikasi Batas
+SLS
+
+Identifikasi Batas
+SLS
+
+Identifikasi Batas
+SLS
+
+Fungsi Peta WS pada Tahapan Pemutakhiran
+
+⮚ Peta WS digunakan untuk mengetahui wilayah
+yang menjadi cakupan kerja.
+
+⮚ Perlu untuk dilakukan penelusuran wilayah dengan
+tujuan mengetahui batas-batas wilayah SLS
+dengan benar.
+
+⮚ Pemahaman wilayah tugas dimaksudkan agar tidak
+
+terjadi kesalahan cakupan wilayah sampel.
+
+Identifikasi Batas
+
+SLS
+
+Arah Utara
+
+24
+
+
+IDENTIFIKASI PERUBAHAN
+CAKUPAN WILAYAH SAMPEL
+
+⮚ Peta WS digunakan untuk menggambarkan
+
+perubahan / perbaikan batas SLS di lapangan;
+
+⮚ Gambarkan perbaikan batas dengan garis hitam
+putus-putus Beri tanda silang pada batas lama
+yang tidak digunakan lagi.
+
+⮚ Pada SLS yang mengalami perbaikan batas SLS
+di lapangan (bukan karena pemekaran atau
+penggabungan SLS) maka cakupan lapangan
+sesuai batas SLS yang telah diperbaiki (dalam
+contoh hanya mencakup wilayah di dalam garis
+hijau saja).
+
+25
+
+
+PENGGAMBARAN TITIK DAN NOMOR URUT BANGUNAN
+
+⮚ Peta WS digunakan untuk menggambarkan atau
+update titik dan nomor urut bangunan pada SLS
+pada saat melakukan kunjungan pemutakhiran.
+
+⮚ Gambarkan titik bangunan dengan lingkaran
+hitam  pada peta WS satu per satu bersamaan
+dengan kunjungan ke bangunan tempat tinggal
+pada bangunan yang ditinggali penduduk.
+
+⮚ Nomor urut bangunan pada peta WS harus
+bersesuaian dengan nomor urut bangunan pada
+keluarga di prelist pemutakhiran.
+
+⮚ Tuliskan nomor urut bangunan sesuai dengan
+urutan kunjungan, diutamakan dari arah barat
+daya secara berurutan.
+
+26
+
+
+KONSEP BANGUNAN
+
+PETJAENSISLBSAN(PGEUTNAANWS) DENGAN BACTOANSTOSHUBBANSGLUSNAN TEMPAT TINGGAL
+
+
+Bangunan  adalah  tempat  berlindung  tetap
+maupun  sementara,  yang  mempunyai  dinding,
+lantai dan atap. Bangunan terdiri atas:
+
+1. Bangunan Tempat Tinggal (BTT)
+
+Bangunan  yang  memiliki  pintu  keluar  masuk
+sendiri dan memiliki fungsi utama sebagai tempat
+tinggal penduduk
+
+Satu nomor Bangunan
+
+Per kamar 🡪 Satu no.
+Bangunan jika aksesnya
+sendiri-sendiri untuk keluar
+masuk.
+
+Per unit 🡪 Satu
+nomor Bangunan
+
+
+2. Bangunan Bukan Tempat Tinggal (BBTT)
+Bangunan yang fungsi utamanya bukan sebagai
+tempat   tinggal   penduduk,   seperti   toko,
+restoran/rumah makan, tempat ibadah bengkel,
+salon    dan lain-lain.
+
+Per pintu 🡪 Satu No. bangunan     Per pintu 🡪 Satu No. bangunan
+
+CATATAN:
+
+•  Bangunan yang fungsi utamanya bukan sebagai tempat tinggal penduduk tapi digunakan sebagai tempat
+tinggal masuk dalam kategori bangunan tempat tinggal 🡪 tetap dikunjungi.
+
+•  Pemutakhiran mendatangi seluruh bangunan yang berada dalam batas SLS untuk mengonfirmasi 
+penduduk /
+keluarga / rumah tangga yang tinggal di dalamnya.
+
+27
+
+
+KONSEP KELUARGA DAN RUMAH TANGGA
+
+KELUARGA
+
+
+�  Keluarga adalah seseorang atau sekelompok
+orang yang terdaftar dalam Kartu Keluarga (KK).
+
+�  Menurut Undang-undang Nomor 52 tahun 200G
+tentang Perkembangan Kependudukan dan
+Pembangunan Keluarga, keluarga didefinisikan
+sebagai unit terkecil dalam masyarakat yang
+terbentuk atas dasar ikatan perkawinan, yang
+terdiri atas suami-istri, suami-istri beserta anak,
+ayah dengan anak, atau ibu dengan anak.
+
+� Keluarga yang mengacu pada administrasi
+kependudukan yang dikelola oleh Dukcapil
+menjelaskan bahwa semua anggota keluarga yang
+tercantum dalam satu nomor kartu keluarga
+merupakan satu keluarga.
+
+� Pada kegiatan survei, jika suatu keluarga belum
+memiliki KK, maka konsep keluarga dapat mengacu
+pada UU No.52 Tahun 2009.
+
+28
+
+
+KONSEP KELUARGA DAN RUMAH TANGGA
+
+RUMAH TANGGA
+
+
+�  Rumah tangga yang menjadi sampel pendataan Sakernas
+adalah rumah tangga biasa.
+
+�  Rumah tangga biasa adalah seseorang atau sekelompok
+orang yang mendiami sebagian atau seluruh bangunan
+tempat tinggal dan biasanya tinggal bersama serta
+makan bersama dari satu dapur.
+
+�  Anggota rumah tangga adalah semua orang yang
+biasanya bertempat tinggal di suatu rumah tangga biasa,
+dan atau makan dari satu dapur, baik yang sedang
+berada di rumah pada saat pendataan maupun yang
+sementara tidak berada di rumah.
+
+� Satu dapur adalah pengurusan kebutuhan sehari-harinya
+dikelola menjadi satu.
+
+� Satu rumah tangga biasa dapat terisi satu atau lebih
+anggota rumah tangga. Satu rumah tangga biasa dapat
+terdiri dari bapak, ibu dan anak. Oleh karenanya, rumah
+tangga terkadang sering diartikan sebagai keluarga.
+
+� Satu keluarga tidak selalu berarti satu rumah tangga, dan
+satu rumah tangga tidak selalu berarti satu keluarga.
+
+� Kriteria rumah tangga, yang menjadi unit sampel
+Sakernas, menekankan pada aspek satu pengelolaan
+urusan “dapur” atau kebutuhan sehari-hari
+
+2G
+
+
+KONSEP KELUARGA DAN RUMAH TANGGA
+
+TERMASUK RUMAH TANGGA BIASA
+
+
+� Seseorang yang menyewa kamar/sebagian bangunan tempat
+tinggal, tetapi makannya diurus sendiri, dianggap sebagai satu
+rumah tangga biasa;
+
+� Keluarga yang tinggal terpisah di dua bangunan tempat tinggal
+namun masih dalam SLS yang sama, tetapi makannya berasal dari
+satu pengelolaan dapur, maka beberapa keluarga tersebut
+dianggap sebagai satu rumah tangga biasa;
+
+� Indekos dengan fasilitas termasuk makan dan berisikan penyewa
+kamar kurang dari 10 orang penyewa, maka tempat tersebut
+dianggap sebagai satu rumah tangga biasa, dengan penyewa
+kamar dianggap sebagai bagian anggota rumah tangga dari pemilik
+indekos.
+
+�  Jika indekos dengan fasilitas termasuk makan dan berisikan 10
+orang penyewa kamar atau lebih, maka rumah tangga pemilik
+indekos (yang bangunannya menyatu dengan penyewa kamar
+dengan makan tersebut) merupakan satu rumah tangga biasa
+tersendiri dan dicacah dalam Sakernas. Sementara para penyewa
+kamar dianggap sebagai rumah tangga khusus dan tidak dicacah
+dalam Sakernas.
+
+�  Jika beberapa orang menghuni satu kamar bersama-sama dan
+masing-masing penghuni mengelola makan sendiri-sendiri, tetap
+dicatat sebagai satu rumah tangga biasa. Untuk kasus ini,
+penunjukan KRT sesuai dengan kesepakatan misal yang dituakan,
+atau yang paling senior, atau yang dianggap mewakili;
+
+�  Pengurus asrama, pengurus panti asuhan, pengurus lembaga
+pemasyarakatan, dan sejenisnya yang tinggal sendiri maupun
+bersama anak istri, serta anggota rumah tangga lainnya, dan
+mengelola makannya sendiri, dianggap sebagai satu rumah
+tangga biasa.
+
+30
+
+
+KONVERSI KELUARGA DAN RUMAH TANGGA
+
+
+Daftar pemutakhiran
+(preprinted) yang
+digunakan
+bersumber             dari Data
+Tunggal Sosial dan
+Ekonomi Nasional
+(DTSEN).
+
+▪  Sebelum melakukan konversi, terlebih dahulu diidentifikasi
+keberadaan keluarga dengan mengonfirmasi nama Kepala
+Keluarga.
+
+▪  Konversi keluarga ke rumah tangga dilakukan dengan
+mengidentifikasi keberadaan rumah tangga dalam keluarga.
+
+▪  Keberadaan rumah tangga diidentifikasi dengan jumlah
+pengelolaan makan/minum/kebutuhan pada suatu keluarga
+
+31
+
+
+KONVERSI KELUARGA DAN RUMAH TANGGA
+
+KELUARGA        RUMAH TANGGA
+
+a) 1 keluarga 1 rumah tangga, jika makan/minum dan pemenuhan
+
+kebutuhan seluruh anggota keluarga dalam 1 pengelolaan.
+
+b) 1 keluarga - beberapa (n) rumah tangga, jika makan/minum dan
+pemenuhan kebutuhan anggota keluarga terbagi dalam beberapa
+pengelolaan.
+
+c)  Beberapa (m) keluarga tergabung dalam 1 (satu) rumah tangga
+
+•  Jika beberapa keluarga dalam makan/minum/pemenuhan kebutuhan seluruh anggota
+keluarga tergabung dalam 1 pengelolaan yang sama.
+
+•   Beberapa keluarga ini dapat tinggal dalam bangunan tempat tinggal yang sama maupun
+berbeda, dalam cakupan wilayah sampel dan dibatasi pada cakupan wilayah sampel
+yang sama.
+
+•  Jika pengelolaan keluarga dilakukan oleh keluarga lain yang berada di luar cakupan
+wilayah sampel,maka keluarga tersebut dianggap 1 rumah tangga sendiri di masing-
+masing wilayah sampel.
+
+32
+
+
+DAFTAR INSTRUMEN
+PEMUTAKHIRAN
+
+
+DAFTAR INSTRUMEN PEMUTAKHIRAN
+
+Instrumen                                       Kegunaan
+
+(1)                                             (2)
+
+
+Daftar Sampel Satuan Lingkungan Setempat
+
+(SAK.FEB26 - DSSLS)
+
+Identitas SLS terpilih sampel, berfungsi untuk pembagian tugas lapangan;
+
+
+Peta WA
+
+Merupakan peta wilayah administrasi setingkat Desa yang dapat digunakan sebagai panduan
+posisi SLS dalam desa dan membantu identifikasi kondisi SLS terpilih.
+
+
+Peta WS
+
+●  Membantu pengenalan dan penelusuran batas SLS;
+
+●  Merupakan  instrumen  identifikasi  cakupan  wilayah  sampel  yang  digunakan  untuk
+menggambarkan informasi dan batas SLS yang mengalami perubahan;
+
+●  Untuk melakukan penggambaran / update titik dan nomor urut bangunan pada SLS;
+
+
+Prelist Pemutakhiran Rumah Tangga
+(SAK.FEB26 - P) berupa e-form pada FASIH
+
+Daftar berisi nama-nama kepala keluarga untuk dimutakhirkan menjelang pengumpulan data
+Sakernas Februari 2026;
+
+
+Daftar Sampel Rumah Tangga (SAK.FEB26 -
+DSRT) berupa file rumah tangga terpilih
+sampel
+
+Output penarikan sampel rumah tangga dari hasil pemutakhiran, yang merupakan daftar nama
+rumah tangga terpilih sampel untuk dilanjutkan pada tahap wawancara pengumpulan data /
+pencacahan.
+
+34
+
+
+DAFTAR SAMPEL SLS
+
+
+SAK.FEB26.DSSLS
+
+Daftar Sampel Satuan Lingkungan Setempat (DSSLS) adalah daftar yang memuat wilayah tugas
+pengumpulan data dalam suatu kabupaten/kota.
+
+Identitas pada daftar ini sebagai rujukan
+pada daftar-daftar lain yang digunakan
+(prelist dan DSRT harus sesuai dengan
+DSSLS).
+
+Digunakan sebagai dasar pembagian
+
+tugas petugas lapangan.
+
+Informasi yang ditampilkan dalam DSSLS
+meliputi: identitas kode dan nama
+wilayah, klasifikasi desa/kelurahan,
+kode SLS, kode Sub SLS, nama SLS,
+nomor kode sampel, dan jumlah
+keluarga yang tercakup dalam SLS.
+
+
+SAK.FEB26.DSSLS
+
+Daftar Sampel Satuan Lingkungan Setempat (DSSLS) adalah daftar yang memuat wilayah tugas
+pengumpulan data dalam suatu kabupaten/kota.
+
+⮚ Pelaksanaan Sakernas triwulanan
+2026 dapat tercermin dari digit pada
+kode NKS.
+
+⮚ NKS berawalan 1 / 2 / 3 / 4 adalah
+sampel panel.
+
+⮚ NKS berawalan 5 / 6 / 7 adalah
+
+sampel komplemen.
+
+⮚ Pelaksanaan Februari 2026 akan
+dilakukan pada NKS yang berawalan
+1 / 2 / 3 / 4.
+
+
+PRELIST PEMUTAKHIRAN
+
+
+PRELIST PEMUTAKHIRAN
+
+3G
+
+
+PRELIST PEMUTAKHIRAN
+
+40
+
+
+PEMUTAKHIRAN RUMAH TANGGA (SAK.FEB26-P)
+
+
+I  Identitas Sampel SLS
+
+II  Rekapitulasi Hasil Pemutakhiran
+
+III  Keterangan Petugas
+
+IV  Catatan
+
+V  Keterangan Keluarga / Rumah Tangga
+
+Berisi identitas sampel yang meliputi kode dan nama wilayah
+administrasi (Provinsi, Kabupaten/Kota, Kecamatan, dan
+Desa/Kelurahan), klasifikasi desa/kelurahan (perdesaan dan perkotaan),
+Kode    SLS, Kode Sub SLS, Nomor Kode Sampel (NKS), nama SLS
+
+• Jumlah keluarga sebelum pemutakhiran
+
+• Jumlah keluarga hasil pemutakhiran
+
+• Jumlah rumah tangga hasil pemutakhiran
+
+Rekapitulasi dihitung by system oleh FASIH dan ditampilkan dalam
+
+dashboard monitoring.
+
+Berisi identitas petugas pemutakhiran baik PPL maupun PML pada SLS
+bersangkutan sesuai pembagian tugas yang dilakukan oleh BPS
+Kabupaten/Kota.
+
+Digunakan untuk menuliskan catatan atau informasi penting lainnya
+terkait rumah tangga atau kondisi SLS pada saat pemutakhiran.
+
+Dibagi menjadi 2 bagian yaitu Blok V.A untuk melakukan update melalui
+daftar keluarga yang sudah memiliki prelist, dan V.B untuk
+menambahkan keluarga baru.
+
+41
+
+
+BLOK I IDENTITAS SAMPEL SLS
+
+Isian sesuai dengan identitas
+pada SAK.FEB26.DSSLS,
+
+yang telah didistribusikan
+
+kepada PPL.
+
+42
+
+
+
+SAK.FEB26 | P
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+
+Rincian 1. SLS
+
+Prefilled dan dapat diperbaiki
+
+Rincian ini berisi kode/nama SLS terkecil.
+Jika terdapat beberapa jenjang SLS di
+bawah desa maka tuliskan dari yang
+terendah seperti: RT 001 RW 001, RT 002
+
+RW 001, RT 001 RW 001 Dusun I, Banjar
+Delima, dll.
+
+Contoh:
+
+Jika pada data prelist SLS terdapat
+pemekaran / penggabungan SLS ,
+misalkan   RT 01 mengalami pemekaran
+menjadi RT 01 dan RT 05 maka, kondisi
+pemutakhiran sebagian wilayah SLS akan
+menjadi  RT 05. Pada keluarga yang posisi
+rumahnya berada pada RT 05, maka
+lakukan perbaikan rincian SLS.
+
+Tata cara memperbaiki informasi SLS:
+
+Pilih [000000] pada list SLS
+
+Tuliskan nama SLS sesuai kondisi
+
+/ Informasi di lapangan pada
+rincian Nama SLS.
+
+43
+
+
+
+SAK.FEB26 | P
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+Rincian 2. No. Urut Keluarga
+
+(prelist)
+
+Prefilled dan tidak dapat
+diperbaiki, kecuali keluarga/
+rumah tangga baru
+
+✓ Rincian ini berisi nomor urut
+keluarga dalam kerangka sampel
+rumah tangga.
+
+✓ Nomor urut keluarga tidak dapat
+diubah untuk keluarga pada
+prelist.
+
+✓ Untuk keluarga baru, urutannya
+mengikuti penomoran keluarga
+baru yaitu melanjutkan nomor
+urut keluarga terbesar pada SLS.
+
+44
+
+
+
+SAK.FEB26 | P
+
+Rincian 3. Nama Kepala Keluarga
+
+Prefilled dan dapat diperbaiki
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+“Nama kepala keluarga pada
+
+
+Rincian (3) telah terisi nama kepala keluarga
+yang akan diidentifikasi keberadaannya.
+
+Nama anggota keluarga lainnya merupakan
+informasi tambahan untuk membantu PPL
+dalam mengidentifikasi keberadaan suatu
+keluarga, dimana anggota keluarga ini bisa
+merupakan pasangan dari kepala keluarga
+(suami/istri), anak, menantu, atau yang
+lainnya disesuaikan dengan informasi yang
+tersedia pada susunan keluarga yang
+bersangkutan pada data dalam kerangka
+sampel rumah tangga.
+
+rincian ini dapat
+diperbaiki/diubah.
+
+Nama kepala keluarga
+merujuk pada nama yang
+sesuai dengan dokumen
+kependudukan (KK/KTP)
+
+“
+
+45
+
+
+
+SAK.FEB26 | P
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+
+Rincian 4. Alamat
+
+Prefilled dan dapat diperbaiki
+
+✓ Berupa nama jalan/gang/blok,
+nomor rumah dan lain
+sebagainya yang membantu PPL
+mengenali bangunan atau rumah
+tangga tersebut.
+
+✓ Perbaikan atau tambahan
+kelengkapan isian alamat
+langsung  diubah pada rincian ini.
+
+Tata cara memperbaiki isian alamat:
+
+46
+
+
+
+SAK.FEB26 | P
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+Rincian 5. No. Urut Bangunan Tempat tinggal
+
+Prefilled dan dapat diperbaiki
+
+✓ Nomor urut bangunan merupakan urutan bangunan yang ditinggali
+oleh keluarga/rumah tangga.
+
+✓ Isian berupa nomor mulai 1, 2, dst. sesuai posisi bangunan di lapangan.
+
+✓ Bangunan yang diberi nomor adalah bangunan yang ditinggali
+keluarga/rumah tangga.
+
+✓ Rincian ini harus terisi ketika keluarga ditemukan tinggal dalam
+
+bangunan tersebut.
+
+✓ Jika terdapat rumah tangga yang menempati bangunan baru maka
+nomor urut bangunan dapat diisi dengan melanjutkan nomor urut
+bangunan terbesar dalam SLS.
+
+47
+
+
+
+SAK.FEB26 | P
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+Rincian 6. Keberadaan Keluarga
+
+✓ PPL memilih kode sesuai hasil
+identifikasi keberadaan keluarga pada
+saat pemutakhiran.
+
+✓ Pada keluarga yang ada pada prelist,
+kode keberadaan akan muncul kode 0
+dan kode 1 saja.
+
+✓ Kode 2 (keluarga baru) dan Kode ‘-’
+(rumah tangga baru) muncul ketika
+PPL menemukan dan menginput
+keluarga baru atau rumah tangga
+baru yang sebelumnya tidak ada di
+prelist.
+
+48
+
+
+
+SAK.FEB26 | P
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+
+Rincian 7. Jumlah pengelolaan
+makan/minum dalam keluarga
+
+Ditanyakan PPL, untuk mengidentifikasi
+
+banyaknya rumah tangga dalam keluarga.
+
+PPL menanyakan apakah pengelolaan
+makan/minum/kebutuhan sehari-hari menjadi
+tanggung jawab salah satu anggota keluarga.
+Jika tidak, berarti keluarga tersebut
+kebutuhannya ditanggung oleh keluarga lain,
+sehingga tidak dikategorikan sebagai suatu
+rumah tangga.
+
+Jika pengelolaan makan/minum ditanggung
+oleh anggota keluarga, tanyakan lebih lanjut
+berapa pengelolaan di dalam keluarga.
+
+Tuliskan jumlah yang sesuai dengan hasil
+identifikasi rumah tangga dalam keluarga,
+0, 1, 2, atau lainnya sesuai hasil
+identifikasi.
+
+Keluarga yang membentuk 1
+
+rumah tangga maka isian rincian
+
+(7) adalah 1.
+
+Contoh: Keluarga Pak Amir Hamzah terdiri
+dari 4 orang yaitu pak Amir, istri dan dua
+orang anak. Kebutuhan makan/minum
+keluarga tersebut dikelola menjadi satu
+dan ditanggung oleh pak Amir. Maka isian
+rincian jumlah pengelolaan makan/minum
+untuk prelist Amir Hamzah adalah 1.
+
+49
+
+
+
+SAK.FEB26 | P
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+
+Keluarga yang di dalamnya
+teridentifikasi terdapat >1 rumah
+tangga   / pengelolaan, maka isian
+rincian (7) adalah sejumlah
+pengelolaan yang dapat
+diidentifikasi.
+
+Jika rincian (7) terisi >1 maka harus
+ada penambahan rumah tangga
+baru pada SLS tersebut.
+
+Contoh: Keluarga Sofian Hadi yang
+tercatat dalam Kartu Keluarga dan
+tinggal di rumahnya adalah Sofian
+Hadi, Istri, 3 (tiga) orang anak,
+Martina dan Arini famili lainnya.
+
+Kesehariannya Sofian Hadi dan istri-
+anaknya tergabung dalam 1
+pengelolaan, sedangkan Martina dan
+Arini terpisah pemenuhan
+kebutuhannya. Jumlah pengelolaan
+makan/minum pada prelist Sofian
+Hadi adalah 2
+
+Keluarga-keluarga yang bergabung, pada
+keluarga induk isian rincian (7) adalah 1,
+dan keluarga yang ikut bergabung isian
+rincian (7) adalah 0,
+
+Pada keluarga dengan rincian (7) berisi 0,
+pengisian dilanjutkan sampai rincian (10)
+saja.
+
+Contoh: Keluarga Junaedi terdiri dari Junaedi,
+istri dan 1 orang anaknya. Keluarga Parulian
+terdiri dari Parulian dan istrinya, yang
+merupakan mertua dari Junaedi. Mereka
+semua  tinggal dalam satu rumah dan
+makan/minum dan pemenuhan kebutuhan
+sehari-hari bergabung. Junaedi yang
+menanggung seluruh kebutuhan dalam rumah
+tersebut. Kedua nama kepala keluarga tersebut
+terdapat dalam prelist pemutakhiran Sakernas,
+maka pengisian jumlah pengelolaan makan
+minum untuk Junaedi adalah 1 (satu),
+sedangkan Parulian adalah 0 (nol).
+
+Rumah tangga baru,
+yang merupakan
+pecahan keluarga dari
+kasus 2, maka isian
+rincian (7) adalah 1.
+
+Contoh:
+
+Lanjutan dari kasus di
+sebelumnya, maka
+pengisian rincian (7)
+pada Martina adalah 1.
+Martina ditambahkan
+sebagai rumah tangga
+baru dalam SLS
+
+50
+
+
+
+SAK.FEB26 | P
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+
+Rincian 8. Nomor Urut Rumah Tangga
+
+Rincian ini diisi oleh PPL, sesuai urutan
+dalam SLS
+
+⮚ Isian nomor urut rumah tangga pada
+rincian untuk setiap keluarga yang
+diidentifikasi sebagai rumah tangga,
+mulai dari 1, 2, dan seterusnya dalam
+satu SLS.
+
+⮚ Nomor urut rumah tangga berurutan
+menyambung dalam cakupan SLS
+sesuai kedatangan door to door dalam
+menemukan rumah tangga.
+
+Pada gabung rumah tangga
+
+Pada keluarga yang bergabung
+dengan keluarga lainnya
+membentuk  1 (satu) rumah tangga
+maka nomor urut rumah tangga
+yang bergabung mengikuti nomor
+urut rumah tangga induknya.
+
+51
+
+
+
+SAK.FEB26 | P
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+
+Rincian 9. Identifikasi KK/KRT
+
+Rincian ini diisi oleh PPL, sesuai keterangan
+dari responden terhadap nama KRT
+
+Rincian ini digunakan untuk
+mengidentifikasi apakah nama kepala
+keluarga  (rincian (3)) sama dengan nama
+KRT di rumah tangga tersebut.
+
+Rumah Tangga Baru maka Rincian 9
+
+berkode 2;
+
+Keluarga Baru maka Rincian 9 dapat
+
+berkode 1 atau 3.
+
+PPL kemudian memilih kode
+identifikasi KK/KRT adalah sebagai
+berikut:
+
+1 = Kepala Keluarga saja (KK), jika
+nama pada rincian (3) bukan nama
+KRT pada rumah tangga tersebut;
+
+2 = Kepala rumah tangga saja (KRT),
+pilihan khusus pada saat PPL mengisi
+rumah tangga baru, yang artinya
+nama kepala keluarga berbeda
+dengan nama KRT;
+
+3 = KK sekaligus KRT, jika nama pada
+rincian (3) adalah nama KRT pada
+rumah tangga tersebut.
+
+52
+
+
+
+SAK.FEB26 | P
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+Rincian 10. Nama Kepala Rumah Tangga
+(KRT)
+
+Rincian ini diisi oleh PPL, sesuai keterangan
+dari responden dan berhubungan dengan
+Rincian 9.
+
+⮚ Jika rincian (9) berkode 1 atau 2, maka
+isikan nama KRT pada rincian (10).
+
+⮚ Jika rincian (9) berkode 3, maka nama
+KK sama dengan nama KRT, sehingga
+isian rincian (10) tidak perlu diisi.
+
+53
+
+
+
+SAK.FEB26 | P
+
+Blok V Keterangan Keluarga / Rumah Tangga
+
+
+Rincian 11-14. Pendidikan KRT
+
+Rincian ini diisi oleh PPL, sesuai
+keterangan dari responden.
+
+Rincian ini memuat keterangan
+pendidikan terakhir yang telah ditamatkan
+oleh KRT (ijazah terakhir yang diperoleh).
+
+Isikan dengan hanya memilih salah satu
+
+dari opsi berikut:
+
+⮚ Pilihan-1: < SMP
+
+⮚ Pilihan-2: SMP
+
+⮚ Pilihan-3: SMA
+
+⮚ Pilihan-4: > SMA
+
+Rincian 15. Contact Person
+
+Rincian ini diisi oleh PPL, sesuai
+keterangan dari responden.
+
+Isikan nama, email, nomor telepon atau HP
+dari salah satu ART yang dapat dihubungi jika
+memerlukan keterangan lebih lanjut.
+
+Nama contact person harus terisi, sedangkan
+nomor telepon/HP jika tidak terisi dapat diisi
+dengan strip (-) dan email jika tidak terisi
+dapat  diisi dengan strip (-).
+
+Tagging Bangunan
+
+Lakukan tagging lokasi bangunan
+tempat tinggal dimana rumah tangga
+ditemukan.
+
+54
+
+
+RUMAH TANGGA BARU | KELUARGA BARU
+
+Dalam pemutakhiran, dimungkinkan ditemukan kasus
+
+penambahan rumah tangga baru atau keluarga baru.
+
+
+Rumah Tangga Baru
+
+⮚ Rumah tangga baru adalah rumah tangga yang
+ditambahkan ketika dalam suatu keluarga yang
+tercantum dalam prelist terdapat pemisahan
+pengelolaan makan/minum di antara anggota
+keluarganya.
+
+⮚ Ketika dalam suatu keluarga yang tercantum dalam
+prelist teridentifikasi terdapat 2 atau lebih pengelolaan
+makan/minum atau “dapur”, maka perlu
+menambahkan    rumah tangga baru pada hasil
+pemutakhiran.
+
+⮚ Rumah tangga baru tersebut berasal dari salah satu
+anggota keluarga yang masih tergabung dengan KK
+yang sama dengan rumah tangga induk tetapi telah
+memiliki pengelolaan makan/minum yang berbeda
+dengan rumah tangga induk.
+
+Tata cara:
+
+a. Tambahkan assignment pada aplikasi Fasih
+
+b. Memilih opsi Rumah Tangga Baru atau
+Keluarga Baru.
+
+55
+
+
+RUMAH TANGGA BARU | KELUARGA BARU
+
+Dalam pemutakhiran, dimungkinkan ditemukan kasus
+
+penambahan rumah tangga baru atau keluarga baru.
+
+
+Keluarga Baru
+
+⮚ Keluarga baru adalah keluarga yang belum ada dalam
+prelist pemutakhiran dan ditemukan tinggal dalam
+SLS, yaitu:
+
+1.  Keluarga yang baru pindah ke dalam cakupan
+SLS pada saat kegiatan pemutakhiran;
+
+2.  Pecahan dari salah satu keluarga dalam SLS,
+misalnya seorang anggota keluarga telah
+membentuk keluarga sendiri karena pernikahan,
+atau pisah KK.
+
+⮚ Keluarga baru tersebut adalah keluarga baik yang
+telah memiliki KK terpisah, maupun yang masih
+tergabung dengan KK keluarga induknya tetapi telah
+membentuk keluarga baru akibat pernikahan.
+
+⮚ Setiap keluarga baru yang ditambahkan akan
+dilakukan tahapan identifikasi rumah tangga (konversi
+rumah tangga).
+
+⮚ Keluarga baru tersebut bisa merupakan keluarga yang
+masih bergabung dengan rumah tangga lain di dalam
+SLS, atau telah membentuk rumah tangga sendiri.
+
+Tata cara:
+
+a. Tambahkan assignment pada aplikasi Fasih
+
+b. Memilih opsi Rumah Tangga Baru atau
+Keluarga Baru.
+
+Pastikan Keluarga
+Baru         belum ada di
+prelist Fasih !
+
+…     56
+
+
+TATA CARA MENAMBAHKAN RUMAH TANGGA BARU
+
+●  Isikan informasi SLS dimana rumah tangga tinggal pada rincian (1).
+
+●  Isikan nomor urut keluarga rincian (2), nama Kepala Keluarga rincian (3) sesuai dengan isian
+pada  keluarga  asal/induk.  Keluarga  induk  adalah  keluarga  yang  teridentifikasi  memiliki
+pengelolaan makan/minum lebih dari satu. Pada FASIH, pengisian ini dilakukan dengan cara
+memilih nama kepala keluarga induk.
+
+●  Isikan alamat pada rincian (4) menyesuaikan pada kondisi rumah tangga baru di lapangan.
+
+●  Isikan atau update nomor urut bangunan pada rincian (5). Jika rumah tangga baru tinggal
+dalam 1 (satu) bangunan yang sama dengan rumah tangga yang sudah ada di prelist
+pemutakhiran, isikan dengan nomor urut bangunan yang sama dengan nomor urut bangunan
+pada rumah tangga yang sudah ada tersebut.
+
+57
+
+
+TATA CARA MENAMBAHKAN RUMAH TANGGA BARU
+
+● Isikan (-) pada rincian (6) keberadaan keluarga.
+
+●  Isikan 1 (satu) pada rincian (7) jumlah pengelolaan makan/ minum dan kebutuhan keluarga.
+
+●  Nomor urut  rumah  tangga  rincian  (8)  melanjutkan  nomor  urut  terbesar  dalam  prelist
+pemutakhiran.
+
+●  Isikan kode 2. Kepala Rumah Tangga (KRT) pada rincian (9) Identifikasi KK/KRT, dan rincian
+(10).
+
+● Isikan pendidikan tertinggi yang ditamatkan KRT pada rincian (11).
+
+●  Isikan nama, nomor telepon, email dari contact person rumah tangga pada rincian (15).
+
+●  Tagging  posisi  bangunan  atau  gambarkan  titik  posisi  bangunan  dan  berikan  nomor
+bangunan pada peta WS sesuai dengan prelist rincian (5).
+
+58
+
+
+TATA CARA MENAMBAHKAN RUMAH TANGGA BARU
+
+5G
+
+
+TATA CARA MENAMBAHKAN KELUARGA BARU
+
+•  Isikan informasi SLS dimana keluarga tinggal pada rincian (1).
+
+•  Isikan nomor urut keluarga pada rincian (2). Nomor urut keluarga diisi dengan melanjutkan
+nomor urut keluarga terbesar dalam SLS tersebut.
+
+•  Isikan nomor NIK dan nama lengkap Kepala Keluarga pada rincian (3) sesuai dengan yang
+tertulis pada dokumen kependudukan (Kartu Keluarga atau KTP).
+
+Jika tidak memiliki atau tidak mengetahui informasi tentang NIK maka isikan kode
+
+‘9999999999999998’
+
+•  Isikan alamat sesuai tempat yang ditinggali keluarga pada rincian (4).
+
+•  Isikan kode 2. Baru pada rincian (6) keberadaan keluarga.
+
+60
+
+
+TATA CARA MENAMBAHKAN KELUARGA BARU
+
+• Isikan atau update nomor urut bangunan pada rincian (5). Jika keluarga baru tinggal dalam
+1 (satu) bangunan yang sama dengan keluarga yang sudah ada dalam prelist pemutakhiran,
+isikan dengan nomor urut bangunan yang sama dengan nomor bangunan pada keluarga
+yang ada di prelist.
+
+•  Lakukan tahapan selanjutnya sama seperti pada keluarga yang tercantum dalam prelist
+pemutakhiran, yaitu dimulai dengan melakukan identifikasi pengelolaan kebutuhan dari
+keluarga, nomor urut rumah tangga, nama KRT, dan seterusnya sampai dengan rincian
+terakhir.
+
+•  Tagging posisi bangunan atau gambarkan titik posisi bangunan dan berikan nomor
+bangunan pada peta WS sesuai dengan prelist rincian (5).
+
+61
+
+
+TATA CARA MENAMBAHKAN KELUARGA BARU
+
+62
+
+
+DAFTAR SAMPEL
+RUMAH TANGGA
+
+
+DAFTAR SAMPEL RUMAH TANGGA
+
+Daftar sampel rumah tangga (DSRT) merupakan output dari tahapan penarikan sampel rumah tangga.
+
+
+•  PCL telah selesai melakukan pemutakhiran dalam
+setiap SLS, maka akan dilakukan pemeriksaan
+oleh PML.
+
+•  Admin kabupaten/kota akan melakukan
+pemeriksaan lebih lanjut dan melakukan
+penarikan  sampel rumah tangga melalui Fasih –
+SM.
+
+•  Hasil penarikan sampel rumah tangga tersebut
+berupa DSRT (SAK.FEB26-DSRT) yang siap untuk
+di-assign kembali kepada PML/PCL, kemudian
+dilaksanakan                      pencacahan sesuai prosedur
+pencacahan rumah tangga.
+
+Tahapan kegiatan yang dilakukan oleh Admin
+Kabupaten/Kota:
+
+1. Memeriksa hasil pemutakhiran yang telah
+dinyatakan selesai oleh PML melalui Web Fasih-
+SM.
+
+2. Melakukan pengambilan/penarikan sampel
+rumah tangga, dan memastikan sampel rumah
+tangga telah berhasil dilakukan.
+
+3. Mendiskusikan hasil penarikan sampel dengan
+Tim Sakernas Kabupaten/Kota sebelum
+melakukan assignment sampel rumah tangga.
+
+4. Memeriksa kelengkapan peta WS, dan scan peta
+
+WS hasil pemutakhiran.
+
+64
+
+
+DAFTAR SAMPEL RUMAH TANGGA
+
+✓ Daftar sampel rumah tangga (DSRT) merupakan output dari tahapan penarikan sampel rumah 
+tangga.
+
+✓ Penarikan sampel rumah tangga dilakukan di BPS Kabupaten/Kota menggunakan sistem (FASIH 
+SM)
+
+Ketentuan pemilihan sampel rumah tangga pada setiap SLS adalah sebagai berikut:
+
+
+1.  SLS telah selesai dimutakhirkan oleh
+PPL dan telah dilakukan approval oleh
+PML.
+
+2. Pemilihan sampel rumah tangga
+menggunakan Fasih - SM oleh Admin
+Kabupaten/Kota sesuai tata cara Fasih.
+
+3. Sistem akan memilih sampel rumah
+tangga berdasar hasil pemutakhiran
+sesuai alokasi sampel rumah tangga per
+paket sampel SLS yang ditentukan.
+Pemilihan sampel rumah tangga dilakukan
+menggunakan metode systematic
+sampling   dengan implicit stratification
+yaitu tingkat pendidikan kepala rumah
+tangga (KRT).
+
+4.  Jumlah sampel rumah tangga yang diambil adalah sebagai berikut:
+
+•  Paket Sampel 1, diambil 30 rumah tangga untuk dialokasikan ke
+dalam 3 kelompok sampel rumah tangga.
+
+•  Paket Sampel 2 – 4, masing-masing diambil 20 rumah tangga
+
+untuk dialokasikan ke dalam 2 kelompok sampel rumah tangga.
+
+5. Selanjutnya dilakukan pembentukan kelompok sampel rumah
+tangga pada setiap paket sampel SLS berdasarkan hasil penarikan
+sampel di poin 3. Daftar kelompok sampel ini disimpan dalam
+suatu database dan akan digunakan kembali untuk pelaksanaan
+Sakernas 2026 sampai 2028. Matriks paket sampel SLS dan
+kelompok sampel rumah tangga dapat dilihat kembali pada materi
+Metodologi.
+
+6.  DSRT dapat diakses oleh petugas pencacahan sesuai tata cara yang
+ditentukan.
+
+65
+
+
+DAFTAR SAMPEL RUMAH TANGGA
+
+Hasil pemutakhiran Sakernas Februari 2026
+memiliki peran yang sangat penting, karena
+digunakan sebagai dasar pemilihan sampel
+rumah tangga dan pembentukan kelompok
+sampel rumah tangga yang akan digunakan
+sampai dengan pelaksanaan tahun 2028.
+
+✓  DSRT Sakernas Februari 2026 berisi informasi
+rumah tangga terpilih untuk kelompok sampel
+rumah tangga A, B, C dan D yang menjadi target
+pencacahan rumah tangga.
+
+✓ Informasi yang terdapat dalam DSRT meliputi
+identitas SLS, nama KRT, alamat, nomor urut
+bangunan tempat tinggal, dan contact person.
+
+66
+
+
+MEKANISME
+PEMUTAKHIRAN
+RUMAH        TANGGA
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+ Persiapan yang perlu dilakukan di BPS Kabupaten/Kota    
+
+1.  Penyiapan perlengkapan petugas seperti surat tugas dan tanda pengenal.
+
+2.  Penyiapan peta WS;
+
+3.  Assignment petugas lapangan pemutakhiran (PML/PPL) oleh Admin FASIH
+Kabupaten/Kota;
+
+4.  Mendistribusikan perlengkapan dan peta kepada petugas lapangan
+pemutakhiran;
+
+5.  Memastikan hp petugas telah siap digunakan; terinstall FASIH dan telah
+mengunduh prelist pemutakhiran sesuai wilayah tugas yang ditentukan
+
+6.  Koordinasi teknis lainnya antara BPS Kabupaten/Kota dengan petugas
+lapangan pemutakhiran (PML dan PPL) perihal strategi pelaksanaan
+pemutakhiran, jadwal, dsb.
+
+68
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+Tahapan
+Pemutakhiran
+oleh         PPL
+
+6G
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+Mendatangi lokasi sampel SLS
+
+Hal yang dilakukan PPL sebelum melakukan pemutakhiran adalah sebagai
+
+berikut:
+
+1) Berbekal  instrumen  yang  telah  disiapkan,  seperti  surat  tugas,  tanda
+pengenal,  peta  WS,  dan  perangkat  yang  telah  diinstal  dan  dilakukan
+sinkronisasi, PPL menuju lokasi SLS yang menjadi wilayah tugasnya.
+
+2) PPL mengunjungi Ketua/Pengurus SLS untuk melakukan izin kegiatan survei;
+
+3) Menggali informasi SLS yang ada dalam cakupan SLS seperti batas dan nama
+SLS. PPL juga dapat  menunjukkan peta WS dan/atau  Peta WA kepada
+Ketua/Pengurus SLS;
+
+4) Mengonfirmasi  beberapa  nama  pada  prelist  pemutakhiran  untuk
+memastikan kesesuaian identitas dan muatan pada SLS sesuai dengan SLS
+yang didatangi.
+
+70
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+Pengenalan dan penelusuran
+wilayah kerja SLS
+
+Tujuan : Memastikan batas wilayah tugas
+sekaligus cakupan sampel
+
+
+Pada tahapan ini PPL melakukan hal-hal
+sebagai berikut :
+
+1. Kenali posisi saat PPL berada dan
+posisikan arah Utara peta sesuai arah Utara
+lapangan. Perhatikan legenda pada peta
+WS, terdapat perbedaan layout peta yaitu
+portrait atau landscape dengan tujuan
+memperjelas peta utama yang ditampilkan
+
+Portrait
+
+Landscape
+
+71
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+Pengenalan dan penelusuran
+wilayah kerja SLS
+
+Tujuan : Memastikan batas wilayah tugas
+sekaligus cakupan sampel
+
+Pada tahapan ini PPL melakukan hal-hal
+
+sebagai berikut :
+
+2. PPL mengenali batas-batas SLS dengan
+menelusuri dan mengelilingi batas SLS.
+Mengenali batas luar SLS dapat dilakukan
+dengan mengenali bangunan atau jalan
+atau landmark lainnya sebagai penanda
+yang sifatnya tetap
+
+72
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+Pengenalan dan penelusuran wilayah kerja SLS
+
+Pada tahapan ini PPL melakukan hal-hal sebagai berikut :
+
+3. Identifikasi perubahan SLS dengan sumber
+Ketua/Pengurus SLS
+
+i. Jika diperoleh informasi wilayah sampel telah
+mengalami pemekaran atau penggabungan SLS
+pada saat pemutakhiran
+
+• maka PPL tetap mengacu pada cakupan
+wilayah SLS awal (sesuai peta WS yang
+dibawa).
+
+• Batas pemekaran SLS dan kondisi SLS di
+lapangan setelah pemekaran digambarkan
+dalam contoh Peta WS
+
+•  Pada prelist pemutakhiran, petugas dapat
+melengkapi alamat tiap keluarga/rumah
+tangga   yang masuk SLS baru dengan nama SLS
+baru tersebut
+
+73
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+Pengenalan dan penelusuran wilayah kerja SLS
+
+Pada tahapan ini PPL melakukan hal-hal sebagai
+berikut :
+
+3. Identifikasi perubahan SLS dengan sumber
+Ketua/Pengurus SLS
+
+ii. Jika diperoleh informasi perbedaan atau
+perubahan batas SLS antara peta WS dengan
+kondisi lapangan
+
+•  perbaiki batas pada peta, dan cakupan
+wilayah pemutakhiran sesuai batas yang
+telah diperbaiki.
+
+• Perbaikan batas SLS digambarkan
+menggunakan garis putus-putus
+menggunakan   alat tulis yang jelas. Berikan
+tanda silang pada batas SLS lama yang
+dianggap salah/tidak sesuai lagi dengan
+kondisi lapangan;
+
+74
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+Pengenalan dan penelusuran wilayah kerja SLS
+
+Pada tahapan ini PPL melakukan hal-hal sebagai
+berikut :
+
+3. Identifikasi perubahan SLS dengan sumber
+Ketua/Pengurus SLS
+
+iii.  Jika diperoleh informasi perubahan
+nama/tingkatan SLS
+
+•  coret nama SLS yang ada pada peta,
+kemudian tuliskan nama sesuai kondisi
+lapangan.
+
+•  Pada prelist FASIH, sesuaikan juga nama
+SLS pada rincian nama SLS.
+
+75
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+C. Kunjungan door to door ke setiap Bangunan Sesuai Cakupan SLS
+
+Kunjungan
+diutamakan dimulai
+dari bangunan yang
+terletak di ujung
+Barat Daya SLS,
+dilanjutkan
+bangunan terdekat
+secara berurutan
+sampai seluruh
+bangunan dalam SLS
+dikunjungi
+
+76
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+C. Kunjungan door to door ke setiap Bangunan Sesuai Cakupan SLS
+
+⮚ Pada setiap kunjungan
+tersebut, PPL memutakhirkan
+informasi keluarga/rumah
+tangga dalam prelist atau
+menambahkan keluarga baru
+
+/ rumah tangga baru.
+
+⮚ PPL memulai kunjungan dari
+bangunan pertama yang
+terletak di ujung arah Barat
+Daya dan bergerak secara zig-
+zag atau berurutan ke
+bangunan
+terdekat/sebelahnya
+
+77
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+D. Memutakhirkan informasi keluarga / rumah tangga
+
+1. Identifikasi Keberadaan Keluarga
+
+
+Ditemukan
+
+⮚ Nama kepala keluarga dan alamat pada
+prelist dan kondisi lapangan sama ;
+
+⮚ Terdapat perbedaan nama akibat
+kesalahan penulisan atau pencantuman
+nama panggilan ;
+
+⮚  Terdapat perbedaan nama karena adanya
+perubahan peran kepala keluarga,
+misalnya                           akibat perceraian ataupun
+meninggal dunia, namun struktur anggota
+keluarga yang lain tetap ;
+
+⮚ Keluarga yang diidentifikasi pindah
+bangunan tempat tinggal masih dalam
+cakupan wilayah sampel.
+
+Tidak Ditemukan
+
+✓ Nama tidak dikenali
+berdasarkan informasi
+warga masyarakat
+setempat
+
+✓ Pindah keluar cakupan
+atau bukan termasuk
+cakupan wilayah sampel
+SLS
+
+✓ Meninggal dan tidak
+memiliki             anggota keluarga
+(keluarga tunggal).
+
+Keluarga baru
+
+⮚ Jika nama kepala keluarga yang
+ada di lapangan belum ada
+dalam prelist pemutakhiran.
+
+Rumah Tangga baru
+
+⮚ Pecahan dari keluarga/rumah
+tangga yang sebelumnya telah
+ada di dalam SLS dan
+tercantum dalam prelist
+pemutakhiran SLS
+
+
+MEKANISME PEMUTAKHIRAN RUMAH TANGGA
+
+D. Memutakhirkan informasi keluarga / rumah tangga
+
+2. Identifikasi rumah tangga dalam keluarga
+
+PPL melakukan wawancara dan probing untuk menentukan
+rumah tangga dalam keluarga yang dikunjungi. Jika
+teridentifikasi sebagai rumah tangga, maka lengkapi
+informasi   seperti nomor urut bangunan, nomor urut rumah
+tangga, nama KRT.
+
+
+3. Melakukan geotagging koordinat atau
+menggambarkan/mengupdate titik dan memberi nomor
+bangunan           pada peta WS
+
+PPL menggambarkan titik dan nomor bangunan pada peta
+
+WS, yang bersesuaian dengan prelist pemutakhiran.
+Ketika melakukan kunjungan door to door bangunan, PPL
+dengan berbekal peta WS juga menggambarkan titik
+bangunan dan menuliskan nomor bangunan untuk setiap
+
+bangunan yang teridentifikasi ditinggali oleh keluarga, baik
+
+keluarga pada prelist maupun keluarga baru.
+
+4.  Setelah  seluruh  bangunan  didatangi  dan
+seluruh rumah tangga selesai dimutakhirkan,
+PPL  melaporkan  bahwa  SLS  telah  selesai
+dimutakhirkan dengan menandainya di FASIH.
+
+
+TAHAPAN PEMUTAKHIRAN PADA PML
+
+⮚ Petugas pemeriksa hasil pemutakhiran Sakernas adalah PML.
+
+⮚ Tahapan yang dilakukan oleh PML selaku pemeriksa dalam
+
+tahapan pemutakhiran adalah sebagai berikut:
+
+a. Memeriksa  hasil  pemutakhiran  yang  dilakukan  PPL,  di
+antaranya  perihal  kelengkapan  atau  kewajaran  hasil
+pemutakhiran.
+
+b. Melakukan konfirmasi atau mengembalikan (reject) hasil
+
+pemutakhiran kepada PPL untuk dilakukan perbaikan.
+
+c. Memeriksa peta hasil pemutakhiran yang dilakukan oleh PPL.
+
+d. Mengirimkan seluruh Peta WS hasil pemutakhiran yang telah
+diperiksa ke BPS Kabupaten/Kota.
+
+80
+
+
+TAHAPAN PEMUTAKHIRAN PADA PML
+
+DIAGRAM ALUR
+PEMUTAKHIRAN
+PADA PML
+
+81
+
+
+TAHAPAN PEMUTAKHIRAN PADA PML
+
+Beberapa aspek yang diperiksa oleh PML yaitu:
+
+✓ Kelengkapan cakupan pemutakhiran dengan cara membandingkan
+jumlah keluarga sebelum pemutakhiran dengan hasil pemutakhiran.
+Konfirmasi jika jumlah keluarga hasil pemutakhiran bertambah atau
+berkurang sangat signifikan.
+
+✓ Memeriksa jumlah rumah tangga hasil pemutakhiran,
+dibandingkan dengan jumlah keluarga. Dilihat dari hasil konversi
+keluarga  ke rumah tangga.
+
+82
+
+
+TAHAPAN PEMUTAKHIRAN PADA PML
+
+Beberapa aspek yang diperiksa oleh PML yaitu:
+
+✓ Perhatikan jumlah rumah tangga yang merupakan rumah tangga
+
+eligible kegiatan Sakernas Februari 2026.
+
+✓ Memeriksa peta WS atau hasil geotagging hasil pemutakhiran,
+diantaranya:
+
+-. Apakah titik bangunan yang digambarkan sudah mencakup seluruh
+
+bangunan yang terlihat di peta.
+
+-. Apakah nomor bangunan pada peta sesuai dengan nomor
+bangunan pada data hasil pemutakhiran.
+
+83
+
+
+TAHAPAN PEMUTAKHIRAN PADA ADMIN KAKO
+
+Berikut adalah tahapan kegiatan yang dilakukan oleh Admin
+
+Kabupaten/Kota melalui Fasih-SM:
+
+✓ Memeriksa hasil pemutakhiran yang telah dilakukan persetujuan
+oleh PML;
+
+✓ Melakukan pengambilan/penarikan sampel rumah tangga, dan
+
+memastikan sampel rumah tangga telah berhasil terbentuk;
+
+✓ Memeriksa kelengkapan dan mendokumentasikan peta hasil
+pemutakhiran.
+
+84
+
+
+CONTOH KONDISI
+PADA PEMUTAKHIRAN
+RUMAH TANGGA
+
+
+CONTOH KONDISI PADA
+PEMUTAKHIRAN RUMAH TANGGA
+
+SATU KELUARGA MEMBENTUK SATU
+RUMAH TANGGA
+
+CONTOH PENAMBAHAN RUMAH TANGGA
+BARU
+
+BEBERAPA KELUARGA BERGABUNG
+MENJADI SATU RUMAH TANGGA
+
+DARI SATU KELUARGA MEMBENTUK
+BEBERAPA RUMAH TANGGA
+
+86
+
+
+1. Satu Keluarga Membentuk Satu Rumah Tangga
+
+WARKAN / AMINAH
+
+
+WARKAN
+
+KRT
+
+AMINAH
+
+ISTRI
+
+YENI
+
+ANAK
+
+SATU PENGELOLAAN
+MAKAN/MINUM (SATU DAPUR)
+
+87
+
+
+2. Contoh Penambahan Keluarga Baru
+
+A. Keluarga Baru yang Merupakan Suatu Rumah Tangga
+
+Seperti yang sudah dijelaskan pada contoh 1, bahwa 1 keluarga membentuk 1 rumah
+tangga jika memiliki pengelolaan makan/minum dan kebutuhan sehari-hari-nya terpisah
+dari keluarga/rumah tangga lain. Ini juga berlaku pada keluarga baru yang ditambahkan
+di luar prelist.
+
+88
+
+
+2. Contoh Penambahan Keluarga Baru
+
+B. Keluarga Baru yang Bergabung dengan Keluarga Lain dalam Satu Rumah Tangga
+
+Jika suatu keluarga belum tercantum pada prelist ditemukan saat pemutakhiran, dapat
+ditambahkan sebagai keluarga baru meskipun secara rumah tangga masih bergabung
+dengan rumah tangga lain dalam SLS (Kolom (7) berisi 0/nol).
+
+8G
+
+
+3. Beberapa Keluarga Bergabung menjadi Satu Rumah Tangga
+
+A. Seluruh Keluarga ada dalam prelist
+
+•  Keluarga Budi Abudin tinggal dalam cakupan SLS.
+
+•  Dalam rumahnya tinggal Budi Abudin, istri dan dua orang anak. Keempatnya tecantum dalam
+satu KK dengan Budi Abudin sebagai kepala keluarga.Budi Abudin merupakan lulusan SMA.
+
+•  Budi Abudin menanggung biaya sehari-hari keluarganya dengan bekerja sebagai buruh di pabrik
+
+tekstil.
+
+•  Budi Abudin juga menanggung biaya hidup sehari-hari dari orang tuanya yang bernama Robin
+Abudin. Robin Abudin tinggal di samping bangunan rumah Budi Abudin.
+
+•  Kedua keluarga tersebut tercantum dalam prelist.
+
+G0
+
+
+3. Beberapa Keluarga Bergabung menjadi Satu Rumah Tangga
+
+B. Keluarga yang bergabung dalam satu rumah tangga melibatkan keluarga di prelist dan keluarga baru
+
+
+▪  Pada bangunan yang beralamat Pantai Mutiara nomor 29, tinggal keluarga
+
+Sumartono dan keluarga Syafril.
+
+▪  Kartu keluarga pada Sumartono terdiri dari Sumartono selaku kepala
+keluarga, istri dan tiga orang anak.
+
+▪  Kartu  keluarga  Syafril  terdiri  dari  Syafril  dan  ibunya  Aminah.  Syafril
+merupakan adik kandung dari Sumartono.
+
+▪ Pada prelist hanya ditemukan keluarga Sumartono.
+
+▪  Berdasarkan wawancara yang dilakukan oleh petugas, diketahui bahwa
+pemenuhan  makan/minum  dari  dua  keluarga  tersebut  ditanggung
+sepenuhnya oleh keluarga Sumartono.
+
+▪  Sumartono  pernah mengenyam  pendidikan  di  universitas  tetapi  tidak
+sampai lulus.
+
+✓ Dari contoh tersebut
+terdapat 2 (dua)
+keluarga, dimana
+masing-masing
+memiliki   Kartu
+Keluarga yang
+terpisah.
+
+✓ Keluarga Syafril
+terhitung sebagai 1
+keluarga, karena
+belum  ada di prelist,
+maka ditambahkan
+sebagai keluarga
+baru meskipun secara
+rumah tangga masih
+bergabung dengan
+Sumartono.
+
+G1
+
+
+3. Beberapa Keluarga Bergabung menjadi Satu Rumah Tangga
+
+B. Keluarga yang bergabung dalam satu rumah tangga melibatkan keluarga di prelist dan keluarga baru
+
+G2
+
+
+4. Dari Satu Keluarga Membentuk Beberapa Rumah Tangga
+
+•  Pada Kartu Keluarga Dahlan Gunawan terdiri dari 6 (enam) anggota keluarga, salah satu di 
+antaranya
+adalah Ismail, yaitu famili jauh dari Dahlan Gunawan yang tinggal bersama keluarga Dahlan dengan
+menyewa sebuah kamar.
+
+•  Kebutuhan sehari-hari Ismail terpisah dari Dahlan Gunawan.
+
+•  Pada kondisi ini, Ismail tergabung dalam satu KK dengan Dahlan maka dapat dikatakan 1 keluarga.
+
+•  Namun karena pengelolaan makan/minum dan kebutuhannya terpisah, maka Ismail dapat
+disimpulkan membentuk rumah tangga yang terpisah dari rumah tangga Dahlan. Untuk itu, Ismail
+harus ditambahkan sebagai rumah tangga baru.
+
+G3
+
+
+94
+

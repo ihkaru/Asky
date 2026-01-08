@@ -1,0 +1,530 @@
+18
+
+MODUL 9
+PEKERJAAN PERTANIAN (AGF)
+
+
+MODUL 9
+PEKERJAAN
+PERTANIAN (AGF)
+
+Pertanyaan 9.1.a-h, 9.2.a-h, 9.3, 9.4
+
+DIREKTORAT STATISTIK KEPENDUDUKAN DAN KETENAGAKERJAAN
+
+2
+
+
+PEKERJAAN PERTANIAN
+
+Modul   9   merupakan   bagian   dari   rangkaian
+pertanyaan untuk mengetahui status angkatan kerja
+responden. Fokus utamanya ada dua:
+
+1   Mengidentifikasi  Potensi  Pekerja  Pertanian
+
+Berorientasi Pasar:
+
+⮚ Mencari responden yang aktif di pertanian untuk
+
+pasar, tapi belum teridentifikasi sebagai pekerja.
+
+2  Menggali Informasi Kegiatan Pertanian/Perikanan:
+
+⮚ Memperoleh informasi bidang kegiatan/pekerjaan
+dari responden yang awalnya tidak terdata bekerja,
+namun terlibat dalam kegiatan pertanian atau
+perikanan.
+
+3
+
+
+Pertanyaan 9.1
+
+Tujuan:
+
+Menghasilkan salah satu indikator
+pekerjaan layak yaitu angka pekerja
+subsisten, merujuk pada konsep ICLS-13.
+
+Pekerja Subsisten yaitu mereka yang
+memproduksi barang (umumnya hasil
+pertanian) utamanya untuk memenuhi
+kebutuhan konsumsi pribadi atau keluarga
+mereka sendiri, bukan untuk dijual di pasar
+guna mencari keuntungan besar.
+
+Pekerja subsisten di Sakernas mencakup
+pekerja pada pertanian tanaman pangan
+(termasuk palawija).
+
+Kegiatan dilakukan paling sedikit satu
+jam dalam seminggu terakhir.
+
+4
+
+
+Catatan (1)
+
+1     Pemilik usaha pertanian yang mengusahakan lebih dari 1 komoditas pertanian
+
+dianggap hanya memiliki 1 pekerjaan.
+
+Contoh: petani yang mengusahakan padi, peternakan, dan hortikultura, maka
+petani tersebut dianggap memiliki 1 pekerjaan/usaha.
+
+2    Isian bidang pekerjaan pada pertanyaan 9.1 (AGF_CHK) hanya merujuk pada
+bidang pekerjaan yang tertangkap di pertanyaan sebelumnya (Modul 7 atau
+Modul 8).
+
+Contoh: Ibu Sartini seminggu terakhir bekerja sebagai pengusaha jasa laundry dan
+juga membantu usaha suaminya bertani sayuran. Pada modul 7, selama seminggu
+terakhir Ibu Sartini sudah tertangkap bekerja melalui pertanyaan 7.2 untuk
+pekerjaannya di bidang jasa laundry. Oleh karena itu, pengisian pada pertanyaan
+
+9.1 hanya merujuk pada bidang pekerjaan sebagai jasa laundry, sehingga jawaban
+
+“YA” hanya diisikan pada pertanyaan nomor 9.1.h.
+
+5
+
+
+Catatan (2)
+
+3     Untuk menentukan isian pertanyaan 9.3, 9.4, dan KBLI/KBJI terkait usaha
+pertaniannya tersebut, maka ditentukan dari komoditas yang menggunakan
+
+waktu terbanyak. Jika waktunya sama, maka yang dicatat usaha pertanian yang
+memiliki penghasilan terbanyak. Sedangkan untuk karakteristik lainnya, merujuk
+pada usaha pertanian tersebut.
+
+4     Terkait pendapatan, maka yang dicatat adalah semua pendapatan/keuntungan
+
+dalam sebulan yang berasal dari seluruh komoditi pertanian.
+
+5     Terkait jam kerja, maka yang dicatat adalah semua waktu yang dihabiskan untuk
+mengusahakan semua komoditas pertanian.
+
+6
+
+
+Konsep Pertanyaan 9.1
+
+
+Pertanian Tanaman Pangan
+
+Cakupan tanaman pangan adalah
+padi dan palawija. Contoh tanaman
+palawija diantaranya jagung, kedelai,
+kacang tanah, kacang hijau, ubi kayu,
+ubi jalar, sorgum, gandum, talas,
+ganyong, garut, hotong, gembili,
+kimpul, iles-iles, juwawut, gadung,
+suweg, ubi saut, kacang babi, kacang
+bogor, kacang gude/hiris, kacang
+komak, porang, walur, serealia, dan
+
+lain-lain.
+
+Pertanian Hortikultura
+
+misalnya sayuran: jengkol, melinjo,
+bawang merah, kacang panjang,
+kangkung, kentang, dan lain-lain;
+buah-buahan: jambu air, jambu biji,
+pepaya, pisang, rambutan, melon,
+semangka, dan lain-lain; tanaman
+obat: mengkudu, kapulaga, keji beling,
+kunyit, jahe, dan lain-lain; tanaman
+hias: bougenvillea, soka, anggrek,
+melati, mawar, dan lain-lain.
+
+7
+
+
+Konsep Pertanyaan 9.1
+
+
+Perkebunan
+
+mencakup semua kegiatan
+ekonomi/lapangan usaha
+tanaman perkebunan
+musiman dan tahunan
+seperti: sawit, jambu mete,
+jarak pagar, kapuk, kemiri
+sunan, kina, lada,
+abaca/manila, akar wangi,
+kapas, kenaf, nilam, rosela,
+sereh wangi, tembakau, dan
+lain-lain.
+
+Peternakan
+
+mencakup budidaya dan
+pembibitan hewan ternak,
+unggas, serangga, binatang
+melata/reptil, cacing, hewan
+peliharaan. Termasuk
+budidaya hewan untuk
+diambil hasilnya seperti bulu,
+daging, telur, susu, madu dan
+lilin lebah, dan kepompong
+ulat sutera.
+
+8
+
+
+Konsep Pertanyaan 9.1
+
+
+Kehutanan dan Perburuan
+
+mencakup pemanenan pohon untuk
+diambil kayunya serta pengambilan
+dan pemungutan hasil hutan selain
+kayu yang tumbuh liar. Di samping
+menghasilkan kayu, kegiatan
+kehutanan menghasilkan produk
+melalui proses sederhana, seperti
+kayu bakar, arang kayu, serbuk kayu,
+serpih kayu dan kayu bulat dalam
+bentuk yang belum diolah (misalnya
+pitprops/kayu untuk bahan atap,
+bubur kayu dan lain-lain). Kegiatan ini
+dapat dilakukan di hutan alam yang
+belum diusahakan atau di hutan yang
+sudah diusahakan. Termasuk juga
+pemanenan pohon bakau .
+
+Perikanan (budidaya ikan,
+
+penangkapan ikan)
+
+mencakup penangkapan dan
+budidaya ikan, jenis crustacea
+(seperti udang, kepiting,
+mollusca, dan biota air
+lainnya di laut, air payau, dan
+air tawar). Tidak termasuk
+pemancingan untuk rekreasi.
+
+9
+
+
+Konsep Pertanyaan 9.1
+
+
+Jasa Pertanian dan Praktik
+
+Kegiatan Pertanian
+
+mencakup kegiatan penunjang
+dalam memproduksi hasil
+pertanian, kehutanan, maupun
+perikanan dan kegiatan sejenis
+yang tidak dilakukan untuk
+keperluan produksi atas dasar
+balas jasa (fee) atau kontrak,
+termasuk jasa pemanenan dan
+pasca panen, serta menyiapkan
+hasil pertanian untuk dijual ke
+pasar.
+
+Pekerjaan selain bidang
+yang disebutkan di atas
+(non pertanian)
+
+misalnya usaha
+perdagangan, industri
+rumah tangga, atau
+pekerjaan lainnya yang
+tidak terkait sektor
+pertanian
+
+10
+
+
+Contoh 1
+
+Pak   Andi   adalah   seorang   petani   yang
+mengelola lahan sawah di desanya. Setiap hari,
+ia melakukan kegiatan seperti menanam bibit
+padi,  merawat  tanaman  dengan  pupuk,  dan
+mengawasi  pertumbuhan  padi  hingga  panen.
+Selain  itu,  Pak  Andi  juga  menanam  jagung
+sebagai tanaman tambahan di musim tertentu.
+
+Maka jawaban pertanyaan nomor 9.1.a dalam
+kasus   Pak   Andi   adalah   “YA”,   sedangkan
+jawaban   pertanyaan   nomor   9.1.b   sampai
+dengan 9.1.h adalah “TIDAK”.
+
+11
+
+
+Contoh 2
+
+Bu  Tati  adalah  seorang  petani  sayuran
+sekaligus peternak kambing. Di lahan miliknya,
+ia menanam sayuran seperti selada dan kubis
+untuk dijual ke pasar. Sementara itu, ia juga
+memelihara kambing yang diberi makan sisa
+sayuran yang tidak layak jual, sehingga dapat
+mengurangi  biaya  pakan  dan  meningkatkan
+keuntungan.
+
+Maka jawaban pertanyaan nomor 9.1.b dan
+
+9.1.d  dalam  kasus  Bu  Tati  adalah  “YA”,
+sedangkan jawaban pertanyaan nomor 9.1.a,
+9.1.c, 9.1.e, 9.1.f, 9.1.g dan 9.1.h adalah “TIDAK”.
+
+12
+
+
+Contoh 3
+
+Pak Soleh memiliki usaha pertanian padi yang
+sebagian besar untuk dijual dan
+menghabiskan waktu 30 jam per minggu.
+
+Selain itu, Pak Soleh juga memelihara 20 ekor
+ayam yang hasilnya seluruhnya untuk
+konsumsi sendiri dan menghabiskan waktu 10
+jam per minggu.
+
+Maka untuk kasus ini, pengisian pertanyaan
+
+9.1.a: "YA” dan 9.1.d:”YA”, sedangkan
+kategori lainnya diisi “TIDAK”.
+
+13
+
+
+Contoh 4
+
+Bu Mira sehari-hari menjalankan usaha
+laundry rumahan. Selain itu, Bu Mira juga
+menjual sayuran seperti kangkung, bayam,
+dan cabai hasil dari kebun kecilnya.
+
+Maka untuk kasus ini, pengisian pertanyaan
+
+9.1.b: "YA” dan 9.1.h:”YA”, sedangkan
+kategori lainnya diisi “TIDAK”.
+
+14
+
+
+Pertanyaan 9.2
+
+Tujuan:
+
+Mengidentifikasi orang-orang yang berpotensi
+melakukan  pekerjaan  berorientasi  pasar  di
+pertanian, namun tidak teridentifikasi bekerja
+pada modul sebelumnya.
+
+Catatan:
+
+⮚ Pertanyaan 9.2.a–9.2.h (AGF_ANY) hanya
+akan ditanyakan kepada responden yang
+
+
+sseebbeelluummnnyyaa
+
+ttiiddaakk
+
+tteerriiddeennttiiffiikkaassii
+
+bbeekkeerrjjaa
+
+ppaaddaa MMoodduull 77 ddaann 88..
+
+⮚  Kegiatan  yang  dicatat  pada  pertanyaan
+9.2.a–9.2.h  (AGF_ANY)  harus  memenuhi
+syarat  minimal  1  jam  dalam  seminggu
+
+terakhir.
+
+15
+
+
+Pertanyaan 9.3
+
+Tujuan:
+
+Pertanyaan  ini  masih  terkait  dengan
+pertanyaan Nomor 9.1 dan 9.2, yaitu untuk
+mendefinisikan  seseorang  pada  kategori
+pekerja subsisten.
+
+Seseorang yang berkegiatan khususnya
+pada lapangan pertanian tanaman pangan
+yang hasilnya sebagian besar/seluruhnya
+dikonsumsi oleh rumah tangga maka masuk
+dalam kategori pekerja subsisten
+berdasarkan ICLS ke-13.
+
+16
+
+
+Konsep Pertanyaan 9.3
+
+
+Seluruhnya untuk dijual
+
+yaitu jika seluruh hasil
+
+produksi untuk dijual.
+
+Sebagian besar dijual
+yaitu   jika   sebagian
+besar   hasil   produksi
+untuk  dijual,  meskipun
+ada sebagian kecil yang
+dikonsumsi sendiri.
+
+Sebagian besar dikonsumsi rumah tangga
+
+yaitu jika sebagian besar hasil produksi
+untuk dikonsumsi oleh rumah tangga, atau
+keluarga/kerabat/lainnya di rumah tangga
+lain, meskipun ada sebagian kecil yang
+dijual.
+
+Seluruhnya untuk dikonsumsi rumah tangga
+
+yaitu  jika  seluruh  hasil  produksi  untuk
+dikonsumsi   oleh   rumah   tangga,   atau
+keluarga/kerabat lain di rumah tangga lain.
+
+17
+
+
+Catatan (1)
+
+1    Untuk  pertanyaan  ini,  semua  produk  yang  dihasilkan  oleh  seseorang  harus
+dipertimbangkan  secara  bersamaan.  Misalnya,  jika  seseorang  bekerja  untuk
+memelihara ayam dan sapi, maka mereka harus melaporkan apakah ayam dan
+sapi tersebut secara keseluruhan digunakan untuk konsumsi sendiri atau dijual.
+
+2    Pemanfaatan  produk  yang  dihasilkan  dari  pekerjaan/kegiatan  tidak  hanya
+mengacu  pada keadaan seminggu terakhir, namun mengacu pada keadaan
+biasanya dalam pemanfaatan produk yang dihasilkan.
+
+3    Isian  pertanyaan  9.3  ditentukan  dari  komoditas  yang  menggunakan  waktu
+terbanyak. Jika waktunya sama, maka yang dicatat usaha pertanian yang memiliki
+penghasilan  terbanyak.  Sedangkan  untuk  karakteristik  lainnya,  merujuk  pada
+usaha pertanian tersebut.
+
+18
+
+
+Catatan (2)
+
+4   Isian pertanyaan 9.3 mengacu pada pada komoditas yang dijawab “YA” pada pertanyaan 9.1
+dan 9.2. Sedangkan pemanfaatannya mengacu pada kondisi biasanya sesuai pemanfaatan
+
+produk  yang  dihasilkan  apakah  untuk  dijual/konsumsi  sendiri.  Namun  apabila  terdapat
+perbedaan penggunaan hasil produksi antara kondisi biasanya dan kondisi seminggu terakhir,
+maka tujuan pemanfaatan hasil produksi dapat dilihat berdasarkan kondisi biasanya dan
+kondisi seminggu terakhir.
+
+Contoh:
+
+Seseorang yang memelihara sekitar 15 ekor ayam di pekarangan rumah yang biasanya hanya
+dimanfaatkan hanya ditujukan untuk konsumsi rumah tangga, namun pada seminggu terakhir
+ada tetangga yang membeli 10 ekor ayam untuk keperluan hajatan. Dalam kasus ini, isian
+pertanyaan 9.3 adalah 3. Sebagian besar dikonsumsi rumah tangga. Hal ini mengacu ke
+kondisi biasanya yang memang dikonsumsi untuk rumah tangga, hanya seminggu terakhir ada
+yang dijual lebih banyak daripada biasanya untuk dikonsumsi rumah tangga.
+
+Termasuk  apabila  tujuan  awalnya  produk  yang  dihasilkan  untuk  dijual,  tetapi  pada
+kenyataannya  hasil  produksi  biasanya  hanya  dikonsumsi  sendiri  seluruhnya,  maka  isian
+jawaban adalah seluruhnya untuk dikonsumsi rumah tangga.
+
+5   Jika responden tidak tahu/sulit memutuskan pemanfaatan hasil produksi yang dihasilkan
+untuk dijual/dikonsumsi rumah tangga, maka bisa didekati dengan mencatat sesuai kondisi
+
+seminggu terakhir.                                                     19
+
+
+Contoh 1
+
+Pak Darman memiliki kebun dengan berbagai
+macam   tanaman   sayur,   seperti   bayam,
+kangkung,  dan  kacang  panjang.  Sebagian
+besar hasil kebunnya dijual di pasar dan hanya
+sedikit  yang  digunakan  untuk  makan  sehari-
+hari keluarganya.
+
+Maka jawaban pertanyaan nomor 9.3 dalam
+kasus  Pak  Darman  adalah  “Sebagian  besar
+dijual”.
+
+20
+
+
+Cntoh 2
+
+Pak Soleh memiliki usaha pertanian padi yang
+sebagian besar untuk dijual dan
+menghabiskan waktu 30 jam per minggu.
+
+Selain itu, Pak Soleh juga memelihara 20 ekor
+ayam yang seluruhnya untuk konsumsi sendiri
+dan menghabiskan waktu 10 jam per minggu.
+
+Maka untuk kasus ini, pengisian pertanyaan
+
+9.3 merujuk pada usaha pertanian padi, yaitu
+
+”Sebagian besar dijual”.
+
+21
+
+
+Pertanyaan 9.4
+
+Tujuan:
+
+Mengidentifikasi  orang-orang  yang  mungkin
+
+awalnya dianggap bekerja untuk memproduksi
+barang yang dikonsumsi sendiri, namun pada
+kenyataannya   dibayar   untuk   melakukan
+pekerjaan  tersebut  (misalnya  dibayar  dalam
+bentuk  barang  yaitu  sebagian  barang  yang
+diproduksi).  Hal  ini  mengacu  pada  situasi  di
+mana  pekerjaan  dilakukan  dengan  perjanjian
+akan  menerima  imbalan,  baik  benar-benar
+telah diterima atau tidak.
+
+Pertanyaan 9.4 ditanyakan jika jawaban pertanyaan 9.3
+berkode 3 atau 4 (barang/produk yang dihasilkan dari
+pekerjaan/kegiatan di bidang tersebut digunakan untuk
+sebagian  besar  dikonsumsi  rumah  tangga  atau
+seluruhnya untuk dikonsumsi rumah tangga).
+
+22
+
+
+Contoh
+
+Pak Tukijan memiliki sawah. Sawah tersebut
+digarap oleh Pak Ponidi yang hasilnya untuk
+konsumsi   rumah   tangga   Pak   Tukijan.
+Sedangkan Pak Ponidi mendapatkan bagian
+sebesar 30 persen padi dari hasil panen dan
+untuk dikonsumsi sendiri.
+
+Maka jawaban pertanyaan nomor 9.4 dalam
+kasus Pak Ponidi adalah “YA”.
+
+23
+
+
+24
+

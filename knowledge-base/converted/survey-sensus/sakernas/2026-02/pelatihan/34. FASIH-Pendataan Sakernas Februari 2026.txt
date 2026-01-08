@@ -1,0 +1,359 @@
+34
+
+FASIH -PENDATAAN
+SAKERNAS FEBRUARI 2026
+
+
+ALUR PENDATAAN
+
+2
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+
+1. Buka aplikasi FASIH
+
+2. Pilih Survei SAKERNAS FEB
+
+2026 - PENDATAAN
+
+3. Pilih SINKRONISASI SEKARANG
+
+pada halaman Periode
+
+3
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+
+4. Pilih UNDUH template
+
+dan validasi
+
+5. Pilih UNDUH SEKARANG
+
+pada halaman FASIH FORM
+
+6. Pilih periode FEBRUARI
+
+4
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+7. Pilih UNDUH SEKARANG
+
+
+pada halaman Daftar
+Wilayah
+
+8. Pilih UNDUH
+
+9. Pilih DAFTAR WILAYAH
+
+5
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+Status Assignment:
+
+a.  Open : status awal sampel yang dialokasikan kepada PPL dan
+belum dilakukan submit
+
+b.  Submit : status sampel yang sudah dikerjakan oleh PPL yang
+kemudian di-submit dan mendapat respon sukses dari server
+
+c.  Reject : merupakan status sampel yang sudah pernah di-submit ke
+server tetapi setelah diperiksa ternyata ditolak oleh PML sehingga
+dikembalikan ke PPL
+
+d.  Pending : status sampel yang di-submit oleh PPL tetapi belum
+mendapat respon dari server karena masih menunggu koneksi
+internet atau antrian masuk ke server
+
+e.  Approved : status sampel yang pernah di-submit oleh PPL ke
+server dan setelah diperiksa, sudah dinyatakan sesuai oleh
+PML/admin kab/kota
+
+6
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+E
+
+Keterangan:
+
+C
+
+B                       A.  Tabel Assignment : berisi daftar rumah tangga sampel per blok
+sensus yang ditugaskan ke PPL/PML
+
+A
+
+B.  Jumlah Baris : menampilkan jumlah baris sampel pada halaman
+Daftar Assignment. Jumlah assignment yang ditampilkan per
+halaman tersedia pada pilihan ini, yaitu 10, 25, 50, dan 100.
+
+C.  Cari (Search) : melakukan pencarian pada tabel assignment dengan
+
+kata kunci yang diinginkan
+
+D.  Icon : Menampilkan beberapa fitur yang dapat digunakan oleh
+petugas seperti filter by status, urutkan, dan info warna assignment
+
+D
+
+7
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+Keterangan:
+
+•  Tambah Assignment dan Tandai Wilayah
+Selesai: hanya digunakan pada survei tipe
+pemutakhiran dan tidak digunakan di pendataan
+
+•  Filter By Status: menampilkan urutan rumah
+tangga pada BS/NKS berdasarkan status yang
+dipilih. Pilihan status terdiri atas Open, Pernah
+dibuka, Submit, Approve, Reject, dan Pending
+
+•  Urutkan: menampilkan urutan rumah tangga
+pada BS/NKS berdasarkan kolom yang tersedia
+yaitu NUS, KRT, Sampel, NoBang, Hasil
+Kunjungan, dan Alamat
+
+•  Info Warna Assignment: memberikan informasi
+status assignment berdasarkan warna
+
+D
+
+8
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+E
+
+Keterangan:
+
+•  Daftar Upload : melihat daftar progress upload
+assignment
+
+•  Atur Tampilan Kolom : mengatur kolom-kolom
+yang ingin ditampilkan pada daftar assignment di
+antaranya NUS, Nama KRT, NoUrutBang,
+Alamat,   dan Hasil Kunjungan
+
+•  Peta : menampilkan peta lokasi (tidak digunakan
+
+pada pendataan)
+
+•  Refresh : memperbarui status pada tabel
+assignment
+
+9
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+Keterangan:
+
+•  Buka : menampilkan E-form SAKERNAS FEB
+
+2026-PENDATAAN
+
+•  Download Ulang Data : melakukan unduh data
+assignment terpilih dari server apabila data yang
+tampil tidak sempurna
+
+•  Assign : melakukan alokasi sampel ke PPL oleh
+PML
+
+•  Restore : memulihkan kembali isian data
+wawancara sesuai kondisi pada versi tanggal
+wawancara yang dipilih
+
+•  Hapus : menghapus assignment sampel yang
+telah ditambahkan secara manual oleh PPL.
+Tombol ini hanya berfungsi di survei tipe
+listing/pemutakhiran               10
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+Keterangan:
+
+• Lokasi : menampilkan posisi petugas
+
+•  Bantuan : sarana pelaporan permasalahan
+aplikasi dengan membuat tiket
+
+•  Lembar Kerja : mencatat informasi tambahan
+selama wawancara
+
+• Kalkulator : membantu perhitungan
+
+•  Muat Ulang : tidak tersedia di FASIH Form
+
+• Simpan Sementara : untuk menyimpan
+sementara hasil pendataan sebelum beralih ke
+halaman berikutnya
+
+11
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+
+Blok Pertanyaan
+
+Keterangan:
+
+•  Mode Gelap: mengubah tema tampilan
+menjadi moda gelap
+
+• Bahasa: mengubah tampilan bahasa aplikasi
+
+(bukan rincian pertanyaan)
+
+• Ukuran Font: mengubah tampilan ukuran
+huruf
+
+• Versi Fasih Form, Template, dan Validasi
+
+12
+
+
+PENGGUNAAN FASIH PENDATAAN (TAMPILAN E-FORM)
+
+1           2
+
+Tagging dilakukan untuk
+seluruh rumah tangga sampel
+
+13
+
+
+PENGGUNAAN FASIH PENDATAAN (TAMPILAN E-FORM)
+
+
+Tombol Tambah Baru digunakan untuk
+menambahkan ART
+
+Ketikkan Nama ART Baru
+
+Tombol Lihat berguna untuk
+menginput data rinci anggota
+
+rumah tangga    ¹⁴
+
+
+PENGGUNAAN FASIH PENDATAAN (TAMPILAN E-FORM)
+
+Tombol navigasi untuk
+perpindahan antar blok
+pertanyaan
+
+15
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+Keterangan:
+
+1             2
+
+3
+
+1. Tombol Kirim : untuk
+
+mengirimkan data ke
+server dan menampilkan
+panel ringkasan.
+
+2. Panel Ringkasan :
+menampilkan jumlah
+pertanyaan yang
+berstatus galat,
+peringatan, kosong, dan
+mengandung catatan.
+
+3. Tombol Panah : navigasi
+untuk menuju ke rincian
+pertanyaan berdasarkan
+galat yang ada
+
+16
+
+
+SUBMIT / KIRIM DATA KE SERVER
+
+• Apabila seluruh
+
+4          pertanyaan telah terisi
+
+dan sudah tidak ada error
+
+maka PPL selanjutnya
+
+2                                    dapat mengirimkan data
+
+tersebut ke server dengan
+melakukan proses
+SUBMIT.
+
+• Proses SUBMIT
+
+5      dilakukan untuk tiap
+
+3                                     assignment yang sudah
+
+selesai didata.
+
+• Tombol SUBMIT akan
+muncul apabila gawai
+
+1                                                     masing-masing PPL
+
+terkoneksi dengan
+
+internet       17
+
+
+PERBAIKAN DATA HASIL REJECT
+
+• Data yang sudah berhasil
+terkirim ke
+server/SUBMIT
+selanjutnya akan
+diperiksa oleh PML
+
+• Jika terdapat
+ketidaksesuaian data
+maka     PML dapat
+melakukan REJECT data
+yang disubmit oleh PPL.
+
+• PPL melakukan
+Sinkronisasi Data untuk
+mendapatkan   status
+assignment terbaru
+sehingga diketahui ruta
+mana yang di-reject
+
+18
+
+
+PERBAIKAN DATA HASIL REJECT
+
+19
+
+
+Terifta Kasih
+

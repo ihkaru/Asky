@@ -1,0 +1,79 @@
+37
+
+FASIH  - PEMERIKSAAN
+SAKERNAS FEBRUARI 2026
+
+
+BERANDA
+
+Pemeriksaan e-form dilakukan oleh PML melalui FASIH Mobile dan admin kab/kota
+
+melalui FASIH-SM.
+
+Pemeriksaan perlu dilakukan sebelum PML dan admin
+kab/kota melakukan approval.
+
+Pemeriksaan dilakukan untuk setiap assignment/sampel
+rumah tangga yang sudah di-submit oleh PPL
+
+Pemeriksaan dilakukan dengan melihat kelengkapan cakupan dari jumlah
+umah tangga pemutakhiran/pendataan serta kewajaran isiannya
+
+Apabila ditemukan rincian pertanyaan yang isinya tidak
+wajar maka lakukan konfirmasi kembali ke PPL.
+
+PML atau Admin kab/kota dapat melakukan reject/menolak hasil kiriman
+data yang sudah disubmit/approve dari petugas di level bawahnya
+
+
+PEMERIKSAAN
+
+PENDATAAN
+
+DIREKTORAT SISTEM INFORMASI STATISTIK
+
+3
+
+
+TATA CARA PEMERIKSAAN PENDATAAN
+
+1. Pilih survei SAKERNAS FEB 2026 – PENDATAAN kemudian pilih periode, daftar
+wilayah, dan rumah tangga yang ingin diperiksa
+
+
+PENGGUNAAN FASIH PENDATAAN
+
+
+2. Periksa seluruh isian dan isikan kode-kode yang
+
+perlu diisi oleh PML (Jurusan pendidikan, KBLI, dll)
+
+3. Pastikan GALAT/ERROR pada RINGKASAN
+
+sudah bernilai nol
+
+5
+
+
+Melakukan Approval Assignment
+
+4. Tekan ikon jari telunjuk lalu pilih Approval. Tunggu sejenak
+sampai muncul tombol Approve. Pilih tombol Approve/Reject.
+
+2
+
+1
+
+
+Melakukan UNAPPROVE
+
+Digunakan apabila data assignments sudah approved dan ingin diperbaiki lagi oleh PPL.
+Status menjadi Revoked by Pengawas
+
+2
+
+1
+
+
+8
+

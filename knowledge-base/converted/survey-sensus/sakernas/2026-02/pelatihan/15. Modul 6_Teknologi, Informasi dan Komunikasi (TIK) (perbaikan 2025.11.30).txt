@@ -1,0 +1,962 @@
+15
+
+MODUL 6  - TEKNOLOGI,
+INFORMASI DAN KOMUNIKASI (TIK)
+
+
+Modul 06: Teknologi Informasi dan Komunikasi (TIK)
+
+•  Tujuan Pertanyaan: Memperoleh informasi mengenai
+penggunaan teknologi digital yang ditanyakan kepada responden
+yang berumur 5 tahun ke atas.
+
+•  Definisi Teknologi Digital: Teknologi yang dalam penggunaannya:
+
+•  Tidak banyak menggunakan tenaga manusia, dan
+
+•  Dinyatakan dalam bentuk yang dapat dibaca dan digunakan
+oleh komputer atau perangkat elektronik lainnya.
+
+•  Ruang Lingkup Teknologi Digital (dalam konsep ini):
+
+•  Komputer, dan
+
+•  Teknologi digital lain yang masih dapat dimanfaatkan
+
+
+Nomor 6.1 (TIK_HP)
+
+
+Dalam tiga bulan
+terakhir, apakah
+(NAMA) memiliki/
+menguasai telepon
+selular/telepon
+pintar
+(HP/smartphone)?
+
+1. YA
+
+2. TIDAK
+
+•  Tujuan Pertanyaan: Penunjang dalam penghitungan indikator
+Sustainable Development Goals (SDGs) yaitu pada indikator 5.b.1*
+Proporsi individu yang memiliki telepon seluler/telepon pintar
+(HP/smartphone).
+
+•  Definisi Kepemilikan HP:
+
+a.  Memiliki HP = mempunyai HP dengan paling sedikit 1 kartu yang
+aktif untuk penggunaan pribadi.
+
+b.  Menguasai HP = relatif dapat menggunakan HP secara penuh dan
+
+kontinu.
+
+•  Termasuk Memiliki/Menguasai HP:
+
+a.  HP yang disediakan oleh kantor/perusahaan yang dapat digunakan untuk kepentingan
+
+pribadi (misal: panggilan pribadi, akses internet).
+
+b.  HP yang dapat digunakan untuk kepentingan pribadi namun tidak terdaftar atas
+namanya sendiri.
+
+•  Tidak Termasuk Memiliki/Menguasai HP:
+
+ART yang hanya memiliki kartu (SIM card) yang aktif, tetapi tidak memiliki HP.        3
+
+
+Nomor 6.1 (TIK_HP)
+
+Penjelasan:
+
+a. Bila saat pendataan HP dalam keadaan rusak dan akan segera diperbaiki
+
+
+Dalam tiga bulan
+terakhir, apakah
+(NAMA) memiliki/
+menguasai telepon
+selular/telepon
+pintar
+(HP/smartphone)?
+
+1. YA
+
+2. TIDAK
+
+atau diganti dalam waktu satu bulan ke depan, maka responden tersebut
+
+memiliki HP.
+
+b. Bila 3 bulan terakhir masih memiliki HP, tetapi (misalnya) satu bulan
+sebelum waktu pendataan, HP tersebut telah dijual dan responden belum
+memiliki uang untuk membeli HP baru (belum ada rencana membeli HP
+baru), maka responden dikategorikan memiliki HP.
+
+c. Apabila di sekitar tempat tinggal tidak ada sinyal, namun HP bisa diaktifkan
+apabila keluar rumah, tetap dianggap memiliki/menguasai HP.
+
+d. Satu HP hanya dapat dimiliki/dikuasai oleh satu ART saja. Misalnya, tiga
+ART yang menggunakan satu HP bersama maka hanya satu ART yang
+paling menguasai saja yang dicatat memiliki/menguasai HP.
+
+e. Jika satu HP digunakan oleh tiga anak secara bersama-sama:
+
+•  Jika harus minta izin ke ART lain → HP dimiliki/dikuasai ART lain.
+
+•  Jika tidak perlu izin → hanya satu anak yang paling menguasai yang
+dicatat sebagai pemilik/pengguna HP.                   4
+
+
+Nomor 6.2 (TIK_TI)
+
+
+Nomor 6.2: Dalam tiga bulan terakhir, apakah
+(NAMA) menggunakan teknologi berikut ini?
+
+a. Komputer (PC, notebook, laptop, tablet, atau
+
+PDA)
+
+1. YA
+
+2. TIDAK
+
+b. Telepon seluler/telepon pintar (HP/smartphone)
+
+1. YA
+
+2. TIDAK
+
+c. Teknologi digital lain (televisi dengan set top
+box, smart TV, kamera digital, alat perekam suara,
+alat hitung digital, alat kesehatan digital dan alat
+digital lainnya)
+
+1. YA
+
+2. TIDAK
+
+d. Internet (Termasuk menggunakan
+whatsapp, facebook, instagram, x/twitter dan
+media sosial lainnya)
+
+1. YA
+
+2. TIDAK
+
+e. Tidak menggunakan teknologi digital
+
+1. YA
+
+2. TIDAK
+
+5
+
+
+Nomor 6.2 (TIK_TI)
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi berikut
+ini?
+
+a. Komputer (PC, notebook,
+laptop, tablet, atau PDA)
+
+1. YA
+
+2. TIDAK
+
+Penjelasan:
+
+a. Komputer
+
+1. PC (Personal Computer)/Desktop
+
+• Disebut juga komputer duduk (stasioner).
+
+•  Dirancang untuk digunakan di satu lokasi tetap.
+
+2. Laptop/Notebook
+
+•  Komputer yang cukup kecil untuk dibawa.
+
+•  Memungkinkan tugas yang setara dengan desktop.
+
+•  Termasuk netbook, tetapi tidak termasuk tablet dan sejenis
+
+komputer genggam.
+
+3. Tablet (atau sejenis komputer genggam)
+
+•  Komputer yang terintegrasi ke layar sentuh datar, tanpa keyboard fisik.
+
+•  Bukan termasuk smartphone atau peralatan lain yang fungsi utamanya bukan
+
+komputasi (misal: smart TV).
+
+•  Tablet tetap dikategorikan sebagai komputer, meskipun dapat digunakan untuk menelepon.   ⁶
+
+
+Nomor 6.2 (TIK_TI)
+
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi berikut
+ini?
+
+a. Komputer (PC, notebook,
+laptop, tablet, atau PDA)
+
+1. YA
+
+2. TIDAK
+
+Contoh:
+
+•  Hampir setiap hari Catherine biasa menggunakan notebook yang
+dimilikinya untuk menonton serial drama favoritnya melalui channel
+TV berbayar.
+
+•  Dalam kesehariannya, selain menggunakan PC untuk keperluan
+pekerjaan, Boy juga menggunakannya untuk bermain game online.
+
+7
+
+
+Nomor 6.2 (TIK_TI)
+
+Nomor 6.2: Dalam tiga bulan terakhir,
+apakah (NAMA) menggunakan
+teknologi berikut ini?
+
+b. Telepon seluler/telepon pintar
+(HP/smartphone)
+
+1. YA
+
+2. TIDAK
+
+b. Telepon seluler/telepon pintar (HP/smartphone)
+
+Tujuan Pertanyaan:
+
+•  Mengukur akses dan penggunaan teknologi informasi
+
+dan komunikasi rumah tangga dan individu.
+
+•  Fokus pada proporsi penduduk yang menggunakan
+telepon seluler.
+
+Definisi:
+
+• Telepon Seluler:
+
+Perangkat telekomunikasi elektronik portable dan mobile (dapat dibawa kemana-mana) yang
+memiliki kemampuan dasar yang sama dengan telepon tetap kabel dan tidak perlu disambungkan
+dengan jaringan telekomunikasi kabel.
+
+• Telepon Pintar (Smartphone):
+
+Perangkat telekomunikasi yang menggabungkan:
+
+• Fungsi telepon seluler tradisional, dan
+
+•  Fitur komputasi canggih, seperti layar sentuh, sistem operasi canggih, email, internet, GPS,
+multimedia, dll.                                                       ⁸
+
+
+Nomor 6.2 (TIK_TI)
+
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi berikut
+ini?
+
+b. Telepon seluler/telepon
+pintar (HP/smartphone)
+
+1. YA
+
+2. TIDAK
+
+Kriteria Penggunaan Telepon Seluler/telepon pintar:
+
+•  ART dikatakan menggunakan telepon seluler/telepon pintar jika:
+
+• Digunakan untuk berkomunikasi, baik melalui:
+
+• Voice call (telepon biasa, WhatsApp voice call, dll.),
+
+• Video call (Zoom, Google Meet, Skype, WhatsApp, dll.),
+
+• Pesan teks (SMS, WhatsApp, Messenger, DM Instagram,
+dll.).
+
+9
+
+
+Nomor 6.2 (TIK_TI)
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi berikut
+ini?
+
+b. Telepon seluler/telepon
+pintar (HP/smartphone)
+
+1. YA
+
+2. TIDAK
+
+Penjelasan:
+
+1. ART yang menggunakan telepon seluler untuk berkomunikasi
+namun tidak mengoperasikannya secara langsung, misalnya
+seorang anak yang dibantu untuk mengangkat telepon, maka
+sang anak dicatat menggunakan telepon seluler.
+
+2. Perangkat yang:
+
+• Termasuk: handphone dan smartphone.
+
+•  Tidak termasuk: tablet, smartwatch (meski bisa menelepon),
+
+dan telepon tetap nirkabel.
+
+3. Telepon seluler yang digunakan, tidak harus dimiliki sendiri atau dibeli/dibayar sendiri oleh 
+individu yang
+menggunakan.
+
+4. Hanya perangkat yang benar-benar digunakan untuk komunikasi yang dicakup dalam pertanyaan ini. 
+Tidak
+termasuk: HP yang hanya digunakan untuk jam, musik, atau game. Jika fitur komunikasi tidak 
+berfungsi/
+tidak bisa digunakan maka tidak dikategorikan sebagai HP.
+
+10
+
+
+
+Nomor 6.2 (TIK_TI)
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi berikut
+ini?
+
+b. Telepon seluler/telepon
+pintar (HP/smartphone)
+
+1. YA
+
+2. TIDAK
+
+Contoh:
+
+•  Bu Rudi menggunakan telepon
+seluler untuk memudahkan
+komunikasi antaranggota
+keluarganya.
+
+•  Deindra (anak kelas 6 SD)
+menggunakan telepon seluler
+setiap    kali memesan transportasi
+online untuk pulang dan pergi ke
+tempat les matematika.
+
+11
+
+
+Nomor 6.2 (TIK_TI)
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi berikut
+ini?
+
+c. Teknologi digital lain (televisi
+dengan set top box, smart TV,
+kamera digital, alat perekam
+suara, alat hitung digital, alat
+kesehatan digital, dan alat
+digital lainnya)
+
+1. YA
+
+2. TIDAK
+
+c. Teknologi Digital Lain
+
+Jenis Perangkat yang Termasuk:
+
+• Televisi digital dengan setup box
+
+• Smart TV
+
+• Kamera digital
+
+(Catatan: kamera analog tidak termasuk), kamera
+mirrorless, kamera polaroid digital
+
+• Alat perekam suara
+
+• Alat hitung digital, seperti:
+
+• Kalkulator
+
+• Mesin kasir
+
+• Alat kesehatan digital, seperti:
+
+• Termometer digital
+
+• Timbangan digital
+
+• Tensimeter digital
+
+• Alat cek gula darah
+
+• Alat digital lainnya, seperti:
+
+• Alat bantu dengar digital
+
+• Kompas digital
+
+• Gitar digital
+
+•  Antena TV digital                        12
+
+
+Nomor 6.2 (TIK_TI)
+
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi berikut
+ini?
+
+c. Teknologi digital lain (televisi
+dengan set top box, smart TV,
+kamera digital, alat perekam
+suara, alat hitung digital, alat
+kesehatan digital dan alat
+digital lainnya)
+
+1. YA
+
+2. TIDAK
+
+Contoh:
+
+1. Tiga hari lalu, Bu Siska menggunakan
+termometer digital untuk mengukur suhu
+tubuh anaknya yang tengah demam.
+
+2. Biyu memakai kalkulator milik kakaknya
+untuk                   mengerjakan tugas kuliah selama
+seminggu terakhir.
+
+3. Seorang peneliti menggunakan alat perekam
+suara untuk merekam wawancara dengan
+narasumber yang menjadi objek
+penelitiannya.
+
+13
+
+
+Nomor 6.2 (TIK_TI)
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi berikut
+ini?
+
+d. Internet (Termasuk
+menggunakan whatsapp,
+facebook, instagram, X/twitter
+dan media sosial lainnya)
+
+1. YA
+
+2. TIDAK
+
+d. Internet; definisi Umum:
+
+•  Internet (Interconnected Network) adalah jaringan
+komputer global publik yang menyediakan berbagai
+layanan komunikasi:
+
+•  World Wide Web, email, berita, hiburan, fail data, dll.
+
+•  Akses dapat dilakukan melalui berbagai perangkat:
+
+•  Komputer, telepon seluler, tablet, PDA, TV digital,
+mesin game, dsb.
+
+• Jenis koneksi:
+
+•  Jaringan fixed (seperti kabel atau Wi-Fi), dan
+
+• Jaringan mobile (seperti seluler).
+
+14
+
+
+Nomor 6.2 (TIK_TI)
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi berikut
+ini?
+
+d. Internet (Termasuk
+menggunakan whatsapp,
+facebook, instagram, X/twitter
+dan media sosial lainnya)
+
+1. YA
+
+2. TIDAK
+
+Kriteria Penggunaan Internet:
+
+• Individu dianggap menggunakan internet jika:
+
+•  meluangkan waktu untuk menggunakan internet sehingga ia
+dapat memanfaatkan atau menikmati fasilitas internet, misalnya:
+
+• Mencari referensi/literatur
+
+• Mengirim/menerima informasi
+
+• Komunikasi (chat, video call, email)
+
+• Media sosial
+
+• Game online
+
+•  Transaksi digital (belanja, transportasi, pemesanan tiket, dll.)
+
+• Tetap dianggap menggunakan internet, meskipun:
+
+• Tidak dapat membuka/login secara mandiri
+
+•  Hanya melanjutkan sesi internet yang telah dibuka oleh orang
+lain
+
+15
+
+
+Nomor 6.2 (TIK_TI)  Penjelasan Tambahan:
+
+1. Anak yang menggunakan internet, meskipun log in (membuka
+
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi berikut
+ini?
+
+d. Internet (Termasuk
+menggunakan whatsapp,
+facebook, instagram, X/twitter
+dan media sosial lainnya)
+
+1. YA
+
+2. TIDAK
+
+internet) dilakukan oleh orang tua/orang lain, tetap dicatat sebagai
+
+menggunakan.
+
+2. ART yang melakukan sendiri pemesanan transportasi online,
+belanja online, atau pembelian tiket pesawat/hotel online,
+dianggap menggunakan internet meskipun yang melakukan
+transaksi tersebut (memesan online, belanja online) adalah pihak
+lain, misal: HP pihak lain, HP kasir minimarket (ketika memesan
+tiket pesawat/hotel online melalui Indomaret, Alfamart, dll).
+
+3. ART yang memesan transportasi/tiket/hotel online atau belanja
+online, dengan meminta bantuan orang lain, misalnya, orang tua
+yang meminta bantuan anaknya untuk memesankan tiket online
+menggunakan HP orang tuanya, maka tetap dianggap
+menggunakan  internet. Dalam hal ini, kedua belah pihak dianggap
+menggunakan internet.
+
+Jika responden menggunakan internet dengan perangkat milik orang lain, maka pada isian 6.2.a atau
+
+6.2.b atau 6.2.c tetap dicatat perangkat tersebut sebagai perangkat yang digunakan.
+
+Jika responden menggunakan internet dalam 3 bulan terakhir, maka harus ada salah satu teknologi
+
+digital (komputer, HP, atau perangkat digital lain) yang digunakan dan terkoneksi ke internet.
+
+16
+
+
+
+Nomor 6.2 (TIK_TI)
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi berikut
+ini?
+
+d. Internet (Termasuk
+menggunakan whatsapp,
+facebook, instagram, X/twitter
+dan media sosial lainnya)
+
+1. YA
+
+2. TIDAK
+
+Contoh:
+
+•  Anak menggunakan
+YouTube melalui tablet
+yang dibukakan oleh
+ibunya → tetap dihitung
+sebagai pengguna
+internet.
+
+•  Orang tua meminta anak
+memesankan tiket
+pesawat menggunakan
+HP-nya → keduanya
+dicatat menggunakan
+internet.
+
+17
+
+
+Nomor 6.3 (TIK_INET)
+
+
+Nomor 6.3: Dalam tiga bulan terakhir, apakah
+
+(NAMA) memanfaatkan internet untuk:
+
+a. Komunikasi
+
+1. YA
+
+2. TIDAK
+
+b. Mengakses informasi
+
+1. YA
+
+2. TIDAK
+
+c. Penjualan barang/jasa
+
+1. YA
+
+2. TIDAK
+
+d. Pembelian barang/jasa
+
+1. YA
+
+2. TIDAK
+
+e. Internet banking
+
+1. YA
+
+2. TIDAK
+
+f. Lainnya
+
+1. YA, TULISKAN …..
+
+2. TIDAK
+
+18
+
+
+Nomor 6.3 (TIK_INET)
+
+
+Nomor 6.3: Dalam tiga bulan terakhir, apakah
+
+(NAMA) memanfaatkan internet untuk:
+
+a. Komunikasi
+
+1. YA
+
+2. TIDAK
+
+b. Mengakses informasi
+
+1. YA
+
+2. TIDAK
+
+c. Penjualan barang/jasa
+
+1. YA
+
+2. TIDAK
+
+Penjelasan:
+
+a. Komunikasi
+
+•  Internet untuk komunikasi misalnya menggunakan
+whatsapp untuk telepon atau video call.
+
+b. Mengakses Informasi
+
+•  Misalnya: menggunakan mesin pencari seperti
+Google untuk mencari: berita, ilmu pengetahuan,
+tutorial, dsb
+
+c. Penjualan Barang/Jasa
+
+•  Menjual barang atau jasa melalui internet dengan
+meletakkan gambar barang atau jasa yang dijual di
+internet, baik berupa website maupun aplikasi, seperti
+ebay, kaskus, olx, tokopedia, bukalapak, instagram,
+BBM, whatsapp business, facebook, dll.
+
+• Contoh: Wahyu menjual motor melalui
+
+bukalapak.com.                     ₁₉
+
+
+Nomor 6.3 (TIK_INET)
+
+Nomor 6.3: Dalam tiga bulan terakhir, apakah
+
+(NAMA) memanfaatkan internet untuk:
+
+d. Pembelian barang/jasa
+
+1. YA
+
+2. TIDAK
+
+d. Pembelian Barang/Jasa
+
+• Melakukan pemesanan dan pembelian barang/jasa
+
+melalui internet:
+
+•  Baik pembayaran dilakukan online ataupun tidak.
+
+•  Tidak termasuk transaksi yang dibatalkan atau
+tidak komplet.
+
+•  Contoh: Membeli tiket pesawat secara online melalui
+
+website yang disediakan oleh maskapai penerbangan.
+
+20
+
+
+Nomor 6.3 (TIK_INET)
+
+Nomor 6.3: Dalam tiga bulan terakhir, apakah
+
+(NAMA) memanfaatkan internet untuk:
+
+e. Internet banking
+
+1. YA
+
+2. TIDAK
+
+• Contoh Termasuk:
+
+e. Internet Banking
+
+•  Termasuk transaksi elektronik dengan bank untuk
+pembayaran, transfer, atau mencari informasi
+rekening.
+
+•  Tidak termasuk transaksi elektronik melalui internet
+untuk jasa finansial lainnya, seperti share purchases
+(membeli saham perusahaan).
+
+•  Aruna membayar belanja Shopee pakai virtual account.
+
+•  Chiro top up Gopay dan pulsa lewat internet banking.
+
+•  Pak Joyo transfer rutin ke rekening anaknya.
+
+•  Sonya mengecek transaksi toko online-nya melalui internet banking.
+
+•  Pembayaran cicilan kredit/asuransi lewat internet banking.
+
+• Contoh Tidak Termasuk:
+
+•  Pembayaran kredit ke ADIRA Finance secara tunai atau metode lain yang bukan internet banking.
+
+•  Membeli saham di aplikasi seperti Stockbit dengan transfer ATM.
+
+21
+
+
+Nomor 6.3 (TIK_INET)
+
+Nomor 6.3: Dalam tiga bulan terakhir, apakah
+
+(NAMA) memanfaatkan internet untuk:
+
+f. Lainnya
+
+1. YA, TULISKAN …..
+
+2. TIDAK
+
+f. Lainnya
+
+•  Pemanfaatan internet yang digunakan selain pada
+pertanyaan 6.3.a s.d 6.3.e.
+
+• Misalnya:
+
+1) Dimitri menggunakan internet untuk
+menonton kanal gaming di Youtube sebagai
+hiburan.
+
+2) Richard menggunakan internet untuk
+mengikuti e-learning yang diselenggarakan
+oleh perusahaan tempatnya bekerja.
+
+•  Jika pilihan lainnya dipilih, maka isikan
+pemanfaatan internet sesuai yang dilakukan
+responden pada tempat yang tersedia. Pastikan
+isian pemanfaatan internet salah satu ada yang
+berisi YA.
+
+22
+
+
+Nomor 6.3 (TIK_INET)
+
+
+PERHATIKAN konsistensi antara
+
+pertanyaan nomor 6.2 s/d 6.3,
+
+pertanyaan nomor 10.18 s/d 10.19.
+
+Contoh:
+
+Jika responden menggunakan laptop dan HP pada pekerjaan utama
+(10.18.a dan 10.18.b jawabannya “YA”) untuk melakukan komunikasi
+dan penjualan barang melalui marketplace (10.19.a dan 10.19.e
+jawabannya “YA”), maka 6.2.a dan 6.2.b jawabannya “YA” serta 6.3.a
+dan 6.3.c jawabannya “YA”.
+
+
+Nomor 6.2: Dalam tiga bulan
+terakhir, apakah (NAMA)
+menggunakan teknologi
+berikut ini?
+
+a.  Komputer (PC, notebook,
+laptop, tablet, atau PDA)
+
+1. YA
+
+2. TIDAK
+
+b.  Telepon seluler/telepon
+pintar (HP/smartphone)
+
+1. YA
+
+2. TIDAK
+
+Nomor 6.3: Dalam tiga bulan terakhir,
+apakah (NAMA) memanfaatkan internet
+untuk:
+
+a. Komunikasi
+
+1. YA
+
+2. TIDAK
+
+b. Mengakses informasi
+
+1. YA
+
+2. TIDAK
+
+c. Penjualan barang/jasa
+
+1. YA
+
+2. TIDAK
+
+d. Pembelian barang/jasa
+
+1. YA
+
+2. TIDAK
+
+Nomor 10.18: Sebelumnya (NAMA) tercatat
+menggunakan teknologi digital:
+
+a. Apakah (NAMA) memanfaatkan komputer
+(PC, notebook, laptop, tablet, atau PDA)
+pada pekerjaan utama?
+
+1. Ya, dalam satu bulan terakhir
+
+2. Ya, dalam tiga bulan terakhir
+
+3. Tidak
+
+b. Apakah (NAMA) memanfaatkan telepon
+seluler/ telepon pintar (HP/smartphone)
+pada pekerjaan utama?
+
+1. Ya, dalam satu bulan terakhir
+
+2. Ya, dalam tiga bulan terakhir
+
+3. Tidak
+
+Nomor 10.19: Apakah dalam pekerjaan
+utama, (NAMA) memanfaatkan internet
+untuk:
+
+a. Komunikasi
+
+1. Ya, dalam satu bulan terakhir
+
+2. Ya, dalam tiga bulan terakhir
+
+3. Tidak
+
+e. Melakukan proses penjualan barang/jasa
+melalui website/aplikasi marketplace
+(Tokopedia, Bukalapak, Olx, Shopee, dan
+lain-lain)
+
+1. Ya, dalam satu bulan terakhir
+
+2. Ya, dalam tiga bulan terakhir
+
+3. Tidak
+
+23
+
+
+24
+

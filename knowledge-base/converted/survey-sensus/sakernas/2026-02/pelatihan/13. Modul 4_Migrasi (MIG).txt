@@ -1,0 +1,928 @@
+13
+
+MODUL 4
+MIGRASI (MIG)
+
+
+Modul Status Migrasi (MIG)
+
+Modul Status Migrasi (MIG) mencakup karakteristik
+dasar untuk menangkap status migrasi internal
+(antarwilayah di Indonesia) dan migrasi internasional
+sebagai karakteristik latar belakang.
+
+
+Karakteristik yang Dicatat
+
+•  Tempat kelahiran.
+
+•  Waktu tiba di Indonesia (untuk yang
+lahir di luar negeri).
+
+•  Alasan pindah ke Indonesia (untuk
+
+yang lahir di luar negeri).
+
+•  Tempat tinggal lima tahun yang lalu.
+
+•  Kewarganegaraan.
+
+Tujuan Modul
+
+Mendukung disagregasi data angkatan
+kerja berdasarkan:
+
+•  Lokasi kelahiran (kelahiran setempat
+dan pendatang).
+
+•  Kewarganegaraan (WNI dan WNA).
+
+•  Migran risen (recent) dan jangka
+panjang (long-term).
+
+•  Alasan utama migrasi (berkaitan
+dengan pekerjaan dan nonp2ekerjaan).
+
+
+Nomor 4.1 (MIG_BTH)
+
+
+Di mana tempat lahir (NAMA)?
+
+1. Indonesia
+
+2. Luar negeri
+
+Migran Seumur Hidup
+
+Tujuan
+
+Identifikasi migrasi seumur hidup, baik
+internal (antarwilayah di Indonesia)
+maupun internasional.
+
+Seseorang yang melakukan migrasi dari tempat kelahirannya. Dengan demikian,
+tempat lahirnya berbeda secara administratif dari tempat tinggalnya saat pendataan.
+
+Tempat Lahir
+
+1.  Merujuk kepada provinsi dan kabupaten/kota atau negara tempat tinggal
+
+responden sejak lahir hingga umur satu tahun.
+
+2.  Jika responden tinggal kurang dari setahun di tempat lahirnya (menumpang lahir),
+tempat lahir yang dicatat adalah tempat tinggal ibu kandungnya pada periode
+tersebut.
+
+3.  Batas wilayah administrasi yang digunakan mengikuti yang terbaru (sudah
+
+diakomodasi di Fasih).
+
+
+Nomor 4.2 (MIG_PROV)
+
+
+Di provinsi manakah (NAMA)
+dilahirkan?
+
+NAMA & KODE PROVINSI
+
+Batas Wilayah Administrasi
+
+Instruksi
+
+Jika responden lahir di
+Indonesia, pilih salah satu
+nama provinsi tempat lahir.
+
+Menggunakan yang terbaru sesuai Fasih. Saat ini, Indonesia memiliki 38 provinsi.
+
+Sebagai informasi tambahan, berikut adalah pemekaran provinsi sejak tahun 1999.
+
+- Maluku Utara: dimekarkan dari Maluku
+
+
+-  Banten: dimekarkan dari Jawa Barat
+
+-  Kep. Bangka Belitung: dari Sumatera Selatan
+
+-  Gorontalo: dari Sulawesi Utara
+
+- Sulawesi Barat: dari Sulawesi Selatan
+
+- Kepulauan Riau: dari Riau
+
+-  Kalimantan Utara: dari Kalimantan Timur
+
+-  Papua Barat: dari Papua, lalu
+
+kedua provinsi ini dimekarkan
+menjadi total 6 provinsi.
+
+-  Papua Barat Daya: dari Papua
+
+Barat.
+
+-  Papua Pegunungan, Papua
+Tengah, Papua Selatan: dari
+Papua
+
+4
+
+
+Nomor 4.3 (MIG_KAB)
+
+
+Di kabupaten/kota manakah (NAMA)
+dilahirkan?
+
+NAMA & KODE KAB/KOTA
+
+Instruksi
+
+Setelah memilih provinsi tempat lahir, PPL
+perlu memilih nama kabupaten/kota
+kelahiran responden.
+
+Perhatian Khusus
+
+Beberapa kabupaten dan kota memiliki nama yang sama, sehingga PPL harus berhati-hati.
+
+•  Sumatera Barat: Solok
+
+•  Jawa Barat: Bogor, Sukabumi, Bandung, Cirebon, Bekasi, Tasikmalaya
+
+•  Jawa Tengah: Magelang, Semarang, Pekalongan, Tegal
+
+•  Jawa Timur: Kediri, Blitar, Malang, Probolinggo, Pasuruan, Mojokerto, Madiun
+
+•  Banten: Tangerang, Serang
+
+• NTB: Bima
+
+• NTT: Kupang
+
+•  Gorontalo: Gorontalo
+
+•  Papua Barat Daya: Sorong
+
+•  Papua: Jayapura
+
+Selain itu, ada nama kako yang sama di 2 provinsi berbeda: Kab. Banjar (Kalsel)
+
+dan Kota Banjar (Jawa Barat)
+
+
+CONTOH PENGISIAN 4.1-4.3
+
+Contoh 1:
+
+Saat  ini,  Zahra  menetap  di  Kota  Jakarta  Selatan  (DKI
+Jakarta) bersama suami dan anaknya (Hana). Dahulu saat
+usia kandungannya 7 bulan, Zahra pulang ke rumah ibunya
+di Kabupaten Semarang (Jawa Tengah) dan melahirkan
+Hana, lalu tinggal di sana selama cuti melahirkan 3 bulan.
+Setelah itu, Zahra kembali lagi ke Kota Jakarta Selatan
+untuk bekerja.
+
+Isian untuk Hana pada:
+
+•  pertanyaan 4.1 adalah Indonesia
+
+•  pertanyaan 4.2 adalah Provinsi DKI Jakarta, dan
+
+•  pertanyaan 4.3 adalah Kota Jakarta Selatan.
+
+6
+
+
+CONTOH PENGISIAN 4.1-4.3
+
+Contoh 2:
+
+Jazz lahir pada tahun 1993 di Kabupaten Bulungan
+(Kalimantan  Timur).  Pada  tahun  2012,  terjadi
+perubahan wilayah administrasi di mana Kabupaten
+Bulungan menjadi bagian dari Kalimantan Utara.
+
+Isian untuk Jazz pada:
+
+•  pertanyaan 4.1 adalah Indonesia,
+
+•  pertanyaan 4.2 adalah Kalimantan Utara, dan
+
+•  pertanyaan 4.3 adalah Kabupaten Bulungan.
+
+7
+
+
+CONTOH PENGISIAN 4.1-4.3
+
+Contoh 3:
+
+Saat ini keluarga Gina dan Wijaya tinggal di Kota Medan
+(Sumut)  bersama  kedua  anaknya. Dahulu  ketika  Gina
+sedang  mengandung  anak  keduanya  (Nurul),  Gina
+memutuskan untuk melahirkan di Kota Bandung (Jabar)
+agar  ada  keluarga  yang  membantu  mengurusnya
+selama 6 bulan menjelang kelahiran. Namun, Gina dan
+Wijaya  akhirnya  menetap  di  Kota  Bandung  (Jabar)
+selama 2 tahun karena ada urusan tertentu.
+
+Isian untuk Nurul pada:
+
+•  pertanyaan 4.1 adalah Indonesia,
+
+•  pertanyaan 4.2 adalah Jawa Barat, dan
+
+•  pertanyaan 4.3 adalah Kota Bandung.
+
+8
+
+
+Nomor 4.4 (MIG_NEG)
+
+
+Di negara manakah (NAMA) dilahirkan?
+
+NAMA & KODE NEGARA
+
+Perhatian Khusus
+
+Instruksi
+
+Jika responden lahir di luar
+negeri, PPL harus mencatat
+nama negara kelahiran secara
+spesifik.
+
+Beberapa negara memiliki nama yang umum atau serupa, sehingga PPL
+harus lebih teliti dalam menanyakan informasi ini demi keakuratan.
+
+Contoh:
+
+1.   Jika responden menjawab “Cina”, mintakan klarifikasi apakah yang
+dimaksud adalah: Republik Rakyat Tiongkok (RRT), Hong Kong, Makau,
+atau Taiwan.
+
+2.  Jika responden menjawab “Arab”, pastikan apakah: Arab Saudi, Uni
+
+Emirat Arab, Yaman, Qatar, atau negara Arab lainnya.                     9
+
+
+CONTOH PENGISIAN 4.1 & 4.4
+
+Contoh:
+
+Aisyah lahir di Kuala Lumpur (Malaysia) ketika
+orang tuanya sedang tinggal dan bekerja di
+sana. Saat ini, ia tinggal di Kota Bogor bersama
+saudaranya.
+
+Isian tempat lahir untuk Aisyah pada:
+
+•  pertanyaan 4.1 adalah Luar Negeri dan
+
+•  pertanyaan 4.4 adalah Malaysia.
+
+10
+
+
+Nomor 4.5 (MIG_LARR)
+
+Kapan (NAMA) tiba untuk tinggal di Indonesia?
+
+
+MIG_LARR_M     Bulan tiba:     
+
+MIG_LARR_Y     Tahun tiba:     
+
+97=TIDAK TAHU
+
+Filter
+
+Pertanyaan ini hanya ditanyakan untuk ART yang lahir di luar negeri.
+
+Tujuan
+
+Membedakan antara migran baru-baru ini dan migran jangka panjang.
+
+Manfaat Data:
+
+1.   Memungkinkan penghitungan umur saat bermigrasi ke Indonesia.
+
+2.  Mendukung analisis migrasi menurut durasi sejak tiba di Indonesia.
+
+Instruksi
+
+Jika responden telah beberapa kali tiba di Indonesia untuk tujuan
+
+tinggal, catat waktu tiba yang terakhir.                      11
+
+
+Nomor 4.6 (MIG_5TH)
+
+
+Pada Februari 2021 (lima tahun yang lalu), di
+mana tempat tinggal (NAMA)?
+
+1.  Di kabupaten/kota yang SAMA dengan
+tempat tinggal sekarang
+
+2.  Di kabupaten/kota yang BERBEDA dengan
+tempat tinggal sekarang
+
+3.  Di luar negeri
+
+Tujuan
+
+Mendapatkan informasi  tentang  migrasi
+risen, khususnya  pada  penduduk  yang
+bekerja.
+
+Definisi Migran Risen
+
+Seseorang dengan kabupaten/kota
+tempat tinggalnya pada lima tahun yang
+lalu (Februari 2021) berbeda dari
+kabupaten/kota tempat tinggalnya saat
+pendataan.
+
+12
+
+
+Nomor 4.6 (MIG_5TH)
+
+
+Catatan
+
+1.  Jika sejak lahir ART belum pernah
+pindah tempat tinggal melintasi
+kabupaten/kota, meskipun pada
+Februari   2021   nama   atau
+cakupan  kabupaten/kota  atau
+provinsinya   telah   mengalami
+perubahan,  maka  isian  pada
+pertanyaan 4.6 adalah kode 1.
+
+Contoh:
+
+Sejak lahir (tahun 1998), Tuti tinggal di
+Kabupaten Nunukan (Kalimantan Timur).
+Pada    2012,    Kabupaten    Nunukan
+ditetapkan menjadi bagian dari Provinsi
+Kalimantan Utara. Dalam kasus ini Tuti
+tidak  pernah  berpindah  tempat  tinggal
+lintas      kabupaten/kota      sehingga
+pertanyaan   4.6   diisi   Kode   1   (Di
+kabupaten/kota  yang  SAMA  dengan
+tempat tinggal sekarang)
+
+13
+
+
+Nomor 4.6 (MIG_5TH)
+
+
+Catatan:
+
+2. Kabupaten/kota  yang  tercatat
+pada   Februari   2021   dapat
+dikatakan sebagai tempat tinggal
+apabila    memenuhi    konsep
+penduduk pada periode tersebut
+(sudah tinggal 1 tahun atau lebih).
+
+Contoh:
+
+Sejak lahir hingga dewasa, Anisa tinggal
+di    Kabupaten    Banyuasin.    Setelah
+menikah  pada  Desember  2020,  dia
+pindah ke Kota Palembang dan berniat
+menetap. Namun baru 6 bulan di Kota
+Palembang,  Anisa  kembali  tinggal  di
+Kabupaten Banyuasin. Isian yang sesuai
+untuk   Anisa   pada   pertanyaan   4.6
+adalah kode 1 (Di kabupaten/kota yang
+SAMA dengan tempat tinggal sekarang)
+
+14
+
+
+Nomor 4.6 (MIG_5TH)
+
+
+Catatan
+
+3. Seseorang yang tinggal di suatu
+tempat      tetapi      sebagai
+konsekuensi             konsep
+kependudukan      dia   ditetapkan
+tinggal      di  tempat  lain,  maka
+tempat  tinggal  merujuk  kepada
+tempat  tinggal  menurut  konsep
+kependudukan.
+
+Contoh:
+
+Sejak   lahir   Andi   tinggal   bersama
+keluarganya  di  Kota  Bekasi  (Jabar)
+sampai 5 tahun yang lalu. Pada 5 tahun
+yang  lalu,  Andi  bersekolah  setingkat
+SMA   dan   tinggal   di   asrama   di
+Kabupaten Bogor. Saat ini Andi tinggal
+bersama  keluarganya  kembali  di  Kota
+Bekasi. Menurut konsep kependudukan,
+pada  5  tahun  yang  lalu  Andi  akan
+tercatat   tinggal   di   Kota   Bekasi,
+sehingga  kode  pada  pertanyaan  4.6
+yang sesuai adalah kode 1.
+
+15
+
+
+Nomor 4.7 (MIG_5_PROV)
+
+Jika pada lima tahun lalu responden tinggal di
+kabupaten/kota yang BERBEDA dari kabupaten/kota
+tempat      tinggal sekarang, pertanyaan lanjutan akan muncul
+untuk menanyakan provinsi pada pertanyaan nomor 4.7…
+
+Sebutkan provinsi tempat tinggal (NAMA) pada
+Februari 2021 (lima tahun yang lalu):
+
+NAMA & KODE PROVINSI
+
+16
+
+
+Nomor 4.8 (MIG_5_KAB)
+
+… lalu dilanjutkan dengan pertanyaan kabupaten/kota
+tempat tinggal lima tahun yang lalu pada pertanyaan
+nomor 4.8.
+
+Sebutkan kabupaten/kota tempat tinggal (NAMA)
+
+pada Februari 2021 (lima tahun yang lalu):
+
+NAMA & KODE KAB/KOTA
+
+17
+
+
+Nomor 4.9 (MIG_5_NEG)
+
+Jika pada lima tahun lalu responden tinggal di luar
+negeri, pertanyaan lanjutan akan muncul untuk
+mendetailkan negaranya.
+
+Sebutkan negara tempat tinggal (NAMA) pada
+
+Februari 2021 (lima tahun yang lalu):
+
+NAMA & KODE NEGARA
+
+18
+
+
+Nomor 4.10 (MIG_REAS )
+
+
+Apa alasan utama (Nama) pindah ke Indonesia?
+
+01. MEMULAI SUATU PEKERJAAN
+
+02. MUTASI PEKERJAAN
+
+03. MENCARI PEKERJAAN/MEMPERSIAPKAN
+USAHA
+
+04. SEKOLAH/KULIAH
+
+05. PERKAWINAN
+
+06. KELUARGA PINDAH/BERGABUNG DENGAN
+
+KELUARGA
+
+07. PERAWATAN/TINDAKAN MEDIS,
+KESEHATAN
+
+08. KONFLIK, KETIDAKAMANAN, BENCANA
+ALAM
+
+09. GAYA HIDUP, BIAYA HIDUP
+
+10.   LAINNYA:   TULISKAN          
+
+Tujuan
+
+1.   Mendukung analisis mengenai
+
+alasan-alasan migrasi ke Indonesia.
+
+2.    Mengidentifikasi migran yang
+berpindah karena alasan-alasan
+berkaitan dengan pekerjaan (Kode
+01-03).
+
+Cara Bertanya
+
+•  Pertanyaan ini hanya diajukan
+kepada responden yang lahir di luar
+negeri.
+
+•  Jika responden menyebutkan
+beberapa alasan, lakukan probing
+untuk mendapatkan satu alasan
+
+utama.
+
+
+Nomor 4.10 (MIG_REAS )
+
+
+Apa alasan utama (Nama) pindah ke Indonesia?
+
+01. MEMULAI SUATU PEKERJAAN
+
+02. MUTASI PEKERJAAN
+
+03. MENCARI PEKERJAAN/MEMPERSIAPKAN
+USAHA
+
+04. SEKOLAH/KULIAH
+
+05. PERKAWINAN
+
+06. KELUARGA PINDAH/BERGABUNG DENGAN
+
+KELUARGA
+
+07. PERAWATAN/TINDAKAN MEDIS,
+KESEHATAN
+
+08. KONFLIK, KETIDAKAMANAN, BENCANA
+ALAM
+
+09. GAYA HIDUP, BIAYA HIDUP
+
+10.   LAINNYA:   TULISKAN          
+
+•  Kode 01 (Memulai Suatu Pekerjaan)
+Memulai  pekerjaan  (dibayar)  yang
+telah   diatur/didapatkan   sebelum
+keberangkatan  dari  negara  tempat
+tinggal sebelumnya.
+
+20
+
+
+Nomor 4.10 (MIG_REAS )
+
+
+Apa alasan utama (Nama) pindah ke Indonesia?
+
+01. MEMULAI SUATU PEKERJAAN
+
+02. MUTASI PEKERJAAN
+
+03. MENCARI PEKERJAAN/MEMPERSIAPKAN
+USAHA
+
+04. SEKOLAH/KULIAH
+
+05. PERKAWINAN
+
+06. KELUARGA PINDAH/BERGABUNG DENGAN
+
+KELUARGA
+
+07. PERAWATAN/TINDAKAN MEDIS,
+KESEHATAN
+
+08. KONFLIK, KETIDAKAMANAN, BENCANA
+ALAM
+
+09. GAYA HIDUP, BIAYA HIDUP
+
+10.   LAINNYA:   TULISKAN          
+
+• Kode 02 (Mutasi Pekerjaan)
+
+•  Mencakup         transfer/mutasi
+karyawan/buruh/pegawai
+internasional.
+
+•  Mencakup orang yang sudah bekerja
+di    negara    sebelumnya    dan
+dipindahkan   ke   Indonesia   oleh
+tempat   kerja   mereka,   terlepas
+apakah  permintaan  transfer  ini
+diinisiasi responden atau kantornya.
+
+•  Mencakup  orang  yang  berusaha
+sendiri yang telah memiliki usaha di
+Indonesia.
+
+21
+
+
+
+Nomor 4.10 (MIG_REAS )
+
+Apa alasan utama (Nama) pindah ke Indonesia?
+
+01. MEMULAI SUATU PEKERJAAN
+
+02. MUTASI PEKERJAAN
+
+03. MENCARI PEKERJAAN/MEMPERSIAPKAN USAHA
+
+04. SEKOLAH/KULIAH
+
+05. PERKAWINAN
+
+06. KELUARGA PINDAH/BERGABUNG DENGAN
+KELUARGA
+
+07. PERAWATAN/TINDAKAN MEDIS,
+
+KESEHATAN
+
+08. KONFLIK, KETIDAKAMANAN, BENCANA
+ALAM
+
+09. GAYA HIDUP, BIAYA HIDUP
+
+10.   LAINNYA:   TULISKAN          
+
+Kode 03 (Mencari
+Pekerjaan/Mempersiapkan Usaha
+
+•  Mencakup  orang  yang  pindah
+dengan  tujuan  utama  mencari
+pekerjaan (dibayar), terlepas dari
+apakah  responden  benar-benar
+menemukan   pekerjaan   setelah
+kedatangannya ke Indonesia.
+
+•  Mencakup  orang  yang  pindah
+dengan  tujuan  utama  memulai
+usaha   mereka   di   Indonesia,
+terlepas  dari  apakah  responden
+benar-benar   memulai   usaha
+setelah    kedatangannya    di
+Indonesia.
+
+22
+
+
+Nomor 4.10 (MIG_REAS )
+
+
+Apa alasan utama (Nama) pindah ke Indonesia?
+
+01. MEMULAI SUATU PEKERJAAN
+
+02. MUTASI PEKERJAAN
+
+03. MENCARI PEKERJAAN/MEMPERSIAPKAN
+USAHA
+
+04. SEKOLAH/KULIAH
+
+05. PERKAWINAN
+
+06. KELUARGA PINDAH/BERGABUNG DENGAN
+
+KELUARGA
+
+07. PERAWATAN/TINDAKAN MEDIS,
+KESEHATAN
+
+08. KONFLIK, KETIDAKAMANAN, BENCANA
+ALAM
+
+09. GAYA HIDUP, BIAYA HIDUP
+
+10.   LAINNYA:   TULISKAN          
+
+• Kode 04 (Sekolah/kuliah)
+
+Perpindahan untuk tujuan pendidikan,
+baik migran sudah terdaftar maupun
+baru   berencana   mendaftar   ke
+program    pendidikan.    Program
+pendidikan    mencakup    program
+pendidikan formal (sekolah menengah,
+universitas,   dll)   dan   program
+pendidikan nonformal, seperti kursus
+bahasa atau pelatihan keterampilan
+khusus.
+
+23
+
+
+Nomor 4.10 (MIG_REAS )
+
+
+Apa alasan utama (Nama) pindah ke Indonesia?
+
+01. MEMULAI SUATU PEKERJAAN
+
+02. MUTASI PEKERJAAN
+
+03. MENCARI PEKERJAAN/MEMPERSIAPKAN
+USAHA
+
+04. SEKOLAH/KULIAH
+
+05. PERKAWINAN
+
+06. KELUARGA PINDAH/BERGABUNG DENGAN
+
+KELUARGA
+
+07. PERAWATAN/TINDAKAN MEDIS,
+KESEHATAN
+
+08. KONFLIK, KETIDAKAMANAN, BENCANA
+ALAM
+
+09. GAYA HIDUP, BIAYA HIDUP
+
+10.   LAINNYA:   TULISKAN          
+
+• Kode 05 (Perkawinan)
+
+Mencakup  tujuan  perkawinan  atau
+hidup  bersama.  Kode  ini  dipilih  jika
+terjadi perubahan status perkawinan
+dari belum kawin menjadi kawin atau
+hidup bersama.
+
+24
+
+
+Nomor 4.10 (MIG_REAS )
+
+
+Apa alasan utama (Nama) pindah ke Indonesia?
+
+01. MEMULAI SUATU PEKERJAAN
+
+02. MUTASI PEKERJAAN
+
+03. MENCARI PEKERJAAN/MEMPERSIAPKAN
+USAHA
+
+04. SEKOLAH/KULIAH
+
+05. PERKAWINAN
+
+06. KELUARGA PINDAH/BERGABUNG DENGAN
+
+KELUARGA
+
+07. PERAWATAN/TINDAKAN MEDIS,
+KESEHATAN
+
+08. KONFLIK, KETIDAKAMANAN, BENCANA
+ALAM
+
+09. GAYA HIDUP, BIAYA HIDUP
+
+10.   LAINNYA:   TULISKAN          
+
+•  Kode 06 (Keluarga pindah/bergabung
+dengan keluarga)
+
+Mencakup     kasus     penyatuan
+(reunifikasi)  keluarga  termasuk  ikut
+orang tua, saudara, suami/istri; untuk
+dekat   dengan   keluarga;   atau
+mengikuti perpindahan keluarga (bagi
+anak-anak).
+
+•  Kode 07 (Perawatan/tindakan medis,
+
+kesehatan)
+
+Mencakup    kasus-kasus    terkait
+kesehatan,     seperti     mencari
+perawatan/pengobatan  medis  atau
+meringankan kondisi medis.
+
+25
+
+
+Nomor 4.10 (MIG_REAS )
+
+
+Apa alasan utama (Nama) pindah ke Indonesia?
+
+01. MEMULAI SUATU PEKERJAAN
+
+02. MUTASI PEKERJAAN
+
+03. MENCARI PEKERJAAN/MEMPERSIAPKAN
+USAHA
+
+04. SEKOLAH/KULIAH
+
+05. PERKAWINAN
+
+06. KELUARGA PINDAH/BERGABUNG DENGAN
+
+KELUARGA
+
+07. PERAWATAN/TINDAKAN MEDIS,
+KESEHATAN
+
+08. KONFLIK, KETIDAKAMANAN, BENCANA
+ALAM
+
+09. GAYA HIDUP, BIAYA HIDUP
+
+10.   LAINNYA:   TULISKAN          
+
+•  Kode  08  (Konflik,  ketidakamanan,
+
+bencana alam)
+
+Mencakup perpindahan terpaksa, baik
+bencana  alam  maupun  akibat  ulah
+manusia. Misalnya: perang; kekerasan;
+bencana    alam;    penganiayaan/
+persekusi   karena  alasan  agama,
+politik, atau alasan lain.
+
+•  Kode 09 (Gaya hidup, biaya hidup)
+Mencakup pindah untuk alasan pribadi
+terkait gaya hidup, termasuk pensiun,
+biaya hidup lebih rendah, rekreasi.
+
+• Kode 10 (Lainnya)
+
+Semua alasan selain yang termasuk
+kode 01-09.
+
+26
+
+
+Nomor 4.11 (MIG_CTZ)
+
+Apakah kewarganegaraan (NAMA)?
+
+1. WNI
+
+2. WNA
+
+Definisi Kewarganegaraan
+
+1.  Warga Negara Indonesia (WNI):
+
+Orang Indonesia asli atau keturunan asing yang
+
+mendapat kewarganegaraan Indonesia.
+
+2. Warga Negara Asing (WNA):
+
+Mereka yang mempunyai kewarganegaraan selain
+
+WNI atau yang tanpa kewarganegaraan.
+
+Kewarganegaraan Ganda
+
+Untuk yang memiliki kewarganegaraan ganda (belum
+berusia 18 tahun atau belum kawin) karena orang tuanya
+berbeda kewarganegaraan, pilih salah satu berdasarkan
+
+informasi dari orang tua/responden.                     27
+
+
+Nomor 4.12 (MIG_CTZ_N)
+
+Jika WNA, tuliskan kewarganegaraan (NAMA)
+
+NAMA & KODE NEGARA
+
+Kewarganegaraan ≠ Garis Keturunan/Etnis
+Kewarganegaraan tidak selalu mengikuti garis keturunan atau
+etnisitas.
+
+Contoh:
+
+•  Seseorang dengan garis keturunan Tionghoa (Cina) bisa memiliki
+kewarganegaraan negara lain, seperti Singapura, Malaysia,
+Amerika Serikat, dll. Jika responden menyatakan bahwa ART
+adalah keturunan Tionghoa tetapi berkewarganegaraan
+Singapura: Catat kewarganegaraannya SINGAPURA, bukan
+
+CINA/TIONGKOK.                                                   28
+
+
+29
+

@@ -1,0 +1,440 @@
+23
+
+MODUL 14  - PEKERJAAN UTAMA   –
+
+PEKERJA INFORMAL (MIE)
+
+
+PEKERJAAN UTAMA-PEKERJA INFORMAL (MIE)
+
+
+Pertanyaan pada modul ini bertujuan untuk
+memperoleh informasi mengenai jaminan
+sosial yang diterima oleh pekerja, baik yang
+disediakan oleh instansi/tempat bekerja,
+dibayar secara mandiri oleh responden, dan
+yang dibayarkan oleh pemerintah.
+
+Modul ini digunakan sebagai salah satu
+tahapan dalam mengidentifikasi dan
+mengukur status pekerjaan informal di antara
+buruh/karyawan/pegawai dan dependent
+contractor.       Fokusnya adalah memahami
+apakah buruh/karyawan/pegawai menerima
+manfaat yang biasanya melekat pada
+pekerjaan formal (misalnya, gaji tetap,
+jaminan sosial, atau tunjangan) atau
+dependent contractor yang mempunyai
+jaminan sosial secara mandiri.
+
+2
+
+
+Nomor 14.1 (MIE_SOC)
+
+� Tujuan dari pertanyaan nomor 14.1.a–14.1.i adalah untuk:
+
+1)  Memperoleh informasi terkait kepemilikan jaminan sosial dan hak ketenagakerjaan yang
+diberikan pemberi kerja terhadap responden bekerja.
+
+2)  Mengidentifikasi responden bekerja yang tidak memperoleh jaminan sosial maupun hak
+ketenagakerjaan sesuai standar ketenagakerjaan formal, sebagai bagian dari upaya
+menentukan pekerja dalam kategori informal.
+
+3)  Menyediakan informasi untuk analisis lebih lanjut mengenai tingkat informalitas
+pekerjaan, khususnya terkait perlindungan yang diberikan oleh pemberi kerja.
+
+� Penjelasan:
+
+1)  Pertanyaan ini ditanyakan kepada responden bekerja berumur 15 tahun ke atas dengan
+status pekerja, magang/praktik kerja dibayar, membantu dalam usaha keluarga/rumah
+tangga atau membantu anggota keluarga yang bekerja untuk orang lain.
+
+2)  Jawaban kode 1 (YA) berlaku jika institusi/perusahaan/pemberi kerja di tempat responden
+bekerja membayarkan iuran jaminan sosial atau menyediakan hak ketenagakerjaan resmi
+baik secara penuh maupun tidak penuh.
+
+3
+
+
+Nomor 14.1 (MIE_SOC)
+
+� Penjelasan:
+
+Pemberian jaminan sosial dan hak ketenagakerjaan bagi Aparatur Sipil Negara (ASN) diatur dalam
+Undang-Undang Republik Indonesia Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara (ASN).
+undang-undang  ini  memberikan  dasar  hukum  yang  kuat  untuk  perlindungan  sosial  dan  hak
+ketenagakerjaan yang menyeluruh bagi ASN.
+
+� Pasal 5 menyatakan bahwa pegawai ASN terdiri atas dua golongan, yaitu Pegawai Negeri Sipil 
+(PNS)
+dan Pegawai Pemerintah dengan Perjanjian Kerja (PPPK).
+
+� Pasal 21 Ayat (2) mengatur bahwa komponen penghargaan dan pengakuan bagi pegawai ASN
+meliputi penghasilan, penghargaan yang bersifat motivasi, tunjangan dan fasilitas, serta jaminan
+sosial.
+
+� Pasal  21 Ayat  (6) menjelaskan bahwa jaminan sosial tersebut mencakup jaminan kesehatan,
+jaminan 
+kecelakaan kerja, jaminan kematian, jaminan pensiun, dan jaminan hari tua.
+
+4
+
+
+Nomor 14.1 (MIE_SOC)
+
+Jenis jaminan yang ditanyakan pada pertanyaan ini adalah:
+
+a.  Jaminan Kesehatan (MIE_SOC_A)
+
+b.  Jaminan kecelakaan kerja (MIE_SOC_B)
+
+c.  Jaminan kematian (MIE_SOC_C)
+
+d.  Jaminan hari tua (MIE_SOC_D)
+
+e.  Jaminan pensiun (MIE_SOC_E)
+
+f.  Jaminan kehilangan pekerjaan (MIE_SOC_F)
+
+g.  Cuti tahunan tanpa memotong upah/gaji pokok (MIE_SOC_G)
+
+h.  Cuti bersalin/mendampingi istri melahirkan tanpa memotong
+upah/gaji pokok (MIE_SOC_H)
+
+i.  Cuti sakit tanpa memotong upah/gaji pokok (MIE_SOC_I)
+
+5
+
+
+NOMOR 14.1 (MIE_SOC)
+
+a. Jaminan Kesehatan (MIE_SOC_A) yang dimaksud dapat berupa:
+
+1.  BPJS Kesehatan/KIS yang sebelumnya bernama Askes (Asuransi Kesehatan),
+yang dikelola oleh PT Askes Indonesia (Persero).
+
+Jenis kepesertaan BPJS Kesehatan diantaranya:
+
+a) Pekerja Penerima Upah (PPU);
+
+b) Pekerja Bukan Penerima Upah (PBPU) dan Bukan Pekerja (BP);
+
+c)  Penduduk yang didaftarkan oleh pemerintah daerah (PBPU Pemda)
+
+d) Penerima Bantuan Iuran Jaminan Kesehatan (PBI JK).
+
+Catatan: Pertanyaan 14.1.a merujuk pada kepesertaan BPJS Kesehatan dengan kategori
+Pekerja Penerima Upah (PPU).
+
+2.  Asuransi kesehatan swasta, diantaranya: Prudential, Allianz, Manulife, Simas Sehat
+
+Gold, Cigna Proteksi Sehat, dan berbagai penyedia jasa asuransi swasta lainnya.
+
+3. Penggantian biaya pengobatan/kesehatan (reimbursement).
+
+4.  Fasilitas Kesehatan, diantaranya: poliklinik, dokter perusahaan/kantor, dll.
+
+6
+
+
+NOMOR 14.1 (MIE_SOC)
+
+b. Jaminan Kecelakaan Kerja (MIE_SOC_B)
+
+•  Memberikan  perlindungan  berupa  jaminan  pelayanan/perawatan,  santunan,  dan
+tunjangan cacat apabila tenaga kerja mengalami kecelakaan saat menuju, menunaikan,
+dan  selesai  menunaikan  tugas  pekerjaan  serta  berbagai  penyakit  yang  berhubungan
+dengan pekerjaan.
+
+•  Jaminan kecelakaan kerja yang dimaksud dapat diselenggarakan oleh pemerintah misalnya
+BPJS Ketenagakerjaan, Taspen, Asabri, maupun penyelenggara swasta lainnya, contoh:
+Adira Proteku Basic, Asuransi Personal Accident Supreme, Simas Jiwa SIJI Secure 1, dll
+
+c. Jaminan Kematian (MIE_SOC_C)
+
+Diselenggarakan  dengan  tujuan  memberikan  santunan  kematian  yang
+dibayarkan kepada ahli waris peserta jaminan yang meninggal dunia. Selain
+diselenggarakan oleh BPJS Ketenagakerjaan (BP Jamsostek), Taspen, dan
+Asabri, jaminan kematian dapat pula dikelola oleh perusahaan asuransi
+swasta yang bekerja sama dengan perusahaan atau tempat kerja responden.
+
+7
+
+
+NOMOR 14.1 (MIE_SOC)
+
+d. Jaminan Hari Tua (MIE_SOC_D)
+
+� Diberikan dengan tujuan untuk menjamin agar peserta menerima uang tunai, apabila
+memasuki masa pensiun, mengalami cacat total tetap, atau meninggal dunia.
+
+� Perusahaan swasta, BUMN/BUMD, biasanya menerapkan sistem ini, khususnya
+pada pegawai tetap yang telah memenuhi syarat mendapatkan JHT.
+
+� Jaminan ini diselenggarakan oleh BPJS Ketenagakerjaan maupun penyelenggara
+swasta lainnya, ditujukan sebagai pengganti terputusnya penghasilan tenaga kerja
+karena meninggal, cacat, atau hari tua dan diselenggarakan dengan sistem tabungan
+hari tua.
+
+� Jaminan ini memberikan kepastian penerimaan penghasilan yang dibayarkan pada
+saat tenaga kerja mencapai usia pensiun atau telah memenuhi persyaratan tertentu.
+
+8
+
+
+NOMOR 14.1 (MIE_SOC)
+
+e. Jaminan Pensiun (MIE_SOC_E)
+
+o Diberikan ketika peserta memasuki usia pensiun atau mengalami cacat total tetap. Dalam hal
+ini, jaminan pensiun yang didapat berasal dari iuran/sejumlah uang yang dibayar secara
+teratur oleh peserta, pemberi kerja, dan/atau pemerintah. Termasuk memiliki/menerima
+jaminan pensiun misalnya: Pensiunan PNS/ASN/PPPK, TNI/Polri, Pensiunan Pejabat Negara.
+
+o Khusus untuk pensiunan PNS/ASN/PPPK, dana pensiun dikelola oleh PT. Taspen, sementara
+PNS/ASN di Kementerian Pertahanan dan TNI/Polri dana pensiunnya dikelola oleh PT. Asabri.
+
+Catatan:
+
+•  Berdasarkan penjelasan PT Taspen dan sumber pemerintah, saat ini direncanakan bahwa
+PPPK dengan masa kerja ≥16 tahun berhak memperoleh jaminan pensiun dalam bentuk
+pembayaran bulanan, sedangkan PPPK dengan masa kerja < 16 tahun akan menerima secara
+sekaligus (lump sum).
+
+•  Ketentuan ini belum tertuang dalam pasal UU ASN, melainkan merupakan rancangan skema
+teknis dari lembaga pengelola dana pensiun (Taspen) untuk menjaga keseimbangan antara
+iuran yang terkumpul dan besaran manfaat yang diterima.
+
+9
+
+
+NOMOR 14.1 (MIE_SOC)
+
+f. Jaminan Kehilangan Pekerjaan JKP (MIE_SOC_F)
+
+Diselenggarakan untuk mempertahankan derajat kehidupan yang layak pada saat pekerja/buruh
+kehilangan pekerjaan. Jaminan kehilangan pekerjaan diatur dalam PP No. 37 Tah1u0n 2021. PP ini
+menyebutkan bahwa Jaminan Kehilangan Pekerjaan adalah jaminan sosial yang diberikan
+kepada pekerja/buruh yang mengalami pemutusan hubungan kerja (PHK) berupa manfaat uang
+tunai, akses informasi pasar kerja, dan pelatihan kerja, dan pengusaha wajib mengikutsertakan
+
+pekerja/buruh  sebagai  peserta  dalam  program  JKP.  JKP  diselenggarakan  oleh  BPJS
+Ketenagakerjaan dan Pemerintah Pusat.
+
+g. Cuti tahunan tanpa memotong upah/gaji pokok (MIE_SOC_G)
+
+Cuti tahunan menurut UU Ketenagakerjaan No.13 Tahun 2003 adalah sekurang-kurangnya
+12 hari kerja setelah pekerja/buruh yang bersangkutan bekerja selama 12 bulan secara
+terus-menerus dan berhak mendapatkan upah penuh. Aturan bahwa pengusaha tetap
+wajib membayar upah ketika pekerja/buruh menjalankan hak waktu istirahat dan cutinya
+ada di Peraturan Pemerintah No.36 Tahun 2021 tentang Pengupahan.
+
+10
+
+
+NOMOR 14.1 (MIE_SOC)
+
+h. Cuti bersalin/cuti mendampingi istri melahirkan tanpa memotong upah/gaji
+
+pokok (MIE_SOC_H)
+
+Cuti bersalin/melahirkan merupakan salah satu hak pekerja perempuan tertuang
+dalam UU No. 4 Tahun 2024 tentang Kesejahteraan Ibu dan Anak pada Fase Seribu Hari
+Pertama Kehidupan, pada Pasal 4 Ayat 3 dan Pasal 5 Ayat 1.
+
+Cuti mendampingi istri melahirkan merupakan cuti yang diberikan kepada setiap
+suami yang bekerja sebagai upaya pendampingan istrinya pada masa kehamilan,
+keguguran, persalinan, dan pascapersalinan. Ketentuan terkait cuti ini tertuang dalam
+UU No. 4 Tahun 2024 pada Pasal 6 Ayat 2.
+
+i. Cuti sakit tanpa memotong upah/gaji pokok (MIE_SOC_I)
+
+Cuti sakit adalah waktu istirahat yang diperoleh pekerja yang mengalami sakit
+(keadaan terganggunya fisik maupun psikis manusia, yang dapat menimbulkan
+gangguan aktivitas sehari-hari) sehingga tidak dapat melakukan pekerjaan.
+
+Perlu diperhatikan untuk responden yang berstatus sebagai ASN/TNI/Polri, isian jawaban pada 
+pertanyaan nomor 14.1.a –
+
+14.1.i berkode 1 (YA), kecuali pertanyaan nomor 14.1.f. Jaminan Kehilangan Pekerjaan.       11
+
+
+Nomor 14.2 (MIE_SELF)
+
+� Tujuan pertanyaan nomor 14.2.a–14.2.f adalah:
+
+1)  Mengetahui apakah terdapat kontribusi sukarela dari responden dengan membayar sendiri iuran
+jaminan sosial sehubungan dengan pekerjaan/usaha utama yang dimilikinya.
+
+2)  Menentukan status formal atau informal dari dependent contractor dan menyediakan informasi
+untuk analisa informalitas pekerjaan.
+
+� Penjelasan
+
+1)  Pertanyaan ini ditujukan kepada responden bekerja umur 15 tahun ke atas dengan status
+berusaha,  atau  responden  yang  sebelumnya  menjawab  tidak/tidak  tahu  atas  penyediaan
+jaminan sosial dari pemberi kerja (pertanyaan 14.1.a–14.1.f).
+
+2)  Jawaban kode 1 (YA) berlaku jika responden membayar sendiri sepenuhnya iuran kepesertaan
+jaminan sosial sehubungan dengan pekerjaan/usaha utama yang dimilikinya.
+
+3)  Referensi waktu yang digunakan adalah dalam 12 bulan terakhir.
+
+12
+
+
+Nomor 14.2 (MIE_SELF)
+
+� Penjelasan
+
+5) Pembayaran iuran jaminan sosial ini hanya yang berkaitan langsung dengan pekerjaan dan tidak
+
+termasuk iuran untuk kepentingan lain.
+
+Contoh:
+
+✓  Pak  Adi  merupakan  seorang  karyawan  swasta  yang  membayar  sendiri  iuran  BPJS
+Ketenagakerjaan  agar  memperoleh  jaminan  kecelakaan  kerja  dan  jaminan  hari  tua.
+Sehingga Pak Adi termasuk membayar sendiri untuk jaminan sosial pada pertanyaan nomor
+
+14.2.b (Jaminan kecelakaan kerja) dan 14.2.d (Jaminan hari tua).
+
+✓  Roy sudah lama memiliki jaminan kesehatan di asuransi swasta dari sebelum bekerja,
+dengan tujuan mendapatkan perlindungan kesehatan. Saat ini Roy sudah bekerja, tetapi
+kantor tempatnya bekerja tidak memberikan jaminan kesehatan. Roy tetap membayar iuran
+jaminan kesehatannya sendiri agar tetap aktif. Karena jaminan kesehatan yang dimiliki Roy
+tidak terkait dengan pekerjaannya, maka pertanyaan 14.2.a terisi kode 2 (TIDAK).
+
+13
+
+
+Nomor 14.2 (MIE_SELF)
+
+Jenis jaminan yang ditanyakan pada pertanyaan ini adalah:
+
+a. Jaminan kesehatan (MIE_SELF_A)
+
+b. Jaminan kecelakaan kerja (MIE_SELF_B)
+
+c.  Jaminan kematian (MIE_SELF_C)
+
+d. Jaminan hari tua (MIE_SELF_D)
+
+e. Jaminan pensiun (MIE_SELF_E)
+
+f.  Jaminan kehilangan pekerjaan (MIE_SELF_F)
+
+Penjelasan terkait masing-masing jaminan sosial dalam
+pertanyaan 14.2 (MIE_SELF),
+
+merujuk pada penjelasan pada pertanyaan 14.1
+
+(MIE_SOC).
+
+14
+
+
+Nomor 14.3 (MIE_BPJS_A)
+
+Tujuan pertanyaan ini adalah untuk mengetahui apakah jaminan kesehatan yang dimiliki responden,
+baik yang diperoleh dari pemberi kerja maupun yang dibayar sendiri sehubungan dengan pekerjaan atau
+usahanya, berasal dari BPJS Kesehatan. Fokus pertanyaan ini adalah untuk membedakan kepemilikan
+jaminan kesehatan resmi nasional (BPJS Kesehatan) dengan jenis jaminan kesehatan lainnya.
+
+Penjelasan:
+
+1.  Pertanyaan ini ditanyakan jika responden sebelumnya menjawab “Ya” pada pertanyaan terkait 
+jaminan
+kesehatan yang disediakan pemberi kerja (14.1.a) atau yang dibayar sendiri (14.2.a).
+
+2.  Jawaban kode 1 (YA), jika jaminan kesehatan yang dimiliki merupakan BPJS Kesehatan.
+
+3.   Jawaban kode 2 (TIDAK), jika jaminan kesehatan berasal dari sumber lain, misalnya asuransi 
+kesehatan
+swasta, koperasi, atau program non-BPJS lainnya.
+
+15
+
+
+Nomor 14.4 (MIE_JKN)
+
+Tujuan pertanyaan ini adalah untuk mengetahui apakah
+responden memiliki jaminan kesehatan yang tidak terkait
+dengan pekerjaan atau usaha, serta jenis jaminan
+kesehatan tersebut.
+
+Penjelasan:
+
+1.  Pertanyaan ini ditanyakan jika responden sebelumnya menjawab “Tidak” atau “Tidak Tahu” pada
+pertanyaan jaminan kesehatan yang disediakan pemberi kerja (14.1.a) atau yang dibayar sendiri
+(14.2.a).
+
+2.  Kepemilikan jaminan kesehatan pada pertanyaan ini mencakup semua sumber pembiayaan, baik
+yang dibayar sendiri maupun oleh pihak lain (pemerintah, keluarga, dsb).
+
+3.  Jika responden mengaku memiliki jaminan kesehatan yang tidak terkait dengan pekerjaan/usaha,
+
+pastikan jenis kesehatan yang dimilikinya.
+
+16
+
+
+Penjelasan
+
+4.  Kode 1 (Ya, BPJS Kesehatan PBI), jika responden terdaftar sebagai peserta BPJS Kesehatan
+Penerima  Bantuan  Iuran  (PBI),  yaitu  penerima  jaminan  kesehatan  gratis  yang  iurannya
+dibayarkan oleh pemerintah.
+
+5.  Kode  2  (Ya,  BPJS  Kesehatan  mandiri),  jika  responden  terdaftar  sebagai  peserta  BPJS
+Kesehatan dengan membayar sendiri iurannya.
+
+6.  Kode 3 (Ya, Jaminan Kesehatan lainnya), jika responden memiliki jaminan kesehatan selain
+BPJS, misalnya asuransi swasta, koperasi, atau program kesehatan lainnya.
+
+7.  Kode 4 (Tidak), jika responden tidak memiliki jaminan kesehatan sama sekali.
+
+Contoh:
+
+Roy sudah lama memiliki jaminan kesehatan di asuransi swasta dari sebelum bekerja, dengan
+tujuan mendapatkan perlindungan kesehatan. Saat ini Roy sudah bekerja, tetapi kantor tempatnya
+bekerja tidak memberikan jaminan kesehatan. Roy tetap membayar iuran jaminan kesehatannya
+sendiri  agar  tetap  aktif.   Karena  jaminan  kesehatan  yang  dimiliki  Roy  tidak  terkait  
+dengan
+pekerjaannya, maka pertanyaan 14.2.a terisi kode 2 (TIDAK) dan isian jawaban pada pertanyaan
+
+14.4 adalah kode 3 (Ya, Jaminan Kesehatan lainnya).
+
+
+Nomor 14.5 (MIE_BPJS_B)
+
+Tujuan pertanyaan ini adalah untuk mengetahui apakah
+jaminan ketenagakerjaan yang dimiliki responden, baik
+melalui pemberi kerja maupun dibayar sendiri, berasal
+dari BPJS Ketenagakerjaan.
+
+Penjelasan:
+
+1.  Pertanyaan ini ditanyakan jika responden sebelumnya menjawab “Ya” pada minimal salah satu 
+jaminan
+ketenagakerjaan yang disediakan pemberi kerja (14.1.b –14.1.f) atau yang dibayar sendiri (14.2.b 
+–14.2.f).
+
+2.  Jaminan ketenagakerjaan yang dimaksud meliputi jaminan kecelakaan kerja, jaminan kematian, 
+jaminan hari
+
+tua, jaminan pensiun, dan jaminan kehilangan pekerjaan.
+
+3.  Jawaban kode 1 (YA), jika minimal salah satu jaminan ketenagakerjaan yang dimiliki responden 
+berasal dari
+BPJS Ketenagakerjaan.
+
+4.  Jawaban kode 2 (TIDAK), jika semua jaminan ketenagakerjaan yang dimiliki responden berasal dari 
+sumber
+lain, misalnya asuransi swasta, koperasi, atau program non-BPJS lainnya.
+
+18
+
+
+19
+

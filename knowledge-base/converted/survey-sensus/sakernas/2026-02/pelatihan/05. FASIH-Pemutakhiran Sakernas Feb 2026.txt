@@ -1,0 +1,503 @@
+05
+
+FASIH  - PEMUTAKHIRAN
+SAKERNAS FEBRUARI 2026
+
+
+Alur Kegiatan
+SAKERNAS
+FEB 2026 –
+
+Pemutakhiran
+
+Sakernas Februari 2025                                               2
+
+
+MEMBUKA APLIKASI DAN UNDUH TEMPLATE & VALIDASI
+
+
+Versi Engine
+(Fasih Form)
+
+Versi template
+
+dan validasi
+
+Sakernas Februari 2025  3
+
+
+PERIODE
+
+
+Periode, menampilkan periode survei,
+rekapitulasi assignments berdasarkan
+status serta batas waktu periode survei
+
+Status Assignment:
+
+a.   OPEN : status awal sampel yang dialokasikan kepada PPL dan belum
+dilakukan submit
+
+b.   SUBMIT : status sampel yang sudah dikerjakan oleh PPL yang kemudian
+
+di-submit dan mendapat respon sukses dari server
+
+c.   REJECT : merupakan status sampel yang sudah pernah di-submit ke
+server tetapi setelah diperiksa ternyata ditolak oleh PML sehingga
+dikembalikan ke PPL
+
+d.  PENDING : status sampel yang di-submit oleh PPL tetapi belum
+mendapat respon dari server karena masih menunggu koneksi internet
+atau antrian masuk ke server
+
+e.   APPROVED : status sampel yang pernah di-submit oleh PPL ke server
+dan setelah diperiksa, sudah dinyatakan sesuai oleh PML/admin
+kab/kota
+
+4
+
+
+DAFTAR WILAYAH (Blok Sensus)
+
+Wilayah, menampilkan daftar
+wilayah satuan terkecil petugas dan
+rekapitulasi assignments
+
+Setiap ada perubahan assignments
+(tambahan assignments / approval
+assignments)
+
+akan muncul notifikasi
+
+untuk unduh perubahan assignments
+
+5
+
+
+DAFTAR ASSIGNMENT dalam 1 BLOK SENSUS
+
+Search, mempermudah pencarian
+assignment
+
+Show entries, menampilkan
+jumlah baris sampel pada tabel
+
+
+Tap/ sentuh
+
+Daftar Upload, daftar progress
+
+upload assignment
+
+Atur Tampilan Kolom, memilih kolom
+yang ditampilkan
+
+Peta, menampilkan peta lokasi
+
+Refresh, memperbarui status assignment
+
+6
+
+
+DAFTAR ASSIGNMENT dalam 1 BLOK SENSUS
+
+
+Tap/ sentuh
+
+Buka, membuka form assignment
+
+Posisi Penugasan, melihat posisi
+assigment
+
+Restore, menimpa assignment
+
+dengan data sebelumnya
+Hapus, menghapus assignment
+tambahan yang belum disubmit
+
+7
+
+
+DAFTAR ASSIGNMENT
+
+dalam 1 BS
+
+Tambah Assignments, menambah assignment
+
+sampel yang tidak ada di prelist awal
+
+Tandai selesai, dilakukan di akhir pemutakhiran
+untuk menandai bahwa wilayah tersebut sudah
+selesai dicacah
+
+Urutkan, mengurutkan
+assignment berdasarkan
+kolom tertentu
+
+8
+
+
+FITUR DI E-FORM
+
+
+Menu (burger icon),
+menampilkan versi form gear,
+template dan rule validasi.
+
+Selain itu menampilkan section
+per blok pertanyaan.
+
+Kirim, Untuk melakukan
+submit dan menampilkan list
+error/blank
+
+
+Section, untuk menampilkan
+pertanyaan di blok tersebut
+
+Remarks, untuk
+memberikan catatan
+pertanyaan
+
+Simpan sebelumnya dan
+selanjutnya, untuk pindah
+halaman dan proses
+penyimpanan di lokal
+
+9
+
+
+FITUR KUESIONER
+
+Lokasi, menampilkan dimana lokasi
+perangkat saat ini
+
+Bantuan, akan diarahkan pada
+
+halaman pusat bantuan Fasih
+
+
+Muat Ulang, digunakan untuk load
+ulang data, hanya digunakan
+apabila disarankan oleh tim fasih
+jika ada kendala
+
+Lembar Kerja, tools untuk
+membantu mencatat
+informasi tambahan selama
+wawancara
+
+Kalkulator, tools untuk
+membantu perhitungan
+
+
+SAKERNAS 2025 FEB – PEMUTAKHIRAN PRELIST
+
+11
+
+
+SAKERNAS 2025 FEB – PEMUTAKHIRAN PRELIST
+
+
+1
+
+Pilih Assignment
+
+2
+
+Tampilan BLOK I
+
+12
+
+
+SAKERNAS 2025 FEB – PEMUTAKHIRAN PRELIST
+
+3
+
+Tampilan Blok V
+
+Ketika pengelolaan makan
+lebih dari satu
+
+Rincian wajib diisi,
+
+ketika ditemukan
+
+13
+
+
+SAKERNAS 2025 FEB – PEMUTAKHIRAN KELUARGA / RUTA BARU
+
+Id Prelist akan kosong
+
+14
+
+
+PENGECEKAN ERROR
+
+Terdapat rincian yang
+mengalami soft error
+
+Tap (sentuh) pada
+icon panah
+
+Wajib diisi/diperbaiki
+
+
+PENGIRIMAN HASIL PEMUTAKHIRAN
+
+1                                        5
+
+Tap (sentuh) tombol
+
+Kirim/Submit
+
+3
+
+2
+
+Assignment akan
+
+4                       berwana biru
+
+
+PROGRESS PENGIRIMAN DATA
+
+Progress kirim data dapat dilihat di
+Daftar Upload atau menu Upload
+
+17
+
+
+PERBAIKAN ASSIGNMENT KARENA REJECT
+
+1 1. Mendapatkan notifikasi assignment direject
+
+22. Buka aplikasi FASIH dan lakukan sinkronisasi
+
+33. Buka daftar assignment
+
+4  Lakukan perbaikan data pada assignment berwarna merah
+
+5  Submit kembali assignment tersebut
+
+18
+
+
+TANDAI WILAYAH TELAH SELESAI PEMUTAKHIRAN
+
+19
+
+
+
+TARIK SAMPEL di FASIH-SM
+
+FASIH SM
+
+1   Login sebagai Admin Kab/Kota
+
+pada Web FASIH-SM
+
+2        Pilih Nama Survey:
+
+SAKERNAS 2025 FEB - PEMUTAKHIRAN
+
+20
+
+
+TARIK SAMPEL di FASIH-SM (2)
+
+Pilih Tab Data dan Klik Tarik Sampel  4
+
+3
+
+Pastikan status seluruh assignment
+sudah completed by PML (sudah di
+approved pengawas)
+
+21
+
+
+
+TARIK SAMPEL di FASIH-SM (3)
+
+Klik Open      5
+
+
+kolom completed :
+
+V = BS sudah ditandai selesai
+X = BS belum ditandai selesai
+
+kolom mode :
+
+offline = tarik sampel oleh pencacah
+online = tarik sampel oleh admin kako
+
+Pastikan kolom completed
+
+sudah ceklis ( V )        6
+
+lalu pilih BS dan Klik Run
+
+V
+
+Hasil tariksampel 1 BS
+adalah 10 DSRT.
+
+DSRT dapat dilihat oleh
+Admin Kab/Kota pada:
+Survei SAKERNAS 2025 FEB -
+PENDATA2A2N
+
+
+TARIK SAMPEL di FASIH-SM (4)
+
+Jika kolom completed terisi silang ( X )
+
+= BS belum ditandai selesai
+
+dan admin kako Klik Run maka akan
+muncul error ini
+
+23
+
+
+TARIK SAMPEL OFFLINE di FASIH MOBILE – PPL
+
+(Khusus wilayah blankspot yang terdaftar di awal)
+
+Hal – hal yang harus dilakukan sebelum memasuki wilayah blankspot agar dapat dilakukan Tarik sampel
+offline
+
+(dilakukan saat masih terhubung sinyal internet yang baik) :
+
+1. SLS sudah terdaftar offline sampling dan disetujui PMSS sebagai wilayah blankspot di awal 
+pendataan
+
+2. Mendapatkan tag “OFFLINE SAMPLING” di halaman “Daftar Wilayah”
+
+3. Pada survey SAKERNAS PEMUTAKHIRAN di Aplikasi FASIH Mobile, PPL sudah mengunduh seluruh daftar 
+assignment
+pemutakhiran untuk wilayah SLS blankspot tersebut
+
+4. Pada survey SAKERNAS PENDATAAN di Aplikasi FASIH Mobile, PPL sudah selesai melakukan seluruh 
+sync sampai PPL
+sudah membuka halaman “Daftar Assignment” survey SAKERNAS PENDATAAN, walaupun halaman “Daftar 
+Assignment”
+
+belum terisi assignment apapun.
+
+24
+
+
+TARIK SAMPEL OFFLINE di FASIH MOBILE – PPL (2)
+
+2. Mendapatkan tag “OFFLINE SAMPLING” di halaman
+
+“Daftar Wilayah”
+
+Cara mendapatkan tag merah offline sampling :
+
+a.  Pastikan terhubung sinyal internet
+
+b. Buka halaman daftar wilayah
+
+c.  Pada halaman daftar wilayah, klik titik tiga di kanan atas, klik
+
+"check offline sampling“
+
+d. Back, ke halaman daftar periode
+
+e.  Masuk lagi ke halaman daftar wilayah, klik titik tiga di kanan
+atas, klik "check offline sampling“
+
+f.  Back, ke halaman daftar periode
+
+g.  Masuk lagi ke halaman daftar wilayah, klik titik tiga di kanan
+atas, pastikan sudah muncul tag merah OFFLINE SAMPLING di
+setiap blok sensus yang sudah terdaftar offline sampling
+
+25
+
+
+TARIK SAMPEL OFFLINE di FASIH MOBILE – PPL (3)
+
+3. Pada survey SAKERNAS PEMUTAKHIRAN di Aplikasi
+FASIH Mobile, PPL sudah mengunduh seluruh daftar
+assignment pemutakhiran untuk wilayah SLS blankspot
+tersebut
+
+26
+
+
+TARIK SAMPEL OFFLINE di FASIH MOBIL – PPL (4)
+
+4. Pada survey SAKERNAS PENDATAAN di Aplikasi FASIH
+Mobile, PPL sudah selesai melakukan seluruh sync sampai PPL
+sudah membuka halaman “Daftar Assignment” survey
+SAKERNAS PENDATAAN, walaupun halaman “Daftar
+Assignment” belum terisi assignment apapun.
+
+27
+
+
+TARIK SAMPEL OFFLINE di FASIH MOBILE – PPL (5)
+
+Poin-poin penting terkait SLS dengan Tarik sampel offline :
+
+•   Walaupun dilakukan dalam kondisi offline dan belum disubmit, seluruh assignment
+
+pemutakhiran tetap harus clean validasi.
+
+•   PML telah melakukan pemeriksaan hasil pemutakhiran SLS tersebut bersama PPL
+menggunakan HP PPL
+
+•    Pastikan setelah selesai pemutakhiran, melakukan backup data terlebih dahulu sebelum
+melakukan tarik sampel offline
+
+•   Setelah melakukan backup data, silahkan melakukan Tarik sampel offline, saat proses Tarik
+
+sampel offline mohon ditunggu jika layar menjadi putih sampai muncul popup sukses.
+
+•    Pastikan setelah kembali ke wilayah yang terdapat sinyal, submit semua assignment
+pemutakhiran dan pendataan dari SLS Offline sampling tersebut
+
+28
+
+
+TARIK SAMPEL OFFLINE di FASIH MOBILE – PPL (6)
+
+Survei
+SAKERNAS PENDATAAN
+
+
+Buka hal “Daftar
+Assignment” dari SLS
+Offline  sampling yang akan
+ditarik sampel. Klik menu
+titik tiga di kanan lalu klik
+menu "Tarik Sampel"
+
+Konfirmasi melanjutkan
+proses tarik sampel
+dengan mengetik angka
+yang tertera, kemudian
+OK.
+
+Klik Tarik Sampel Offline
+
+Saat proses Tarik sampel
+offline mohon ditunggu
+jika layar menjadi putih
+sampai muncul popup
+sukses
+
+Pastikan sudah muncul
+hasil Tarik sampel SLS
+tersebut di survei
+pendataan
+
+
+30
+

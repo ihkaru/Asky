@@ -1,0 +1,160 @@
+31
+
+MODUL 22
+KEGIATAN LAIN (MKL)
+
+
+MODUL 22
+
+Nomor 22.1
+MKL_SKLH
+
+TUJUAN MODUL 22
+
+1.   Pertanyaan nomor 22.1 sampai dengan 22.4 🡪 untuk mengklasifikasikan penduduk
+berusia 5 tahun ke atas menurut jenis kegiatan yang dilakukan dalam periode
+seminggu terakhir dari saat pendataan dilakukan.
+
+2.  Selain itu, pertanyaan ini juga berguna sebagai panduan untuk mengidentifikasi
+kategori Bukan Angkatan Kerja menurut ICLS ke-13.
+
+PENJELASAN
+
+1.  Jawaban terisi Ya 🡪 responden melakukan kegiatan sekolah/kuliah dalam masa seminggu terakhir, 
+tanpa
+memerhatikan durasi kegiatan tersebut dilakukan.
+
+2.  Sekolah adalah kegiatan bersekolah di sekolah formal dan nonformal, baik pada pendidikan dasar, 
+pendidikan
+menengah, maupun pendidikan tinggi.
+
+□ Responden yang sedang libur sekolah/cuti kuliah pada seminggu terakhir dikategorikan menjawab 
+Tidak, yang
+berarti tidak bersekolah/kuliah selama seminggu terakhir.                                        2
+
+
+Nomor 22.2
+MKL_RUTA
+
+PENJELASAN
+
+1.  Jawaban akan terisi Ya, jika responden mengurus rumah tangga dalam periode seminggu terakhir, 
+tanpa
+memerhatikan durasi kegiatan tersebut dilakukan.
+
+2.  Mengurus rumah tangga adalah kegiatan mengurus rumah tangga atau membantu mengurus rumah tangga
+tanpa mendapat upah/gaji.
+
+□ Seluruh anggota rumah tangga (KRT, istri/suami KRT, anak-anak, dan ART lainnya) yang melakukan 
+kegiatan
+kerumahtanggaan, seperti memasak, mencuci, membersihkan rumah, dan sebagainya digolongkan sebagai
+mengurus rumah tangga 🡪 harus terisi Ya untuk pertanyaan ini.
+
+1.   Bagi pembantu rumah tangga yang tinggal di rumah majikan/pemberi kerja, dan hanya mengerjakan 
+kegiatan
+rumah tangga sebagai bagian dari pekerjaannya 🡪 jawaban untuk pertanyaan ini adalah 
+Tidak.
+
+2.   Jika pembantu rumah tangga tersebut, dalam periode yang sama, juga melakukan kegiatan mengurus 
+rumah
+tangga yang bukan untuk kepentingan majikannya/pekerjaan, seperti mencuci bajunya sendiri, 
+membersihkan
+kamarnya sendiri, dan lainnya, maka jawaban pembantu rumah tangga tersebut untuk pertanyaan ini 
+adalah Ya,
+yaitu juga melakukan kegiatan mengurus rumah tangga.
+
+3
+
+
+Nomor 22.3
+MKL_LAIN
+
+PENJELASAN
+
+□ Jawaban terisi Ya 🡪 responden melakukan kegiatan lain selain sekolah dan mengurus rumah tangga 
+dalam
+periode seminggu terakhir, tanpa memerhatikan durasi kegiatan lainnya tersebut dilakukan.
+
+□ Kegiatan lainnya yang dicakup di sini adalah kegiatan yang bersifat aktif seperti:
+
+a) Olahraga
+
+b) Kursus
+
+c) Piknik
+
+d) Kegiatan sosial (misalnya berorganisasi dan kerja bakti)
+
+e) Kegiatan ibadah keagamaan (misalnya majelis taklim/pengajian).
+
+□ Jawaban terisi Tidak, jika responden hanya melakukan kegiatan pribadi, seperti :
+
+a) Makan
+
+b) Tidur
+
+c)  Mandi
+
+d) Malas-malasan
+
+e)  Menonton TV di rumah
+
+f)  Santai
+
+g) Bermain
+
+h)  Tidak melakukan kegiatan terkait bekerja, sekolah, mengurus rumah tangga, maupun kegiatan aktif 
+seperti contoh di atas.      4
+
+
+Nomor 22.4
+MKL_UTAMA
+
+PENJELASAN
+
+1.  Kegiatan yang terbanyak dilakukan adalah kegiatan yang menggunakan waktu terbanyak dalam
+periode seminggu terakhir.
+
+2. Jika responden menjawab TIDAK pada ketiga pertanyaan tersebut 🡪 maka jawaban dari pertanyaan 
+ini
+adalah Kode 4 (yaitu tidak melakukan ketiga kegiatan di atas).
+
+□ Waktu luang yang digunakan untuk santai, tidur, dan bermain tidak dihitung sebagai bahan 
+pembanding.
+
+
+CONTOH
+
+Aldo adalah seorang mahasiswa di suatu universitas swasta yang
+juga bekerja sebagai sebagai karyawan di sebuah kafe. Aldo
+mengikuti perkuliahan selama 4 jam setiap hari Selasa, Rabu dan
+Jumat. Selain itu, dari Senin hingga Jumat, ia bekerja di kafe
+selama 3 jam setiap harinya. Pada hari Sabtu, Aldo menggunakan
+waktunya untuk menyalurkan hobinya bermain musik bersama
+teman-temannya, kemudian berolahraga di pusat kebugaran.
+
+Sementara pada hari Minggu, Aldo berjalan-jalan ke salah satu
+pusat perbelanjaan untuk cuci mata, dan lain-lain masing-masing
+selama 2 jam
+
+Cara membandingkan waktu terbanyak sebagai berikut:
+
+⮚ Bekerja (kegiatan sesuai pertanyaan R.7.1) = 5 x 3 jam = 15 jam
+
+⮚ Kuliah (kegiatan sesuai pertanyaan R.22.1) = 3 x 4 jam = 12 jam
+
+⮚ Kegiatan lainnya (kegiatan sesuai pertanyaan R.22.3) = 2 x 2 jam = 4 jam
+
+Meskipun kegiatan yang memakai waktu Aldo yang terbanyak adalah
+bekerja, namun yang dibandingkan hanyalah di antara kegiatan sekolah,
+mengurus rumah tangga, dan kegiatan lainnya.
+
+Untuk itu, jawaban pertanyaan nomor 22.4 adalah Kode 1 (sekolah),
+
+karena kuliah 12 jam memakai waktu terbanyak di luar kegiatan bekerja.
+
+5
+
+
+6
+

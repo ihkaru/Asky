@@ -1,0 +1,656 @@
+22
+
+MODUL 13 - PEKERJAAN UTAMA   -
+PERJANJIAN KERJA (MJC)
+
+
+MODUL 13. PEKERJAAN UTAMA–PERJANJIAN KERJA (MJC)
+
+� Modul ini digunakan untuk menangkap karakteristik terkait perjanjian/kontrak
+kerja pada pekerjaan utama, termasuk jenis kontrak dan jangka waktunya.
+
+� Merupakan  bagian  dari  rangkaian  pertanyaan  yang  diperlukan  untuk
+menangkap  informasi rinci  tentang  status  dalam  pekerjaan  utama  sesuai
+dengan Klasifikasi Internasional Status dalam Pekerjaan 2018 (ICSE-2018).
+
+� Modul ini juga mencakup pertanyaan-pertanyaan untuk menggali karakteristik
+kontrak secara lebih rinci, keanggotaan dalam serikat kerja, serta faktor risiko
+dan gangguan kesehatan yang terkait dengan pekerjaan utama.
+
+2
+
+
+Nomor 13.1 (MJC_CONTRA) (1)
+
+� Tujuan dari pertanyaan ini adalah untuk menilai hubungan antara responden
+dan pemberi kerja
+
+� Pertanyaan ini ditanyakan kepada responden bekerja umur 15 tahun ke atas
+dengan status pekerja, magang/praktik kerja dibayar, membantu dalam usaha
+keluarga/rumah tangga atau membantu anggota keluarga yang bekerja untuk
+orang lain.
+
+Perjanjian/kontrak kerja adalah suatu perjanjian yang dibuat antara pekerja secara perorangan 
+dengan
+
+pemberi kerja yang pada intinya memuat hak dan kewajiban masing-masing pihak.
+
+3
+
+
+Nomor 13.1 (MJC_CONTRA) (2)
+
+
+Esensi Perjanjian Kerja:
+
+a. Disepakati oleh pekerja dan pemberi kerja
+
+b. Untuk waktu tertentu dan tidak tertentu.
+
+c. Dapat tertulis atau lisan
+
+d. Dibuat dalam Bahasa Indonesia dan huruf latin. Jika
+dibuat dalam Bahasa Indonesia dan bahasa asing,
+maka bila terdapat perbedaan penafsiran antara
+keduanya, yang berlaku adalah perjanjian kerja dalam
+Bahasa Indonesia.
+
+Isi Perjanjian kerja:
+
+a. Nama dan alamat masing-masing pihak
+
+b. Jabatan atau jenis pekerjaan
+
+c.  Hak dan kewajiban masing-masing,
+antara lain besar upah, tunjangan dan
+cara pembayaran, fasilitas kerja,
+fasilitas kesejahteraan, hari kerja dan
+jam kerja, tempat kerja, jangka waktu,
+dan lain-lain.
+
+4
+
+
+Nomor 13.1 (MJC_CONTRA) (3)
+
+Penjelasan dari masing-masing jenis perjanjian:
+
+1.    Kontrak/surat keputusan tertulis mencakup segala jenis perjanjian tertulis antara
+pekerja dan pemberi kerja yang menunjukkan tugas/peran dan kondisi kerja yang
+disepakati.
+
+2.  Perjanjian lisan adalah perjanjian antara pekerja dengan pemberi kerja yang
+dilakukan secara lisan. Kesepakatan kerja mengenai jenis pekerjaan, waktu kerja,
+upah/gaji dan lain sebagainya hanya secara lisan.
+
+3.  Tidak ada perjanjian, yaitu jika tidak ada pembicaraan atau kesepakatan sama sekali
+antara pekerja dan pemberi kerja mengenai jenis pekerjaan, waktu pekerjaan,
+upah/gaji, atau ketentuan lainnya.
+
+97. Tidak tahu, pilihan jawaban tidak tahu dimungkinkan jika pemberi informasi bukan
+
+responden terkait.
+
+5
+
+
+Nomor 13.2 (MJC_CONOP) (1)
+
+Tujuan pertanyaan ini adalah untuk mengidentifikasi kesepakatan bentuk dari periode waktu kerja 
+yang berlaku
+antara pekerja dengan pemberi kerja, membedakan status kontrak (sementara, permanen, atau tidak 
+menentu), serta
+mendukung analisis mengenai tingkat kepastian dan keamanan kerja responden. Pertanyaan ini 
+ditanyakan kepada
+responden bekerja yang memiliki perjanjian/kontrak kerja tertulis atau lisan dengan pemberi kerja.
+
+Penjelasan dari masing-masing periode waktu
+kontrak/perjanjian kerja:
+
+1.  Perjanjian/kontrak kerja dengan jangka waktu tertentu
+mencakup semua kondisi di mana perjanjian responden memiliki
+tanggal berakhir yang ditentukan, baik secara tertulis maupun
+lisan, meskipun responden mengharapkan untuk terus bekerja
+setelah tanggal tersebut. Contoh : Kontrak kerja Office Boy di
+Badan Pusat Statistik selama 6 bulan atau 1 tahun.
+
+2.  Perjanjian/kontrak kerja sampai tanggal pekerjaan selesai,
+meskipun di dalamnya tercantum batas waktu. Contoh : pekerja
+konstruksi dengan sistem borongan harus menyelesaikan
+pekerjaan dalam tenggat waktu 4 bulan, termasuk apabila
+pekerjaan dapat diselesaikan lebih cepat/lebih lambat dari
+
+waktu yang telah disepakati.                    6
+
+
+Nomor 13.2 (MJC_CONOP) (2)
+
+3.  Perjanjian/kontrak kerja tetap/permanen atau sampai
+pensiun. Dalam perjanjian tertulis dikenal dengan Perjanjian
+Kerja Waktu Tidak Tertentu (PKWTT)
+
+PKWTT diatur dalam PP No 35 tahun 2021 tentang perjanjian
+kerja waktu tertentu, alih daya, waktu kerja dan waktu
+istirahat, dan pemutusan hubungan kerja. PP ini adalah
+peraturan turunan dari Undang–Undang No 11 Tahun 2020
+tentang Cipta Kerja. PKWTT adalah Perjanjian Kerja antara
+Pekerja/Buruh dengan Pengusaha untuk mengadakan
+Hubungan    Kerja yang bersifat tetap.
+
+Contoh pekerjaan yang menerapkan PKWTT adalah
+
+PNS/TNI/Polri, Pegawai tetap BUMN, dan pegawai tetap lain.
+
+4.   Perjanjian/kontrak kerja belum ditentukan, hingga pemberitahuan lebih lanjut, mencakup semua 
+kondisi
+dimana pekerjaan masih berlanjut baik formal/informal tanpa ketentuan secara eksplisit kapan
+pekerjaan tersebut berakhir.
+
+Contoh: Asisten rumah tangga yang bekerja tanpa perjanjian batas akhir kontrak kerja, pekerja bebas
+pertanian, pekerja bebas nonpertanian.
+
+97.Tidak tahu                                                                7
+
+
+Nomor 13.2 (MJC_CONOP) (3)
+
+Contoh:
+
+Ibu Wina bekerja sebagai pegawai administrasi di
+kantor koperasi. Ia menandatangani kontrak kerja
+selama 1 tahun, mulai Januari 2025 sampai
+Desember 2025. Dalam kontraknya tertulis
+bahwa ia bekerja dari hari Senin sampai Jumat,
+dan mendapat gaji setiap bulan. Setelah
+kontraknya habis, kantor bisa memperpanjang
+atau tidak memperpanjang lagi. Maka Ibu Wina
+akan tercatat sebagai pegawai kontrak dengan
+jangka waktu tertentu (13.2 berkode 1).
+
+8
+
+
+Nomor 13.3 (MJC_TOTAL) (1)
+
+Tujuan dari pertanyaan ini adalah :
+
+1.  Untuk mengetahui berapa lama jangka waktu
+kontrak tersebut akan berlangsung.
+
+2. Untuk menentukan total durasi perjanjian bagi
+responden dengan perjanjian lisan yang berjalan
+tanpa tanggal akhir yang disepakati
+
+3. Untuk menetapkan status dalam pekerjaan yang
+membedakan antara pekerja bebas dan pekerja
+jangka pendek, dan pekerja lain dengan durasi
+pekerjaan minimal 3 bulan (termasuk waktu yang
+telah dijalani dan yang masih akan dijalani)
+
+9
+
+
+Nomor 13.3 (MJC_TOTAL) (2)
+
+Pertanyaan ini hanya diajukan kepada responden
+yang memiliki perjanjian lisan dengan waktu kontrak
+yang belum ditentukan, responden yang tidak memiliki
+perjanjian/kontrak kerja, atau tidak tahu adanya
+perjanjian/kontrak kerja.
+
+PENJELASAN :
+
+Kode 1 mencakup responden yang bekerja
+berdasarkan kontrak/perjanjian harian dengan
+pemberi     kerja dan tidak memiliki jaminan bahwa akan
+dipekerjakan setiap hari.
+
+10
+
+
+Nomor 13.4 (MJC_DUR) (1)
+
+Tujuan dari pertanyaan ini adalah :
+
+1.  Mengidenfikasi durasi waktu perjanjian/kontrak
+
+kerja
+
+2. Menentukan kategori pekerja berdasarkan
+pengaturan kerja.
+
+3.  Memperoleh informasi mengenai pekerja temporer.
+Pendekatan definisi pekerja temporer adalah
+pekerja dengan jangka waktu perjanjian kontrak
+kerja kurang dari 1 tahun (pertanian maupun non
+pertanian) serta pekerja dengan jangka waktu
+perjanjian kontrak kerja kurang dari satu tahun.
+Pekerja dengan jangka waktu perjanjian kontrak
+kerja tepat satu tahun tidak termasuk pekerja
+temporer.
+
+11
+
+
+Nomor 13.4 (MJC_DUR) (2)
+
+Pertanyaan ini hanya diajukan kepada responden yang
+menyatakan bahwa mereka memiliki perjanjian baik tertulis
+maupun lisan dengan periode waktu kontrak jangka waktu
+tertentu atau sampai tanggal pekerjaan selesai.
+
+PENJELASAN :
+
+Kode  1  mencakup  responden  yang  bekerja  berdasarkan
+kontrak/perjanjian  harian  dengan  pemberi  kerja  dan  tidak
+memiliki jaminan bahwa setiap hari akan dipekerjakan oleh
+pemberi kerja. Durasi yang dimaksud merupakan total durasi
+yang tercantum pada kontrak/perjanjian tertulis atau durasi
+waktu yang disepakati pada kontrak/perjanjian lisan.
+
+12
+
+
+Nomor 13.5 (MJC_PKJ)
+
+� Tujuan dari pertanyaan ini adalah untuk mengidentifikasi pekerja bebas.
+
+� Pertanyaan ini akan muncul jika 13.1 berkode 3 atau 97 dan 13.2 berkode 4 atau 97. Jadi
+untuk 
+yang tidak memenuhi, tidak akan ditanyakan pertanyaan ini agar tidak
+teridentifikasi pekerja bebas.
+
+� Pertanyaan ini ditanyakan kepada semua responden yang bekerja dengan menerima
+
+bayaran, kecuali yang berstatus berusaha.
+
+� Jika jawaban berkode 1, maka identifikasi awal dapat dimasukkan ke dalam kategori
+pekerja bebas, meskipun dalam penentuan pekerja bebas tidak hanya ditentukan dari
+pertanyaan ini saja.
+
+13
+
+
+Nomor 13.6 (MCD_TASKSE)
+
+� Tujuan  dari  pertanyaan  ini  adalah  untuk  mengidentifikasi  pekerja  dengan  atau  
+tanpa
+kontrak/perjanjian dalam menyelesaikan pekerjaan musiman.
+
+� Pertanyaan ini ditanyakan jika lamanya berharap untuk terus bekerja dalam pekerjaan ini 
+adalah
+kurang dari 6 bulan atau lama total kontrak atau perjanjian kerja adalah kurang dari 6 bulan.
+
+PENJELASAN :
+
+1.   Pekerjaan yang bersifat musiman merupakan pekerjaan yang pelaksanaannya tergantung pada
+musim, cuaca, liburan, musim tanam/panen atau tergantung pada kondisi tertentu. Pekerjaan
+musiman biasanya dilakukan pada waktu tertentu (tidak sepanjang tahun) dan ada masa-masa tidak
+ada aktivitas pekerjaan.
+
+2. Termasuk musiman (kode 1) berlaku untuk orang-orang bekerja yang bergantung pada kondisi
+musiman dan mengalami masa tanpa aktivitas kerja lebih dari sebulan. Contoh: Buruh tani hanya
+bekerja pada saat musim tanam atau panen tiba, penjual takjil yang hanya berjualan ketika ramadhan
+tiba.
+
+3. Tidak termasuk musiman (kode 2) mencakup pekerjaan yang memang dapat mengalami jeda jangka
+pendek (misalnya 1-2 minggu), tetapi tidak mengikuti pola musiman. Contoh: Tukang ledeng yang
+
+14
+
+hanya bekerja ketika ada panggilan dari klien, MC yang bekerja ketika ada event.
+
+
+Nomor 13.7 (MCD_CH)
+
+Pertanyaan ini bertujuan untuk :
+
+1.  Menggali informasi terhadap responden yang memiliki perjanjian/kontrak kerja tertulis
+maupun lisan dengan pemberi kerja.
+
+2. Mengidentifikasi apakah seseorang mempunyai jumlah jam kerja tertentu dalam
+
+kontrak/perjanjian kerjanya.
+
+3. Sebagai bagian dari serangkaian pertanyaan untuk mengidentifikasi orang-orang
+yang memiliki kontrak kerja tanpa mencantumkan jam kerja minimumnya.
+
+Pertanyaan ini ditanyakan kepada responden yang berada dalam hubungan kerja yang
+memperoleh upah/gaji sebagai pekerja; magang/praktik kerja dibayar, membantu dalam
+usaha keluarga atau rumah tangga; atau membantu anggota keluarga yang bekerja
+untuk orang lain, yang memiliki perjanjian tertulis atau lisan dengan pemberi kerja.15
+
+
+Nomor 13.8 (MCD_CH_NUM)
+
+�  Pertanyaan ini hanya ditanyakan kepada mereka yang mencantumkan jumlah
+jam kerja dalam kontrak/perjanjian kerja.
+
+� Tujuan dari pertanyaan ini adalah untuk menghasilkan perkiraan waktu kerja
+berdasarkan jam kerja yang tertuang pada kontrak/perjanjian kerja.
+
+� Isian jam dalam bilangan bulat (pembulatan matematis).
+
+16
+
+
+Nomor 13.9.A (MCD_CM_A)
+
+�  Pertanyaan ini bertujuan untuk menjaring informasi mengenai responden dengan kontrak/perjanjian 
+kerja
+tertulis tanpa jam kerja
+
+�  Pertanyaan ini ditanyakan kepada responden yang berada dalam hubungan kerja yang memperoleh 
+upah/gaji
+sebagai pekerja; magang/praktik kerja, membantu dalam usaha keluarga atau rumah tangga; atau 
+membantu
+anggota keluarga yang bekerja untuk orang lain, yang memiliki perjanjian tertulis dengan pemberi 
+kerja dan
+tidak menyebutkan/menyepakati jumlah jam kerja.
+
+�  Jika ada jam dan pekerjaan minimum, isikan kode terkecil (kode 1).
+
+Catatan:
+
+Bagi ASN, ketentuan jam kerja tidak dicantumkan dalam perjanjian/kontrak kerja (pertanyaan 13.7 
+kode 2),
+melainkan diatur dalam peraturan yang berlaku secara nasional. Dengan demikian, pada pertanyaan 
+13.9.A diisi
+dengan kode 1.
+
+17
+
+
+Nomor 13.9.B (MCD_CM_B)
+
+� Pertanyaan ini bertujuan untuk menjaring informasi mengenai responden dengan
+
+kontrak/perjanjian kerja lisan tanpa jam kerja.
+
+� Pertanyaan ini ditanyakan kepada responden yang berada dalam hubungan kerja yang
+memperoleh upah/gaji sebagai pekerja; magang/praktik kerja, membantu dalam usaha
+keluarga atau rumah tangga; atau membantu anggota keluarga yang bekerja untuk
+orang lain, yang memiliki perjanjian lisan dengan pemberi kerja dan tidak
+menyebutkan/menyepakati jumlah jam kerja.
+
+� Jika ada jam dan pekerjaan minimum, isikan kode terkecil (kode 1).
+
+18
+
+
+Nomor 13.10 (MCD_SP) (1)
+
+� Pertanyaan ini bertujuan untuk mengetahui responden tergabung dalam
+
+serikat pekerja atau tidak.
+
+� Pertanyaan ini ditanyakan kepada responden dengan status pekerja, atau
+membantu dalam usaha keluarga atau rumah tangga atau membantu
+anggota keluarga yang bekerja untuk orang lain yang dibayar.
+
+19
+
+
+Nomor 13.10 (MCD_SP) (2)
+
+
+Penjelasan:
+
+Serikat pekerja/serikat buruh adalah
+organisasi yang dibentuk dari, oleh, dan untuk
+pekerja/buruh baik di perusahaan maupun di
+luar perusahaan, yang bersifat bebas,
+terbuka, mandiri, demokratis, dan
+bertanggungjawab guna memperjuangkan,
+membela       serta melindungi hak dan
+kepentingan pekerja/buruh serta
+meningkatkan kesejahteraan pekerja/buruh
+dan keluarganya (UU No. 13 tahun 2003
+Pasal  1 ayat 17 tentang Ketenagakerjaan dan
+UU No. 21 tahun 2000 Pasal 1 Ayat 1 tentang
+Serikat pekerja/serikat buruh).
+
+Contoh serikat pekerja/buruh:
+
+Serikat Buruh Sejahtera Indonesia (SBSI), Serikat
+Pekerja Nasional Indonesia (SPNI), Federasi Serikat
+Buruh Demokrasi Seluruh Indonesia (FSBDSI),
+Konfederasi Serikat Pekerja Seluruh Indonesia
+(KSPSI), dan lain-lain.
+
+Catatan:
+
+•  Organisasi profesi seperti Ikatan Dokter Indonesia,
+Ikatan Arsitek Indonesia, Ikatan Wartawan Online
+dsb, bukan termasuk serikat pekerja.
+
+•  TNI dan Polri tidak mempunyai serikat pekerja.
+
+20
+
+
+Nomor 13.11a (MCD_ANK_KD)
+
+Pertanyaan ini ditanyakan kepada responden bekerja umur
+
+5 tahun ke atas untuk semua status pekerjaan.
+
+
+PENJELASAN :
+
+Kondisi  yang  membahayakan
+kesehatan:  jika  responden
+mengalami  masalah  kesehatan
+dalam  pekerjaan  dan
+menyebabkan  pekerjaan  berhenti
+sementara  atau  bahkan
+pekerjaan  benar-benar  terhenti.
+
+Periode: satu tahun terakhir
+(Februari 2025 – Februari 2026).
+
+Contoh cedera atau kondisi yang membahayakan kesehatan
+responden:
+
+•  Retak/patah tulang
+
+• Keseleo/terkilir
+
+• Luka bakar
+
+• Masalah pernafasan
+
+• Masalah penglihatan
+
+•  Lainnya (diare, tergigit ular, kulit terkelupas, dan lain-lain)
+
+Pengisian:
+
+Jika responden mengalami salah satu atau beberapa kondisi yang
+
+membahayakan kesehatan maka isikan “YA”.
+
+21
+
+
+Nomor 13.11b (MCD_ANK_KL)
+
+Pertanyaan ini ditanyakan kepada responden bekerja umur
+
+5 tahun ke atas untuk semua status pekerjaan.
+
+
+PENJELASAN :
+
+Keluhan kesehatan karena pekerjaan: kondisi
+sakit atau gangguan yang muncul atau
+dirasakan akibat pekerjaan yang dilakukan
+responden.
+
+Periode: satu tahun terakhir
+(Februari 2025 – Februari 2026).
+
+Pengisian:
+
+Apabila responden pernah mengalami keluhan
+tersebut setidaknya sekali dalam 12 bulan terakhir,
+isikan jawaban dengan kode 1 (YA) dan jika tidak
+pernah isikan kode 2 (TIDAK).
+
+Contoh keluhan kesehatan karena pekerjaan:
+
+• Nyeri otot,
+
+• Pegal linu,
+
+• Sakit punggung,
+
+•  Gatal-gatal pada kulit karena bahan kimia, atau
+
+•  Keluhan psikologis seperti kecemasan terkait
+tekanan pekerjaan.
+
+Jangan menghitung keluhan kesehatan yang tidak
+ada hubungannya dengan pekerjaan, misalnya flu,
+demam biasa, atau sakit karena kecelakaan di luar
+
+pekerjaan.         22
+
+
+Nomor 13.12 (MCD_ANK_LK) (1)
+
+Pertanyaan ini ditanyakan kepada responden bekerja umur
+5 tahun ke atas untuk semua status pekerjaan.
+
+Keputusan Menteri Tenaga Kerja dan Transmigrasi Nomor:Kep.235/Men/2003
+
+“Jenis-jenis pekerjaan yang membahayakan kesehatan, keselamatan atau moral anak”
+
+
+Pekerjaan yang berhubungan dengan
+mesin, pesawat, alat berat, instalasi,
+dan peralatan lainnya
+
+Pekerjaan yang dilakukan pada
+lingkungan kerja yang berbahaya
+
+
+Meliputi:
+
+- Pekerjaan pembuatan
+
+- Perakitan/pemasangan
+
+- Pengoperasian
+
+- Perawatan
+
+- Perbaikan
+
+Meliputi:
+
+- Pekerjaan yang mengandung bahaya fisik
+
+- Pekerjaan yang mengandung bahaya kimia
+
+- Pekerjaan yang mengandung bahaya biologis
+
+23
+
+
+Nomor 13.12 (MCD_ANK_LK) (2)
+
+
+C
+
+Meliputi:
+
+Pekerjaan yang mengandung sifat dan keadaan berbahaya tertentu
+
+-  Pekerjaan penangkapan ikan di lepas
+pantai/perairan laut dalam
+
+
+-  Pekerjaan konstruksi bangunan, jembatan, dsb
+
+-  Pekerjaan yang dilakukan dalam perusahaan
+
+pengolahan kayu
+
+-  Pekerjaan mengangkat dan mengangkut secara
+manual beban diatas 12 kg untuk anak laki-laki
+dan diatas 10 kg untuk anak perempuan
+
+-  Pekerjaan dalam bangunan tempat kerja yang
+terkunci
+
+-  Pekerjaan yang dilakukan di daerah terisolir dan
+terpencil
+
+-  Pekerjaan di kapal
+
+-  Pekerjaan yang dilakukan dalam pembuangan
+dan pengolahan sampah atau daur ulang
+barang-barang bekas
+
+-  Pekerjaan yang dilakukan antara pukul
+18:00/06:00
+
+24
+
+
+Nomor 13.12 (MCD_ANK_LK) (3)
+
+D  Jenis-Jenis Pekerjaan yang Membahayakan Moral Anak
+
+Meliputi:
+
+-  Pekerjaan pada usaha bar, diskotik, karaoke, bola sodok,  bioskop, panti
+pijat atau lokasi yang dapat dijadikan tempat prostitusi
+
+-  Pekerjaan  sebagai  model  untuk  promosi  minuman  keras,  obat
+perangsang seksualitas dan/atau rokok
+
+25
+
+
+Nomor 13.13 (MCD_ANK_KR,
+MCD_ANK_KF, MCD_ANK_KE,
+MCD_ANK_KS) (1)
+
+Pertanyaan ini ditanyakan kepada responden yang
+
+berumur 5 tahun ke atas untuk semua status pekerjaan.
+
+Contoh kekerasan fisik, jika responden mengalami
+perlakuan yang mengakibatkan rasa sakit pada tubuhnya
+sehingga menyebabkan jatuh sakit atau terluka:
+ditampar, dipukul, ditendang, dijambak, dsb
+
+26
+
+
+Nomor 13.13 (MCD_ANK_KR,
+MCD_ANK_KF, MCD_ANK_KE,
+MCD_ANK_KS) (2)
+
+Contoh kekerasan emosional/psikis:
+
+•  Dibentak/diteriaki, jika responden dibentak atau
+diteriaki, dimarahi dengan suara keras dan
+dihardik
+
+• Dihina, atau direndahkan secara verbal
+
+Contoh pelecehan/kekerasan seksual, jika
+responden mengalami segala macam bentuk
+perilaku   yang berhubungan dengan seks dan
+dilakukan sepihak tanpa persetujuan responden,
+menimbulkan rasa malu, marah, benci, tersinggung,
+trauma, dan sebagainya
+
+27
+
+
+28
+

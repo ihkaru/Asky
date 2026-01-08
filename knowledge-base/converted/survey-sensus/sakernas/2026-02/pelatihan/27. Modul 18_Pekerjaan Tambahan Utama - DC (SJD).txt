@@ -1,0 +1,236 @@
+27
+
+MODUL 18 - PEKERJAAN TAMBAHAN UTAMA    -
+DEPENDENT CONTRACTOR (SJD)
+
+
+MODUL 18.
+
+PEKERJAAN TAMBAHAN UTAMA – DEPENDENT CONTRACTORS (SJD)
+
+Tujuan:
+
+� Modul ini hanya ditujukan untuk anggota rumah tangga berusia 15 tahun ke atas yang
+bekerja dan memiliki pekerjaan/usaha tambahan.
+
+� Tujuan  dari  modul  ini  adalah  untuk  mengidentifikasi  dependent  contractors  pada
+pekerjaan 
+utama tambahan, yaitu orang yang bekerja secara mandiri namun bergantung
+secara ekonomi dan/atau operasional kepada satu pihak tertentu untuk pekerjaan atau
+penghasilan utamanya.
+
+� Berdasarkan klasifikasi status dalam pekerjaan menurut ILO (ICSE-18):
+
+a)  Dependent contractor menempati posisi antara pekerja yang bekerja untuk orang lain
+
+(dependent worker) dan pekerja mandiri (independent worker).
+
+b)  Mereka menjalankan kegiatan ekonomi mereka dengan cara yang tampak seperti
+wiraswasta,  namun  dalam  praktiknya  memiliki  hubungan  kerja  yang  tidak
+sepenuhnya independen.
+
+2
+
+
+Nomor 18.1
+
+(SJD_REM_T)
+
+Tujuan:
+
+•  Menganalisis bentuk pengupahan yang
+diterma responden dari pekerjaan atau
+usaha tambahan utamanya,
+
+•  Membedakan antara pekerja digaji, pekerja
+mandiri, dan dependent contractors,
+
+•  Verifikasi status pekerjaan sebagai
+karyawan tetapi tidak menerima upah/gaji.
+
+Catatan:
+
+a)  SJD_REM_TA: Upah/gaji dalam bentuk uang
+
+b)  SJD_REM_TB: Pembayaran per satuan hasil/per pekerjaan yang diselesaikan
+
+c)  SJD_REM_TC: Komisi
+
+d)  SJD_REM_TD: Tip
+
+e)  SJD_REM_TE: Ongkos Jasa
+
+f)  SJD_REM_TF: Pembayaran dengan makanan atau akomodasi
+
+g)  SJD_REM_TG: Pembayaran dalam bentuk produk/barang
+
+h)  SJD_REM_TH: Borongan
+
+i)  SJD_REM_TI: Pembayaran tunai lainnya
+
+j)  SJD_REM_TJ: Tidak Dibayar
+
+•  Pertanyaan ini hanya ditanyakan kepada responden berusia 15 tahun ke atas dan sebelumnya 
+tercatat memiliki pekerjaan atau kegiatan
+usaha lain dengan status pekerjaannya sebagai buruh/karyawan/pegawai, membantu dalam usaha keluarga 
+atau rumah tangga, sebagai
+magang/praktik kerja dibayar, atau membantu anggota keluarga yang bekerja untuk orang lain.
+
+•  Jenis pembayaran yang dimaksud adalah yang diterima langsung oleh responden, bukan oleh pihak 
+ketiga/rumah tangga secara umum.
+
+•  Bentuk pembayaran dapat diisi “YA” pada lebih dari satu jenis pembayaran
+
+•  Konsep definisi sama dengan pertanyaan Nomor 10.14 (MJJ_REM_T).
+
+•  Jika pertanyaan Nomor 18.1.a sampai dengan Nomor 18.1.i semua berkode 2 (Tidak), maka 18.1.j 
+berkode 1 (Ya)
+
+3
+
+
+Nomor 18.2
+
+(SJD_SINGLE)
+
+Tujuan:
+
+•  Mengetahui ketergantungan pada satu/banyak pelanggan dalam menghasilkan pendapatan,
+
+•  Mengidentifikasi hubungan ketergantungan untuk menentukan dependent contractors,
+
+•  Mengarahkan responden ke pertanyaan identifikasi lanjutan dependent contractors.
+
+Catatan:
+
+•  Penjelasan konsep dan definisi mengenai pertanyaan ini sama
+dengan penjelasan pada pertanyaan Nomor 15.1 (MJD_SINGLE).
+
+4
+
+
+Nomor 18.3
+
+(SJD_SOURCE)
+
+Tujuan:
+
+•  Mengetahui cara pemilik usaha mendapatkan pelanggan,
+
+•  Mengetahui pekerja bergantung pada perantara sebelum mendapat akses ke pelanggan,
+
+•  Mengidentifikasi hubungan ketergantungan untuk menentukan dependent contractors,
+
+•  Mengarahkan responden ke pertanyaan identifikasi lanjutan dependent contractors.
+
+Catatan:
+
+•  Ditujukan untuk yang sebagian besar pendapatannya tak berasal dari satu pelanggan,
+
+•  Jawaban harus didasarkan pada pengalaman bagaimana responden biasanya menerima pelanggan.
+
+•  Penjelasan konsep dan definisi mengenai pertanyaan ini sama dengan penjelasan pada pertanyaan
+Nomor 15.2 (MJD_SOURCE).
+
+5
+
+
+
+Nomor 18.4
+
+(SJD_CONT)
+
+a.  Menetapkan harga produk atau jasa yang ditawarkan (SJD_CONT_A)
+
+b.  Menentukan di mana, kapan, atau bagaimana harus melakukan pekerjaan
+(SJD_CONT_B)
+
+c.  SELAIN KODE DI ATAS (SJD_CONT_C)
+
+Tujuan:
+
+•  Menilai sejauh mana kontrol atau kendali yang dimiliki perusahaan/perantara/orang
+terhadap kegiatan kerja responden.
+
+•  Mengidentifikasi  keberadaan  hubungan  kerja  yang  bergantung  (dependent
+
+relationship), sebagai dasar klasifikasi dependent contractors.
+
+•  Pertanyaan ini berperan penting dalam menentukan apakah responden merupakan
+
+dependent contractors, khususnya jika menjawab ‘YA’ pada 18.4.a atau 18.4.b.
+
+6
+
+
+Nomor 18.4
+
+(SJD_CONT)
+
+Catatan:
+
+a) Pertanyaan ini hanya ditanyakan kepada responden yang sebelumnya telah terindikasi memiliki
+ketergantungan terhadap satu pihak tertentu, berdasarkan jawaban pada pertanyaan SJD_SINGLE (Nomor
+18.2)   dan SJD_SOURCE (Nomor 18.3).
+
+b)  Responden yang menjawab 'Ya' pada pertanyaan 18.4.a atau 18.4.b akan dikategorikan sebagai 
+dependent
+contractors.
+
+c)  Istilah “perusahaan/perantara/orang” digunakan agar fleksibel sesuai dengan persepsi responden 
+terhadap
+pihak yang menjadi sumber penghasilan atau pekerjaan. Pewawancara disarankan untuk menggunakan
+istilah yang paling sesuai dengan pemahaman responden saat menyampaikan pertanyaan.
+
+d)  Pilihan jawaban mengacu pada situasi bagaimana perusahaan/perantara/orang mengendalikan 
+pekerjaan
+responden (misalnya cara mereka melakukan pekerjaan, harga jual, dll).
+
+e)  Pertanyaan 18.4.a dan 18.4.b dapat dinyatakan dalam kontrak tertulis maupun dinyatakan secara 
+lisan.
+
+f)  Pertanyaan 18.4.a merujuk pada situasi di mana harga barang/jasa ditentukan oleh 
+perusahaan/perantara/
+orang tempat responden bergantung. Hal ini tidak termasuk ketika harga bisa dinegosiasikan, 
+ditetapkan oleh
+undang-undang/peraturan, ditetapkan berdasarkan kesepakatan dengan perusahaan/perantara/orang, atau
+jika responden memiliki beberapa produk atau jasa dan memiliki kapasitas untuk menetapkan harga
+
+7
+
+
+Nomor 18.4
+
+(SJD_CONT)
+
+Catatan:
+
+g)  Pertanyaan 18.4.b mencakup situasi dimana perusahaan/perantara/orang yang menjadi tempat 
+bergantung
+responden mengendalikan aspek-aspek pengorganisasian pekerjaan, meliputi:
+
+1. Tempat bekerja:
+
+•  Perusahaan/perantara/orang memutuskan/membatasi dimana responden harus melakukan
+pekerjaannya. Mencakup tempat kerja (kantor pasar, dll), wilayah kerja (jalan/daerah tertentu), atau
+rute   yang diambil.
+
+2. Kapan pekerjaan harus dilakukan:
+
+•  Perusahaan/perantara/orang memutuskan kapan pekerjaan harus dilakukan, misalnya jam kerja
+
+sehari, serta responden tidak memiliki fleksibilitas untuk mengubah durasi tersebut.
+
+3. Bagaimana mekanisme pekerjaan:
+
+•  Situasi saat perusahaan/perantara/orang (yang menjadi tempat bergantung responden) tak hanya
+menentukan produk apa yang dihasilkan, tetapi juga bagaimana produk/jasa dihasilkan. Termasuk
+melibatkan pengawasan tertentu dalam pekerjaan itu.
+
+h)  Pertanyaan 18.4.c jika tidak temasuk dalam 18.4.a atau 18.4.b
+
+8
+
+
+9
+

@@ -1,0 +1,1141 @@
+01
+
+PENJELASAN UMUM
+SAKERNAS
+
+
+LATAR BELAKANG
+
+Survei Angkatan Kerja Nasional (Sakernas) merupakan survei yang dirancang khusus untuk
+
+mengumpulkan data ketenagakerjaan secara berkesinambungan.
+
+Data dan indikator ketenagakerjaan hasil Sakernas sangat penting bagi kelangsungan
+pembangunan dan dipergunakan secara luas untuk perencanaan, monitoring, dan evaluasi
+program pembangunan pemerintah khususnya bidang ketenagakerjaan di berbagai sektor.
+
+Dari Sakernas diperoleh estimasi data dan indikator pokok ketenagakerjaan seperti jumlah
+penduduk bekerja, jumlah pengangguran, Tingkat Pengangguran Terbuka (TPT), Tingkat
+Partisipasi  Angkatan  Kerja  (TPAK),  dan  lain-lain  di  tingkat  nasional,  provinsi,  dan
+kabupaten/kota.
+
+Beberapa indikator ketenagakerjaan hasil Sakernas juga dapat digunakan untuk keperluan
+pemantauan indikator Sustainable Development Goals (SDGs) dan Rencana Pembangunan
+Jangka Menengah Nasional (RPJMN).
+
+Hingga saat ini, Sakernas telah mengalami berbagai perubahan baik waktu pelaksanaan,
+level estimasi, cakupan, metodologi, maupun kuesioner.
+
+2
+
+
+SEJARAH SAKERNAS
+
+Penyelenggara BPS
+
+Dirancang khusus untuk mengumpulkan data ketenagakerjaan di Indonesia
+
+1976 Hingga SEKARANG
+
+o 1976: Sakernas pertama kali dilaksanakan di Indonesia
+
+o 1986: mulai rutin dilaksanakan dengan konsep ICLS ke-13
+
+o Seiring berjalannya waktu, Sakernas mengalami perubahan waktu pelaksanaan, level estimasi, 
+cakupan,
+
+metodologi, dan rancangan kuesioner.
+
+o 2011-2014 Sakernas dilaksanakan secara triwulanan
+
+o 2015-2025 Sakernas dilaksanakan secara semesteran (Februari dan Agustus)
+
+o Feb 2016: pengumpulan data konsep ICLS ke-13 dan ke-19
+
+o Ags 2020-Feb 2022 (pandemi Covid-19): pengumpulan data kembali konsep ICLS ke-13 saja karena ada
+penyederhanaan kuesioner
+
+o Feb 2023-Ags 2024 : pengumpulan data konsep ICLS ke-13 dan ke-19
+
+o Feb 2024 : dilakukan perubahan moda pengumpulan Computer-Assisted Personal Interviewing (CAPI).
+
+o Feb 2025-Feb 2026 : pengumpulan data konsep ICLS ke-13, ke-19 (yang disempurnakan), ke-20 dan 
+ke-21
+
+o Mulai tahun 2025 Sakernas akan dilaksanakan secara triwulanan (Februari, Mei, Agustus, dan 
+November)        3
+
+
+TUJUAN SAKERNAS FEBRUARI 2026
+
+UMUM:
+
+Menyediakan data pokok ketenagakerjaan yang berkesinambungan.
+
+KHUSUS:
+
+1.  Memperoleh estimasi jumlah penduduk bekerja dengan berbagai karakteristik
+pekerjaan, jumlah pengangguran dengan berbagai karakteristik sosial demografi,
+dan indikator ketenagakerjaan lainnya berdasarkan konsep ketenagakerjaan ICLS
+ke-13,  serta  perkembangannya  yang  representatif  di  tingkat  nasional  dan
+provinsi.
+
+2.  Memperoleh indikator ketenagakerjaan berdasarkan konsep ketenagakerjaan
+ICLS ke-19, 20, dan 21, seperti penduduk bekerja, pengangguran, tenaga kerja
+yang kurang termanfaatkan (labour underutilization), status pekerjaan mengikuti
+ICSE-18, pekerja/usaha pada kegiatan formal, dan indikator ketenagakerjaan
+lainnya.
+
+4
+
+
+CAKUPAN DAN LEVEL ESTIMASI
+
+
+Sakernas 2026 dilaksanakan 4 kali setahun yaitu di bulan Februari,
+Mei, Agustus, dan November 2025, di seluruh wilayah Indonesia (38
+provinsi dan 514 kab/kota)
+
+Moda Pendataan:
+
+CAPI
+
+
+Triwulanan
+
+Februari
+Mei
+Agustus
+
+7.740 SLS/
+
+77.400 Rumah Tangga
+
+7.740 SLS/
+
+77.400 Rumah Tangga
+
+30.780 SLS/
+
+307.800 Rumah
+
+Tangga
+
+Level Estimasi
+Provinsi
+
+Level Estimasi
+
+Provinsi
+
+Level Estimasi
+
+Kabupaten/Kota
+
+
+November    
+
+7.740 SLS/
+
+Level Estimasi
+
+
+77.400 Rumah Tangga
+
+Provinsi
+
+9
+
+
+A. Keterangan setiap anggota rumah tangga (ART)
+
+
+1. Nama ART;
+
+2. Jenis kelamin;
+
+3. Nomor Induk Kependudukan (NIK);
+
+4. Hubungan dengan kepala rumah
+tangga (KRT);
+
+5. Tanggal, bulan, dan tahun lahir;
+
+6. Umur;
+
+7. Tempat lahir;
+
+8. Migrasi seumur hidup; dan
+
+9. Kewarganegaraan.
+
+
+DATA YANG
+
+B. Keterangan anggota rumah tangga yang berumur 5 tahun ke atas, 5-17
+
+tahun, dan 15 tahun ke atas
+
+
+DIKUMPULKAN(1)
+
+1. Status perkawinan;
+
+2. Pendidikan dan Pelatihan;
+
+3. Migrasi Risen;
+
+4. Kesulitan Fungsional;
+
+5. Teknologi Informasi dan
+Komunikasi;
+
+6. Bekerja;
+
+7. Sementara Tidak Bekerja;
+
+8. Pekerjaan Pertanian;
+
+9. Pekerjaan Utama (Karakteristik,
+Tempat Kerja, Masa Kerja, dan
+Perjanjian Kerja);
+
+10.Pekerjaan Tambahan Utama
+(Karakteristik);
+
+11.Jam Kerja Seluruh Pekerjaan dan
+Situasi Pekerjaan; dan
+
+12.Kegiatan Lain.
+
+6
+
+
+
+DATA YANG
+DIKUMPULKAN(2)
+
+C. Keterangan anggota rumah tangga yang berumur 15 tahun ke atas saja
+
+1. Pekerjaan Utama (Pekerja Informal, Independent Worker Relationship, dan
+Status Tempat Kerja);
+
+2. Pekerjaan Tambahan Utama (Dependent Contractors);
+
+3. Kegiatan Mencari Pekerjaan dan Kesiapan Bekerja; dan
+
+4. Pengalaman Kerja di dalam dan luar negeri.
+
+D. Keterangan Rumah Tangga
+
+Sumber Pendapatan Rumah Tangga
+
+7
+
+
+PROSES BISNIS PENGUMPULAN DATA LAPANGAN(1)
+
+1.  Pemutakhiran dan Penarikan Sampel Sakernas Februari 2026
+
+□ Sakernas Februari 2026 akan menggunakan enumeration area Satuan Lingkungan Setempat
+(SLS). Kerangka sampel yang digunakan pada Sakernas Februari 2026 adalah Daftar SLS/NON
+SLS-SUB SLS biasa periode terupdate.
+
+□ Tahapan pemutakhiran/updating muatan SLS/NON SLS-SUB SLS dalam Sakernas Februari
+2026 dilakukan dalam dua tahapan yaitu mengidentifikasi keluarga, dan melakukan konversi
+dari keluarga menjadi rumah tangga.
+
+□ Standard Operational Procedure (SOP) tahap pemutakhiran dilaksanakan secara door to door.
+Petugas 
+Pendataan Lapangan (PPL) mengunjungi satu per satu bangunan tempat tinggal yang
+ada dalam cakupan SLS/NON SLS-SUB SLS untuk mengecek/mengonfirmasi keberadaan
+rumah tangga menggunakan moda CAPI dengan aplikasi FASIH.
+
+□ Setelah tahapan pemutakhiran/updating muatan blok sensus selesai dilaksanakan, 
+selanjutnya
+dilakukan  penarikan  sampel  rumah  tangga  menggunakan  aplikasi  FASIH  SM,  untuk
+menghasilkan daftar sampel rumah tangga.
+
+8
+
+
+PROSES BISNIS PENGUMPULAN DATA LAPANGAN(2)
+
+2. Pendataan rumah tangga sampel Sakernas Februari 2026
+
+PPL mengunjungi satu per satu rumah tangga sampel yang terdapat dalam daftar
+sampel rumah tangga (DSRT), kemudian melakukan wawancara langsung untuk
+memperoleh informasi setiap anggota rumah tangga dengan menggunakan moda
+CAPI pada aplikasi FASIH Pendataan
+
+SOP utama pendataan rumah tangga sampel adalah wawancara langsung/tatap
+muka. Prosedur ini berlaku di seluruh SLS sampel Sakernas Februari 2026. Namun
+jika wawancara tatap muka tidak dapat dilakukan, maka mitigasi pendataan rumah
+tangga sampel dilakukan dengan wawancara melalui telepon.
+
+9
+
+
+INSTRUMEN SAKERNAS FEBRUARI 2026
+
+No        Jenis Instrumen                Kegunaan               Petugas
+
+1    Peta WS                        Mengenali wilayah tugas            PML dan PPL
+
+
+2   E-Form SAK.FEB26-P              Daftar pemutakhiran muatan blok
+sensus
+
+3   E-Form SAK.FEB26-AK             Pendataan lengkap rumah tangga
+sampel
+
+PML dan PPL
+PML dan PPL
+
+
+4   Softfile Buku 1: Pedoman Teknis BPS
+
+Provinsi dan BPS Kabupaten/Kota
+
+5   Buku 2: Buku Pedoman Pendataan
+
+Sakernas Februari 2026
+
+6   Buku 3: Buku Pedoman Pemeriksaan
+
+Sakernas Februari 2026
+
+7   Buku 4: Buku Kode Sakernas Februari
+
+2026
+
+Pedoman teknis pelaksanaan Sakernas
+
+Februari 2026
+
+Pedoman pendataan Sakernas
+
+Februari 2026
+
+Pedoman pemeriksaan Sakernas
+
+Februari 2026
+
+Panduan pengkodean untuk kode KBLI,
+dan KBJI, jurusan pendidikan, dan jenis
+pelatihan/kursus
+
+Kepala BPS Provinsi dan
+Kepala BPS Kab/Kota
+PML dan PPL
+
+PML dan admin BPS
+
+Kab/Kota
+
+PML dan admin BPS
+
+Kab/Kota
+
+10
+
+
+JADWAL KEGIATAN SAKERNAS FEBRUARI 2026(1)
+
+
+PERSIAPAN
+
+KEGIATAN
+
+RENTANG WAKTU
+
+
+A  Penyusunan Instrumen
+
+B   Pengiriman Instrumen ke BPS Provinsi
+
+C  Workshop Intama
+
+D  Pelatihan Innas
+
+a. MOOC
+
+a. Kelas Interaktif/Pembelajaran Jarak Jauh (PJJ)
+
+E  Pelatihan Inda
+
+a. MOOC
+
+a. Kelas Interaktif/Pembelajaran Jarak Jauh (PJJ)
+F   Pelatihan Petugas Lapangan
+
+Oktober–November 2025
+
+21 November 2025
+
+24–28 November 2025
+
+26–28 November 2025
+
+1–5 Desember 2025
+
+2–5 Januari 2026
+
+6-12 Januari 2026
+
+13–23 Januari 2026
+
+11
+
+
+JADWAL KEGIATAN SAKERNAS FEBRUARI 2026(2)
+
+
+PELAKSANAAN LAPANGAN
+
+KEGIATAN
+
+RENTANG WAKTU
+
+
+A   Pemutahiran Muatan SLS (hingga Submitted by PPL)
+
+B   Pengawasan, Pemeriksaan dan Approved by PML Hasil
+
+Pemutahiran Muatan SLS
+
+C   Evaluasi dan Approval Data Hasil Pemutakhiran dan Penarikan
+
+Sampel oleh BPS Kabupaten/Kota
+
+24 Januari–7 Februari 2026
+
+24 Januari– 9 Februari 2026
+
+27 Januari–11 Februari 2026
+
+
+D  Pendataan Rumah Tangga Sampel (hingga Submitted by PPL)
+
+E   Pengawasan, Pemeriksaan dan Approved by PML Hasil
+
+Pendataan Rumah Tangga Sampel
+
+8–25 Februari 2026
+
+8–28 Februari 2026
+
+12
+
+
+PENGOLAHAN DATA
+
+JADWAL KEGIATAN SAKERNAS FEBRUARI 2026(3)
+
+KEGIATAN                         RENTANG WAKTU
+
+
+Evaluasi Anomali Data dan Approval Data Hasil Pendataan
+
+A   Rumah Tangga oleh BPS Kabupaten/Kota (meliputi pemeriksaan
+dan perbaikan konsistensi post-entry)
+
+Evaluasi Anomali Data, Evaluasi Indikator, dan Approval Data
+
+B   Hasil Pendataan Rumah Tangga oleh BPS Provinsi (meliputi
+
+pemeriksaan dan perbaikan konsistensi post-entry)
+
+C  Kompilasi data oleh Direktorat SIS
+
+D   Penyerahan data Sakernas dari Direktorat SIS ke Direktorat
+Statistik Duknaker
+
+E  Penyiapan data oleh PJK
+
+F  Penyusunan Penimbang
+
+16 Februari–3 Maret 2026
+
+2–9 Maret 2026
+
+10–12 Maret 2026
+
+13 Maret 2026
+
+16-17 Maret 2026
+
+25–31 Maret 2026
+
+13
+
+
+JADWAL KEGIATAN SAKERNAS FEBRUARI 2026(4)
+
+KEGIATAN                         RENTANG WAKTU
+
+EVALUASI DAN DISEMINASI
+
+A   Penyiapan bahan evaluasi data                                   1–3 April 2026
+
+B   Evaluasi Data Tahap I dengan Tim Sakernas BPS Provinsi                 6 April 2026
+
+C   Evaluasi dan Pembahasan Hasil di BPS RI                           1–30 April 2026
+
+D   Evaluasi Data Tahap II dengan Tim Sakernas BPS Provinsi                 14 April 2026
+
+E   Vicon hasil Sakernas Februari 2026                                 28 April 2026
+
+F   Pengiriman bahan rilis ke BPS Provinsi                              30 April 2026
+
+G   Press Release                                                 5 Mei 2026
+
+H   Penyusunan laporan/publikasi di BPS RI                            Mei–Juni 2026
+
+14
+
+
+KONSEP KETENAGAKERJAAN ICLS 13
+
+Penduduk
+
+
+Usia Kerja
+
+Bukan Usia Kerja
+
+
+Angkatan Kerja
+
+Bukan Angkatan Kerja
+
+Bekerja                                     Pengangguran
+
+
+Sedang
+Bekerja
+
+Sementara
+
+Tidak Bekerja
+
+Mencari
+Pekerjaan
+
+Mempersiapkan
+Usaha
+
+Putus Asa: merasa
+tidak mungkin
+mendapatkan
+pekerjaan
+
+Sudah punya
+pekerjaan tetapi
+belum mulai bekerja
+
+15
+
+
+KONSEP KETENAGAKERJAAN BERDASARKAN ICLS 19
+
+
+Diagram Ketenagakerjaan Berdasarkan ICLS 19
+
+Indikator Tenaga Kerja Kurang Termanfaatkan
+
+(Labor Underutilization)
+
+16
+
+
+PERBEDAAN KONSEP ICLS KE-13 DAN ICLS KE-19(1)
+
+Konsep dan Definisi                   ICLS ke-13                                 ICLS ke-19
+
+
+Bekerja
+
+Penganggur
+
+Kegiatan untuk memperoleh atau membantu
+memperoleh penghasilan atau keuntungan, minimal
+selama    1 (satu) jam dalam seminggu yang lalu (termasuk
+petani subsisten)
+
+Penduduk Tidak Bekerja dan:
+
+✓  SEMINGGU YANG LALU mencari pekerjaan (termasuk
+yang HANYA sedang menunggu hasil lamaran) , atau
+mempersiapkan suatu usaha.
+
+✓  Tidak mencari pekerjaan dengan alasan sudah
+
+diterima bekerja tetapi belum mulai bekerja.
+
+✓  Tidak mencari pekerjaan karena merasa tidak
+mungkin mendapat pekerjaan (putus asa).
+
+Kegiatan untuk memperoleh atau membantu
+memperoleh penghasilan atau keuntungan, minimal
+selama  1 (satu) jam dalam seminggu yang lalu (Tidak
+termasuk petani subsisten)
+
+Penduduk Tidak Bekerja dan :
+
+✓  SEBULAN YANG LALU AKTIF mencari pekerjaan/
+mempersiapkan suatu usaha, dan siap/bersedia
+bekerja dalam selang waktu 2 MINGGU KE DEPAN.
+
+✓ Tidak mencari pekerjaan karena sudah diterima
+bekerja tetapi belum mulai bekerja, dimulainya
+pekerjaan tersebut dalam kurun waktu < 3 BULAN KE
+DEPAN, dan saat ini siap/bersedia bekerja dalam
+waktu  2 MINGGU KE DEPAN
+
+✓  Tidak mencari pekerjaan karena merasa tidak
+mungkin mendapat pekerjaan (putus asa) TIDAK lagi
+
+termasuk pengangguran.                 17
+
+
+PERBEDAAN KONSEP ICLS KE-13 DAN ICLS KE-19 (2)
+
+Konsep dan Definisi                  ICLS ke-13                                ICLS ke-19
+
+
+Bukan Angkatan Kerja
+
+Mereka yang tidak bekerja dan tidak menganggur
+akan tetapi bersekolah, mengurus rumah tangga,
+atau melakukan kegiatan lainnya.
+
+a.  Angkatan kerja potensial (Potential Labour Force):
+
+✓ Mencari pekerjaan/ mempersiapkan usaha, namun
+belum bersedia/siap untuk segera memulai suatu
+pekerjaan.
+
+✓ Tidak mencari pekerjaan/ mempersiapkan usaha,
+namun mengaku bersedia/siap untuk segera
+memulai suatu pekerjaan. Termasuk yang merasa
+tidak mungkin mendapat pekerjaan (putus asa).
+
+b.  Penduduk yang menginginkan pekerjaan namun tidak
+mencari pekerjaan/ mempersiapkan usaha dan mengaku
+saat ini belum bersedia/siap untuk segera memulai
+suatu pekerjaan.
+
+c.  Penduduk yang tidak menginginkan pekerjaan.
+
+18
+
+
+PERBEDAAN KONSEP ICLS KE-13 DAN ICLS KE-19 (3)
+
+
+Konsep dan Definisi
+Setengah Penganggur
+
+ICLS ke-13
+
+Penduduk bekerja yang jam kerjanya kurang dari 35 jam
+seminggu:
+
+✓  Sedang mencari pekerjaan atau mempersiapkan
+
+usaha seminggu yang lalu
+
+✓  Tidak mencari pekerjaan karena putus asa atau
+sudah diterima bekerja tapi belum mulai bekerja
+dan masih mau menerima pekerjaan.
+
+ICLS ke-19
+
+Penduduk bekerja dengan jam kerja biasanya dalam
+seminggu dari seluruh pekerjaan kurang dari 40 jam
+seminggu dan menginginkan penambahan jam kerja dan
+siap/bersedia menambah jam kerja dalam rentang 2
+minggu   ke depan dan jam kerja tambahannya lebih dari
+nol.
+
+19
+
+
+TENTANG ICLS KE-20 DAN ICLS KE-21
+
+
+ICLS ke-20
+
+-  mengenai statistik hubungan kerja/status pekerjaan
+
+-  memperbarui International Classification of Status in
+Employment (ICSE) 1993
+
+-  memperkenalkan    kerangka    konseptual    dan
+pengukuran bentuk-bentuk baru dari hubungan kerja
+seperti dependent contractors.
+
+-  memberikan  gambaran  yang  lebih  jelas  mengenai
+hubungan  kerja  saat  ini  di  negara-negara  yang
+menerapkan resolusi ini, terutama di negara-negara di
+mana bentuk-bentuk baru dari hubungan kerja/status
+pekerjaan  berkembang  dengan  cepat  seperti  di
+Indonesia.
+
+ICLS ke-21
+
+-  mengenai statistik ekonomi informal
+
+-   memperbarui konsep statistik sektor informal dan
+pekerjaan  informal,  yang  menyesuaikan  dengan
+standar statistik tenaga kerja saat ini, serta standar
+statistik  ekonomi  seperti  System  of  National
+Accounts (SNA 2008), termasuk juga perubahan yang
+diharapkan dari SNA 2025 yang akan datang.
+
+-  memperluas pengukuran informalitas dari semua
+bentuk pekerjaan
+
+20
+
+
+INDIKATOR YANG AKAN DIHASILKAN
+
+  ICLS 13 & 19   ICLS 13 & 19  
+
+   ICLS 20 (detailing ICSE 18)       ICLS 21
+
+
+PENDUDUK
+USIA KERJA
+(PUK)
+
+  ICLS 13  
+
+•  Sekolah
+
+ANGKATAN
+KERJA
+
+BUKAN
+ANGKATAN
+KERJA
+
+BEKERJA
+
+  ICLS 13 & 19  
+
+PENGANGGURAN
+
+  ICLS 19  
+
+•  Angkatan kerja potensial
+
+STATUS PEKERJAAN
+
+□ Employer
+
+1.  Employer in Corporation
+
+2.  Employer in Household Market
+Enterprise
+
+□ Independent workers without employees
+
+3.  Owner-operators of corporations
+without Employee
+
+4.  Own-account workers in
+
+Household Market
+
+□ Employees
+
+5.  Permanent employees
+
+6.  Fixed-term employees
+
+7.  Short-term and casual employees
+
+8.  Paid apprentices, trainees and
+
+interns
+
+□  9.  Dependent Contractors
+
+□  10. Contributing family workers
+
+•  Informal Sector
+
+•  Informal Employment
+
+
+•  Mengurus Rumah
+Tangga
+
+•  Kegiatan lainnya
+
+•  Menginginkan pekerjaan tapi tidak mencari
+pekerjaan, tidak bersedia
+
+•  Tidak menginginkan pekerjaan
+
+21
+
+
+PERUBAHAN UMUM SAKERNAS NOVEMBER 2025 DAN FEBRUARI 2026(1)
+
+
+No    Topik/
+Konsep
+
+Sakernas November 2025                  Sakernas Februari 2026
+
+
+1  Perubahan
+Desain
+kuesioner
+
+1.  Narasi dalam kuesioner: November.
+
+2.  Rule validasi yang terkait dengan waktu
+menggunakan titik November 2025.
+
+1.  Narasi dalam kuesioner: Februari.
+
+2.  Rule validasi yang terkait dengan waktu
+menggunakan titik Februari 2026.
+
+3.  Penyesuaian narasi dan cara pengisian pada beberapa
+pertanyaan.
+
+4.  Renumbering nomor pertanyaan dalam modul karena
+adanya pengurangan pertanyaan.
+
+
+2  Sampel Rumah
+Tangga
+
+1.  Dari setiap SLS sampel Sakernas November 2025 yang
+telah dimutakhirkan pada kegiatan SUPAS 2025
+diambil sampel utama sebanyak 10 rumah tangga
+dan sampel cadangan sebanyak 3 rumah tangga.
+
+2.  Terdapat tata cara penggunaan sampel rumah tangga
+cadangan.
+
+1.  Sampel rumah tangga diperoleh dari hasil
+pemutakhiran Sakernas Februari 2026, dengan
+alokasi  sebesar 10 rumah tangga terpilih pada setiap
+SLS.
+
+2.  Tidak ada sampel rumah tangga Cadangan.
+
+
+3   Hasil Kunjungan  1.  Berhasil
+
+2.  Tidak bersedia diwawancara
+
+3.  Tidak ditemukan
+
+4.  Rumah tangga sampel tidak eligible (tidak memenuhi
+syarat)
+
+1.  Berhasil
+
+2.  Tidak bersedia diwawancara
+
+3.  Tidak ditemukan
+
+22
+
+
+PERUBAHAN UMUM SAKERNAS NOVEMBER 2025 DAN FEBRUARI 2026(2)
+
+
+No    Topik/
+
+Konsep
+
+Sakernas November 2025                  Sakernas Februari 2026
+
+
+4  Perubahan
+klasifikasi
+bidang keahlian
+jenjang SMK
+untuk
+digunakan pada
+Sakernas sesuai
+dengan
+nomenklatur
+terbaru di
+Kepmendikbudr
+istek Nomor
+244/M/2024,
+
+yang bisa
+diakses
+melalalui:
+http://s.bps.go.i
+d/Kepmendikbu
+dristek
+
+Terdiri dari Bidang Keahlian → Program Keahlian →
+
+Kompetensi Keahlian.
+
+Terdiri dari Bidang Keahlian → Program Keahlian →
+
+Konsentrasi Keahlian.
+
+23
+
+
+PERUBAHAN UMUM SAKERNAS NOVEMBER 2025 DAN FEBRUARI 2026(3)
+
+
+No    Topik/
+
+Konsep
+
+Sakernas November 2025                  Sakernas Februari 2026
+
+
+5   Ringkasan     Terdiri dari 3 poin akibat adanya prefill daftar ART
+
+berdasarkan hasil pemutakhiran SUPAS
+
+Terdiri dari 2 poin, tidak ada prefill daftar ART.
+
+
+6  Daftar Anggota
+
+Rumah Tangga
+
+Daftar ART prefill dari hasil pemutakhiran SUPAS yang
+
+kemudian dipastikan kembali pada saat pendataan.
+
+Tidak ada prefill daftar ART, seluruh ART diinput manual
+
+pada saat pendataan.
+
+24
+
+
+PERUBAHAN UMUM SAKERNAS NOVEMBER 2025 DAN FEBRUARI 2026(4)
+
+
+No    Topik/
+Konsep
+
+Sakernas November 2025                  Sakernas Februari 2026
+
+
+7  Perubahan/
+Pengurangan
+Pertanyaan
+
+1. Terdapat pertanyaan nomor 2.3 (DEM_CEK) dan 2.5
+(DEM_NAME2) yang digunakan untuk pengecekan
+keberadaan dan nama ART hasil prefill SUPAS.
+
+2. Modul 2 terdiri dari 12 pertanyaan.
+
+1.  Pertanyaan nomor 2.3 dan 2.5 yang sebelumnya
+digunakan untuk melakukan pengecekan ulang ART
+hasil prefill SUPAS dihapus.
+
+2.  Modul 2 berkurang menjadi 10 pertanyaan.
+
+
+8  Perubahan/
+Pengurangan
+Pertanyaan
+
+Jika tidak bisa mengisikan NIK isikan strip “-” atau
+“9999999999999998” -> berdasarkan hasil prefilled
+SUPAS
+
+Jika tidak bisa mengisikan NIK isikan
+“9999999999999997” -> jika tidak tahu digit terakhir
+adalah    angka 7
+
+25
+
+
+PERUBAHAN UMUM SAKERNAS NOVEMBER 2025 DAN FEBRUARI 2026(5)
+
+
+No    Topik/
+
+Konsep
+
+Sakernas November 2025                  Sakernas Februari 2026
+
+
+9  Perubahan/
+Pengurangan
+Pertanyaan
+
+Pertanyaan mengenai jam kerja aktual dalam seminggu
+terakhir dikumpulkan melalui pertanyaan tentang jumlah
+hari bekerja dan jumlah jam bekerja dalam seminggu
+pada pekerjaan utama, pekerjaan tambahan utama, serta
+seluruh pekerjaan (Pertanyaan 10.20, 17.10, dan 19.1).
+
+Pertanyaan mengenai jam kerja aktual dalam seminggu
+terakhir dikumpulkan dengan menanyakan jumlah jam
+bekerja setiap harinya selama 7 hari terakhir pada
+pekerjaan utama, pekerjaan tambahan utama, serta
+seluruh pekerjaan (Pertanyaan 10.20, 17.10, dan 19.1).
+
+26
+
+
+PERUBAHAN UMUM SAKERNAS NOVEMBER 2025 DAN FEBRUARI 2026(6)
+
+
+No    Topik/
+
+Konsep
+
+Sakernas November 2025                  Sakernas Februari 2026
+
+
+10  Perubahan/
+
+Pengurangan
+Pertanyaan
+
+Pertanyaan mengenai jam kerja aktual dalam seminggu
+terakhir dikumpulkan melalui pertanyaan tentang jumlah
+hari bekerja dan jumlah jam bekerja dalam seminggu
+pada pekerjaan utama, pekerjaan tambahan utama, serta
+seluruh pekerjaan (Pertanyaan 10.20, 17.10, dan 19.1).
+
+Pertanyaan mengenai jam kerja aktual dalam seminggu
+terakhir dikumpulkan dengan menanyakan jumlah jam
+bekerja setiap harinya selama 7 hari terakhir pada
+pekerjaan utama, pekerjaan tambahan utama, serta
+seluruh pekerjaan (Pertanyaan 10.20, 17.10, dan 19.1).
+
+27
+
+
+PERUBAHAN UMUM SAKERNAS NOVEMBER 2025 DAN FEBRUARI 2026(7)
+
+
+No    Topik/
+Konsep
+
+11  Perubahan/
+
+Pengurangan
+Pertanyaan
+
+Sakernas November 2025                   Sakernas Februari 2026
+
+Terapat empat pilihan jawaban pada pertanyaan 11.4.                                Terdapat
+perubahan redaksi
+pada pilihan
+jawaban (kode 4)
+dan terdapat
+tambahan pilihan
+jawaban (kode 5)
+pada pertanyaan
+11.4 .
+
+
+12  Perubahan/
+
+Pengurangan
+Pertanyaan
+
+Pertanyaan mengenai keinginan untuk mengubah kondisi
+pekerjaan ditujukan untuk pekerjaan utama saja.
+
+Pertanyaan mengenai keinginan untuk mengubah kondisi
+pekerjaan ditujukan untuk pekerjaan secara keseluruhan
+(tidak hanya pekerjaan utama saja).
+
+                                                                                                    
+     28
+
+
+
+UPAYA
+PENINGKATAN
+KUALITAS DATA
+SAKERNAS
+FEBRUARI 2026
+
+Pengumpulan Fenomena Ketenagakerjaan dan Data Pendukung
+
+✔ Kelengkapan fenomena ketenagakerjaan pada tingkat provinsi
+
+✔ Pengumpulan fenomena pada bulan Desember 2025-Februari 2026 dari sumber
+data terpercaya
+
+✔ Tujuan untuk memperoleh data dan informasi pendukung dalam memperkuat
+estimasi data ketenagakerjaan hasil Sakernas dan dapat digunakan sebagai acuan
+dalam melakukan evaluasi data
+
+✔ BPS Provinsi menyusun fenomena ketenagakerjaan di wilayahnya masing-masing
+yaitu fenomena terkait 17 sektor dan fenomena secara umum
+
+✔ BPS Provinsi membuat rangkuman fenomena provinsi untuk masing-masing sektor
+kemudian membuat indikasi/prakiraan kenaikan atau penurunan TPT untuk
+provinsi masing-masing
+
+✔ Rangkuman fenomena tersebut diinput pada link yang harus diisi oleh penanggung
+
+jawab Sakernas di provinsi masing-masing
+
+29
+
+
+Mengawal Kualitas Data Sakernas
+
+Evaluasi Anomali Data dan Kualitas Indikator Ketenagakerjaan:
+
+�  PML melakukan pemeriksaan hasil pendataan yang telah disubmit PPL. Jika ditemukan isian yang 
+tidak wajar atau
+tidak konsisten, maka harus berkoordinasi dengan PPL untuk meminta pengecekan ulang dan peribaikan 
+isian.
+
+�  Selama periode pendataan jika ada temuan ketidakwajaran/anomali hasil pendataan, ditindaklanjuti 
+dengan
+menginstruksikan PML agar berkoordinasi dengan PPL untuk memeriksa kembali dan memperbaiki isian 
+E-Form
+SAK.FEB26-AK pada aplikasi FASIH sesuai dengan temuan anomali yang diperoleh.
+
+�  Jika ada temuan ketidakwajaran/anomali hasil pendataan setelah berakhirnya periode pendataan, 
+maka Admin
+Kabupaten/Kota akan menindaklanjuti temuan tersebut dengan memperbaiki isian E-Form SAK.FEB26-AK 
+pada
+FASIH-SM sesuai dengan temuan anomali.
+
+�  Penanggung jawab Sakernas Kabupaten/Kota dan Provinsi memiliki kewenangan untuk menganalisis 
+atau
+mengevaluasi kualitas data/indikator ketenagakerjaan melalui aplikasi SQL-Lab.
+
+�  Setelah data clean, dilakukan evaluasi indikator oleh Admin Provinsi bersama dengan penanggung 
+jawab data
+
+Sakernas Provinsi.
+
+�  Dynamic Weighting Sakernas: memenuhi kebutuhan indikator tertimbang sebagai dasar evaluasi 
+keadaaan
+ketenagakerjaan di wilayah masing-masing.
+
+�  Evaluasi data dan indikator ketenagakerjaan bersama antara BPS Pusat dan BPS 
+Provinsi.
+
+30
+
+
+31
+

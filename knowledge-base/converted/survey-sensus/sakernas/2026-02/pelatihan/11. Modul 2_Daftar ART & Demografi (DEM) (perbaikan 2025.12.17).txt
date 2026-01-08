@@ -1,0 +1,648 @@
+12
+
+MODUL 2
+
+DAFTAR ART & DEMOGRAFI (DEM)
+
+
+Modul ini bertujuan untuk :
+
+▪ Mencatat semua ART agar tidak ada seorang pun yang terlewat.
+
+▪ Mengumpulkan informasi karakteristik demografi setiap ART.
+
+▪ Sebagai saringan untuk modul-modul selanjutnya bagi anggota
+rumah tangga yang berusia 5 tahun ke atas
+
+2
+
+
+DEM_STR
+
+Untuk:
+
+□ Memperkenalkan pewawancara
+
+□ Membangun hubungan awal
+
+□ Mengidentifikasi rumah tangga
+
+□ Meminta informasi lebih lanjut sebelum memulai wawancara.
+
+Bacakan
+
+3
+
+
+   DEM_CEK1;   DEM   CEK2       
+
+Bagian ini bertujuan untuk memastikan pencatatan
+lengkap seluruh ART agar tidak ada seorang pun yang
+terlewat. Langkah-langkah pengisian Daftar ART:
+
+1.  Tekan tombol '+' pada E-Form untuk menambahkan
+
+nama anggota rumah tangga.
+
+2. Isikan nama setiap ART.
+
+3. Setelah semua nama ART berhasil dimasukkan ke
+dalam daftar ART, tekan tombol 'Lihat' untuk
+melanjutkan pengisian data demografi dan detail
+setiap ART.
+
+4. Jumlah ART dalam Daftar Anggota Rumah Tangga
+harus sesuai dengan isian jumlah ART pada Blok
+Ringkasan Rincian 1. Apabila muncul pesan error
+"Jumlah ART tidak sama dengan isian Blok
+RINGKASAN Rincian 1", lakukan perbaikan isian pada
+Blok Ringkasan Rincian 1.
+
+4
+
+
+DEM_CEK1; DEM CEK2
+
++ KRT
+
++ ART 1
+
++ ART 2
+
++ ART 3
+
+Dst
+
+Perhatikan kriteria ART sesuai
+dengan hasil pertanyaan
+DEM_CEK1 dan DEM_CEK2
+
+untuk menentukan siapa yang
+harus dicatat atau tidak dicatat
+sebagai ART.
+
+Bacakan
+
+5
+
+
+Termasuk Anggota Rumah Tangga:
+
+1  Bayi yang baru lahir;
+
+Seseorang  yang sudah tinggal bersama rumah tangga tersebut selama 1 tahun atau lebih,
+
+2  meskipun belum berniat untuk menetap (pindah datang). Termasuk seseorang yang belum
+
+tinggal selama 1 tahun tetapi sudah meninggalkan rumahnya selama 1 tahun atau lebih;
+
+3 Seseorang yang tinggal bersama rumah tangga selama kurang dari 1 tahun tetapi berniat
+
+untuk menetap (pindah datang);
+
+Pembantu rumah tangga, tukang kebun, atau sopir yang tinggal dan makan
+bergabung dengan rumah tangga majikan;
+
+Kepala Rumah Tangga/ART lainnya yang bekerja di tempat lain (tidak punya
+tempat  tinggal  tetap),  tidak  pulang  setiap  hari  tapi  pulang  secara periodik
+(kurang dari 1 tahun), seperti pelaut, pilot, sopir antar pulau, pedagang antar
+pulau, pekerja tambang, dsb; dan
+
+Seseorang  yang  bersekolah  SD/SMP/SMA  atau  yang  sederajat,  yang
+
+tinggal di tempat lain (kos, boarding school, pondok pesantren).
+
+6
+
+
+Tidak termasuk Anggota Rumah Tangga :
+
+Seseorang yang sudah bepergian selama 1 tahun atau lebih, meskipun belum jelas
+akan pindah;
+
+2   Seseorang yang bepergian selama kurang dari 1 tahun tetapi berniat untuk pindah;
+
+3  Pembantu rumah tangga yang tidak tinggal di rumah tangga majikan;
+
+4  Seseorang yang sedang kuliah (diploma/universitas) yang
+tinggal di tempat lain (misalnya: kos, asrama, kontrak, dll); dan
+
+KRT/ART yang bekerja dan memiliki tempat tinggal tetap di
+
+5  tempat lain dan tidak pulang secara reguler/rutin minimal sekali
+
+dalam seminggu.
+
+7
+
+
+Catatan
+
+1  Jika diketahui seorang suami mempunyai istri lebih dari satu, maka ia harus dicatat di
+salah satu rumah istri yang lebih lama ditinggali. Bila diketahui lamanya tinggal bersama
+
+istri-istrinya sama, maka ia dicatat di rumah istri yang paling lama dinikahi.
+
+2 Seseorang yang bekerja di tempat lain (di luar SLS/NON SLS-SUB SLS), tidak memiliki
+tempat tinggal tetap, dan tidak pulang setiap hari tapi pulang secara periodik (kurang
+
+dari 1 tahun), maka ia dicatat di rumah tangganya, seperti:
+
+a) Orang yang bekerja sebagai petani dan tinggal di saung,
+tetapi pulang ke tempat tinggalnya setiap bulan;
+
+b) Orang yang bekerja sebagai buruh bangunan dan tinggal
+di  bedeng/kontainer,  tetapi  pulang  ke  tempat  tinggal
+sebulan sekali;
+
+c)  Orang yang bekerja sebagai sopir antar pulau dan tinggal
+di  terminal  atau  di  kendaraannya,  tetapi  pulang  secara
+periodik (kurang dari 1 tahun).
+
+
+Contoh:
+
+
+Astuti-Jakarta
+
+Astuti tinggal di Cipinang, Jakarta
+Timur. Dia bekerja di BPS Pusat.
+
+Setiap hari Sabtu dan Minggu,
+Astuti "pulang" ke rumah orang
+tuanya di Banten. Dalam kasus ini
+Astuti dicatat sebagai ART di
+Banten.
+
+Pulang ke Banten setiap
+
+Sabtu dan Minggu
+
+
+Reza-Jakarta
+
+Reza adalah suami dari Bu Sarah yang
+bekerja dan kos di Jakarta. Bu Sarah dan
+anak-anaknya tinggal di Solo, Jawa
+Tengah.   Sebulan sekali Reza pulang ke
+Solo untuk menemui keluarganya, maka ia
+tidak dicatat sebagai KRT di Solo karena
+tidak rutin pulang minimal seminggu sekali.
+
+Pulang ke Solo setiap
+bulan
+
+
+Aturan Baku Susunan ART …1)
+
+1   Kepala Rumah Tangga (KRT);
+
+2   Istri/suami/pasangan KRT;
+
+3  Anak kandung yang belum menikah (diurutkan dari yang tertua);
+
+4   Anak tiri/angkat yang belum menikah (diurutkan dari yang tertua);
+
+5   Anak kandung/tiri/angkat yang sudah bercerai (tanpa anak);
+
+6   Anak kandung yang sudah menikah diikuti dengan pasangannya
+dan anak-anaknya;
+
+7   Anak tiri/angkat yang sudah menikah diikuti dengan
+
+pasangannya dan anak-anaknya;
+
+8  Anak kandung/tiri/angkat yang sudah bercerai, diikuti anak-anaknya;
+
+10
+
+
+Aturan Baku Susunan ART …2)
+
+9  Orang tua/mertua KRT diikuti pasangannya dan anak-anaknya;
+
+10  Orang tua/mertua KRT yang tanpa pasangan;
+
+11   Famili lain yang sudah menikah diikuti pasangannya dan anak-anaknya;
+
+12  Famili lain yang tanpa pasangan;
+
+13  Pembantu/sopir/tukang  kebun  yang  sudah
+menikah diikuti pasangannya dan anak-anaknya;
+
+14  Pembantu/sopir/tukang kebun yang tanpa pasangan;
+
+15  Lainnya yang sudah menikah diikuti pasangannya dan anak-
+anaknya; dan
+
+16  Lainnya yang tanpa pasangan.
+
+11
+
+
+
+ DEM_INTRO 
+
+Bacakan
+
+Saya akan mengajukan beberapa pertanyaan
+untuk seluruh anggota rumah tangga
+
+Nomor 2.1 PPNO (Nomor Urut Anggota Rumah Tangga)
+
+PPNO
+
+Isian pertanyaan ini akan terisi otomatis berdasarkan Daftar ART
+dan tidak bisa diedit.
+
+12
+
+
+Nomor 2.2 DEM_NAME1 (NAMA ANGGOTA RUMAH TANGGA)
+
+DEM_NAME1
+
+Isian pertanyaan ini akan terisi otomatis berdasarkan Daftar ART
+dan tidak bisa diedit.
+
+13
+
+
+  Nomor  2.3  DEM_INFO     
+
+Pertanyaan ini bertujuan untuk mencatat nama ART
+yang memberikan jawaban terhadap pertanyaan-
+pertanyaan lebih lanjut untuk setiap ART.
+
+14
+
+
+  Nomor  2.4  DEM-SEX    
+
+□ Tanyakan jenis kelamin ART
+
+□ Pilih kode 1 jika “laki-laki” dan kode 2 jika “perempuan”.
+
+15
+
+
+
+!
+
+PENTINGNYA
+ISIAN JENIS
+KELAMIN
+
+Kesalahan pada
+keterangan jenis
+kelamin sangat fatal
+akibatnya pada
+kualitas data. Oleh
+karena itu JANGAN
+MENDUGA JENIS
+
+KELAMIN seseorang
+berdasarkan
+namanya.
+
+Jenis kelamin KRT
+dan pasangannya,
+atau seorang ART
+dengan pasangannya
+
+HARUS BERBEDA.
+
+2
+
+Misalnya, di daerah
+Jawa Barat sering
+ditemukan yang
+bernama “Endang”
+adalah laki-laki, “Budi”
+bisa saja berjenis
+kelamin perempuan,
+dan “Agustina” tidak
+selalu berjenis kelamin
+perempuan.
+
+16
+
+
+ Nomor  2.5  DEM_NIK   
+
+� Nomor Induk Kependudukan (NIK) adalah nomor identitas tunggal yang bersifat unik dan
+melekat pada setiap penduduk Indonesia.
+
+� NIK tercantum pada berbagai dokumen kependudukan seperti Kartu Tanda Penduduk
+
+(KTP), Kartu Keluarga (KK), Akta Kelahiran, atau dokumen resmi lainnya.
+
+� NIK ini berlaku untuk Warga Negara Indonesia (WNI dan Warga Negara Asing (WNA)
+yang memiliki Izin Tinggal Terbatas (KITAS) atau Izin Tinggal Tetap (KITAP).
+
+17
+
+
+ Nomor  2.5  DEM_NIK   
+
+NIK mengandung informasi penting mengenai identitas kependudukan seseorang
+Perhatikan karakteristik NIK yang valid:
+
+•  NIK adalah 16 digit angka unik tanpa karakter lain (huruf, simbol, dll.)
+
+•  Tidak diawali dengan angka "0“
+
+•  Enam digit pertama (digit 1-6) mengandung kode wilayah penerbitan NIK atau kode
+wilayah tempat lahir penduduk.
+
+•  Digit ke-7 dan ke-8 menunjukkan tanggal lahir. Perhatikan bahwa untuk perempuan, nilai
+tanggal lahir ini biasanya ditambah 40 (misalnya, tanggal 1 Januari untuk perempuan
+menjadi 41).
+
+•  Digit ke-9 dan ke-10 menunjukkan bulan lahir (01-12).
+
+•  Digit ke-11 dan ke-12 menunjukkan tahun lahir dua digit terakhir.
+
+18
+
+
+ Nomor 2.5 DEM_NIK  
+
+Instruksi Pengisian:
+
+1.  Prioritas utama adalah mengisikan NIK persis seperti yang tercantum pada dokumen resmi
+penduduk. NIK yang tercantum pada KTP, KK, Akta Kelahiran, atau KITAS/KITAP adalah NIK
+yang sah secara hukum, terlepas dari anomali strukturnya.
+
+2. Pada beberapa pertanyaan telah dipasang fitur validasi dasar untuk memastikan petugas
+tidak melakukan kesalahan dalam pengisian NIK. Berdasarkan struktur NIK yang berlaku di
+Indonesia, pengecekan konsisten NIK akan dilakukan pada isian jenis kelamin dan tanggal
+lahir.   Jika NIK yang diinput tidak sesuai format atau tidak valid, akan muncul pesan
+peringatan (warning) pada E-Form. Dalam hal ini, petugas wajib memastikan kembali bahwa
+NIK yang diisikan sudah sesuai dengan dokumen resmi milik responden.
+
+3. Apabila memang terjadi anomali struktur NIK, segera berikan keterangan di bagian catatan
+E-Form mengenai anomali NIK tersebut. Contoh catatan: NIK tidak sesuai pola tanggal lahir
+namun sudah sesuai KTP.
+
+4.  Jika terdapat perbedaan NIK yang tercatat pada KK, KTP atau dokumen kependudukan
+
+lainnya, maka yang dicatat adalah NIK yang tercatat pada KK.
+
+5. Jika NIK tidak dapat diperoleh atau tidak tercantum pada dokumen resmi (misalnya, untuk
+anak yang baru lahir dan belum didaftarkan, atau dokumen rusak/hilang), PPL mengisikan
+
+9999999999999997.                                                   19
+
+
+
+Nomor 2.6 DEM_ALASN
+
+Apabila NIK tidak terisi, tanyakan alasan
+utamanya kepada responden dan pilih
+salah satu jawaban yang sesuai.       3
+
+1  Dokumen hilang/rusak adalah kondisi ketika
+dokumen yang memuat NIK hilang atau rusak,
+bisa  karena  terbakar,  sobek,  terkena  banjir,
+dicuri, dll.
+
+2  Belum/tidak  punya  KK/KTP  adalah  kondisi
+ketika responden belum mempunyai NIK karena
+masih   dalam   proses   pembuatan   atau
+responden memang benar-benar tidak punya
+NIK pada dokumen kependudukannya (bukan
+KTP-el).
+
+KK atau KTP ada di tempat lain adalah kondisi
+ketika responden tidak dapat menunjukkan dokumen
+kependudukan karena KK/KTP berada di tempat lain
+misalnya di kampung halaman.
+
+4   Lainnya,  tuliskan  adalah  kondisi  ketika  responden  tidak  dapat  menunjukkan
+dokumen kependudukan karena alasan lainnya. Misalnya, responden menolak
+untuk  menunjukkan  dokumen  kependudukan.  Isikan  dengan  jelas  alasan
+responden pada tempat yang telah disediakan. Jika jawaban responden sudah
+
+termasuk pada salah satu dari kode 1 s.d 3, maka kode 4 tidak boleh dipilih.
+
+20
+
+
+
+Nomor 2.7 DEM_REL ……1)
+
+Kepala Rumah Tangga (KRT) adalah salah
+
+01   seorang dari ART yang bertanggung jawab
+atas kebutuhan sehari-hari rumah tangga
+atau orang yang dituakan/dianggap/ditunjuk
+sebagai KRT.
+
+Istri/suami adalah istri/pasangan dari KRT
+
+02   (jika KRT laki-laki) atau suami/pasangan
+
+dari KRT (jika KRT perempuan).
+
+03   Anak kandung adalah anak biologis dari KRT.
+Anak tiri/angkat
+
+Anak tiri adalah anak dari suami atau istri
+
+04     KRT yang bukan hasil perkawinan dengan
+KRT.
+
+Anak angkat adalah anak orang lain yang
+diambil/dirawat sebagai anak sendiri, baik
+yang sah secara hukum maupun tidak.
+
+Tanyakan hubungan ART dengan
+KRT dan pilih kode yang sesuai pada
+E-Form SAK.FEB26-AK.
+
+21
+
+
+Nomor 2.7 DEM_REL ……2)
+
+
+Menantu adalah suami/istri dari anak
+
+05     kandung, anak tiri, atau anak angkat.        10
+
+Cucu adalah anak dari anak kandung, anak
+
+06    tiri, atau anak angkat.
+
+Orang tua/mertua adalah bapak/ibu dari
+
+07     KRT atau bapak/ibu dari istri/suami KRT.
+
+Famili lain adalah orang-orang yang ada
+
+08    hubungan famili/keluarga dengan KRT
+
+atau dengan istri/suami KRT, misalnya        11
+
+adik, kakak, keponakan, bibi, paman, ipar,
+
+kakek, dan nenek.
+
+Pembantu rumah tangga adalah
+
+09      seseorang yang bekerja sebagai pembantu
+yang menginap dan makan di rumah
+tangga tersebut dengan menerima
+
+upah/gaji baik berupa uang atau barang.
+
+Sopir/tukang kebun adalah
+seseorang yang bekerja
+sebagai sopir/tukang kebun
+termasuk satpam yang
+menginap dan makan di
+rumah tangga tersebut
+dengan menerima upah/gaji
+baik berupa uang atau
+barang.
+
+Lainnya (seseorang yang tidak
+ada hubungan dengan KRT)
+adalah seseorang yang tidak
+ada hubungan famili dengan
+KRT atau istri/suami KRT,
+seperti mantan menantu,
+orang yang mondok dengan
+makan (indekos).
+
+22
+
+
+  Nomor  2.8  DEM_BTH    
+
+Jika responden hanya mengetahui
+tahun kelahirannya, maka isikan
+tahunnya sedangkan tanggal dan bulan
+kelahiran diisi 97.
+
+Jika responden tidak mengetahui
+tanggal, bulan, dan tahun kelahirannya
+maka tanggal, bulan, dan tahun
+kelahirannya diisi 97/97/9997.
+
+•  Informasi tanggal, bulan, dan tahun lahir setiap ART sangat penting untuk meningkatkan
+
+akurasi pencatatan umur.
+
+•  Pengisian data harus didasarkan pada kalender Masehi.
+
+•  Tanyakan dan isikan tanggal, bulan, dan tahun kelahiran responden secara lengkap.
+
+•  Pastikan untuk mendapatkan informasi ini langsung dari responden atau dokumen yang
+sah (misalnya, akta kelahiran, kartu keluarga) jika memungkinkan.
+
+23
+
+
+  Nomor  2.9  DEM_AGE     
+
+Isikan umur responden pada ulang tahun
+terakhir ke dalam kotak yang tersedia.
+
+Perhitungan umur didasarkan pada
+tanggal, bulan, dan tahun pada saat
+pendataan dikurangi dengan tanggal,
+bulan,  dan tahun lahir pada Pertanyaan
+Nomor 2.8, dengan pembulatan ke
+bawah.
+
+Untuk ART berumur kurang dari 1 tahun, isikan
+“0” pada Pertanyaan Nomor 2.9 sedangkan ART
+yang berumur 98 tahun atau lebih, isikan “98”.
+
+24
+
+
+Catatan:
+
+⮚ Jika tanggal kelahiran tidak diketahui dan bulan lahir sama dengan bulan
+pendataan, maka dianggap sudah berulang tahun.
+
+! Umur harus diisi meskipun merupakan perkiraan terbaik
+
+⮚ Jika responden tidak dapat memberikan perkiraan umur secara langsung,
+PPL dapat membantu dengan mengaitkan pada peristiwa penting yang
+dikenal umum.
+
+
+ Nomor 2.10 MRT   
+
+•  Kondisi aktual status perkawinan responden di lapangan bisa saja berbeda
+dengan informasi yang tercantum pada dokumen kependudukan seperti KTP
+atau KK).
+
+•  Penting untuk selalu memverifikasi isian di KTP/KK dengan keterangan dan
+pengakuan dari responden.
+
+26
+
+
+     Nomor      2.10      MRT                
+
+Kode 1: BELUM KAWIN
+
+Cukup Jelas
+
+Kode 2: KAWIN
+
+Status  dari  mereka  yang  terikat
+dalam   perkawinan   pada   saat
+pendataan,  baik  tinggal  bersama
+maupun terpisah. Dalam hal ini tidak
+saja mereka yang kawin sah secara
+hukum (adat, agama, negara) tetapi
+juga mereka yang oleh masyarakat
+sekelilingnya   dianggap   sebagai
+suami-istri.
+
+27
+
+
+     Nomor      2.10      MRT                
+
+Kode 3: CERAI HIDUP
+
+
+Kode 4: CERAI MATI
+
+Status dari mereka
+yang suami/istrinya
+telah   meninggal
+dunia  dan  belum
+kawin lagi.
+
+Status dari mereka yang telah berpisah sebagai
+suami istri karena bercerai dan belum kawin lagi.
+
+• Termasuk   mereka   yang   mengaku   cerai
+
+walaupun belum resmi secara hukum.
+
+• Tidak  termasuk  mereka  yang  hanya  hidup
+terpisah   tetapi   masih   berstatus   kawin,
+misalnya  suami/istri  yang  ditinggalkan  oleh
+istri/suami  ke  tempat  lain  karena  sekolah,
+bekerja,   mencari   pekerjaan,   atau   untuk
+keperluan lain.
+
+• Wanita  yang  pernah  hamil/memiliki  anak
+tetapi  mengaku  belum  pernah  kawin,  maka
+status   perkawinan   dianggap   cerai   hidup,
+sedangkan   yang   mengacu   kawin,   maka
+
+dianggap berstatus kawin.           28
+
+
+29
+

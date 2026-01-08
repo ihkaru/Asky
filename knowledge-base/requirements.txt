@@ -1,0 +1,12 @@
+# Docling - PDF to Markdown converter by IBM
+docling>=2.0.0
+
+# RAG Framework (pilih salah satu)
+llama-index>=0.10.0
+llama-index-readers-docling>=0.1.0
+
+# Optional: for better OCR support
+# pip install "docling[easyocr]"
+
+# Optional: for chunking dengan embedding
+# sentence-transformers>=2.2.0

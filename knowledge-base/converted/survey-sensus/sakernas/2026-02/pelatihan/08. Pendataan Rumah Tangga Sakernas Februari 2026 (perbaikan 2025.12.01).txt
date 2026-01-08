@@ -1,0 +1,187 @@
+08
+
+PENDATAAN RUMAH TANGGA
+SAKERNAS FEBRUARI 2026
+
+
+Mekanisme Pendataan
+
+Mekanisme utama pendataan rumah tangga
+sampel adalah dengan wawancara tatap muka.
+
+Mekanisme mitigasi pendataan rumah tangga
+
+sampel adalah wawancara dengan telepon.
+
+2
+
+
+Mekanisme Utama
+
+Pendataan Sakernas
+Februari 2026
+
+Wawancara Tatap Muka
+
+
+TAHAPAN WAWANCARA LANGSUNG/TATAP MUKA(1)
+
+a.  PPL mengunjungi rumah tangga yang tercantum pada daftar tugas/assignment aplikasi FASIH 
+Pendataan di
+SLS terpilih Sakernas,
+
+b. PPL melakukan wawancara tatap muka dengan setiap responden menggunakan E-Form SAK.FEB26-AK.
+
+1.  PPL  diutamakan  menggunakan  bahasa  Indonesia  dalam  wawancara,  dengan  membacakan  teks
+pertanyaan yang terdapat dalam E-Form SAK.FEB26-AK;
+
+2.  Bahasa daerah/bahasa yang bersesuaian dapat digunakan apabila responden tidak dapat 
+berkomunikasi
+menggunakan bahasa Indonesia. Wawancara dengan bahasa ini harus dilakukan tanpa mengubah makna
+dan maksud dari pertanyaan dalam E-Form SAK.FEB26-AK;
+
+3.  Wawancara dilakukan secara berurutan sesuai dengan nomor pertanyaan di E-Form SAK.FEB26-AK untuk
+setiap anggota rumah tangga (ART). Wawancara untuk satu ART akan dilakukan dengan menanyakan
+seluruh pertanyaan dari awal hingga akhir sesuai dengan aturan validasi yang berlaku pada aplikasi 
+FASIH.
+Setelah  pengisian  satu  ART  selesai  dilakukan,  wawancara  dilanjutkan  ke  ART  berikutnya  
+dengan
+mekanisme yang sama. PPL harus memperhatikan alur pertanyaan dan pengisian agar tidak ada
+pertanyaan yang terlewat;
+
+4.  Pengisian jawaban harus mengikuti petunjuk dalam E-Form SAK.FEB26-AK dan konsep definisi 
+pertanyaan
+yang digunakan dalam Sakernas;
+
+5.  Penggalian informasi lebih lanjut (probing) dengan pertanyaan pembantu di luar pertanyaan yang 
+ada
+
+dalam E-Form SAK.FEB26-AK dapat dilakukan, sepanjang masih dalam batasan untuk mendapatkan
+
+jawaban yang tepat/akurat sesuai dengan konsep definisi pertanyaan dalam E-Form SAK.FEB26-AK;    4
+
+
+TAHAPAN WAWANCARA LANGSUNG/TATAP MUKA(2)
+
+c.  PML mendampingi PPL dalam melakukan pendataan rumah tangga, khususnya pada awal periode 
+pendataan, untuk
+memantau kualitas pendataan;
+
+d.  Setelah wawancara selesai dilakukan, PPL memeriksa kelengkapan, kewajaran, dan konsistensi 
+isian E-Form SAK.FEB26-
+
+AK. Isian hasil pendataan setiap rumah tangga yang telah diperiksa tersebut kemudian dikirim 
+(submit) ke PML;
+
+e.  PML  mengisikan  kode  jawaban  beberapa  pertanyaan  dalam  E-Form  SAK.FEB26-AK  yang  
+menjadi  kewajibannya
+(diantaranya: kode jurusan pendidikan, jenis pelatihan/kursus/training, KBLI, dan KBJI). PML juga 
+bertugas memeriksa
+kelengkapan, kewajaran, dan konsistensi isian seluruh E-Form SAK.FEB26-AK dari PPL;
+
+f.  Jika isian E-Form SAK.FEB26-AK sudah memenuhi unsur kelengkapan, kewajaran, dan konsistensi, 
+PML dapat melakukan
+persetujuan data (approve). Jika masih terdapat kesalahan isian E-Form SAK.FEB26-AK, PML dapat 
+mengembalikan isian
+E-Form SAK.FEB26-AK kepada PPL untuk diperbaiki (reject). Reject data harus disertai dengan catatan 
+hasil pemeriksaan;
+
+g.  Penanggung jawab Sakernas Kabupaten/Kota melakukan evaluasi kewajaran hasil pendataan melalui 
+SQL lab;
+
+h.  Selama periode pendataan, jika ada temuan ketidakwajaran/anomali hasil pendataan, penanggung 
+jawab Sakernas
+Kabupaten/Kota  menginstruksikan  kepada  PML  agar  mengembalikan  isian  E-Form  SAK.FEB26-AK  
+yang  berisi
+ketidakwajaran kepada PPL untuk diperbaiki (reject). Kemudian, PPL kembali memeriksa dan 
+memperbaiki isian E-Form
+SAK.FEB26-AK pada aplikasi FASIH sesuai dengan temuan anomali yang diperoleh;
+
+i.  Jika diperlukan, PML dapat meminta PPL melakukan kunjungan ulang untuk memperbaiki isian E-Form 
+SAK.FEB26-AK.
+
+5
+
+
+Mekanisme Mitigasi
+
+Pendataan Sakernas
+Februari 2026
+
+Jika proses wawancara tatap muka tidak
+dapat dilakukan, PPL dapat melakukan
+pendataan melalui wawancara telepon.
+
+
+MITIGASI PENDATAAN DENGAN TELEPON(1)
+
+a.  PPL melaporkan kepada PML keberadaan sampel rumah tangga yang
+tidak dapat diwawancara secara tatap muka;
+
+b.  PML melaporkan perubahan metode wawancara kepada Ketua Tim
+Sakernas  BPS  Kabupaten/Kota  melalui  Berita  Acara  Perubahan
+Metode  Wawancara  yang  ditandatangani  oleh  PPL  dan  PML
+(Lampiran 3);
+
+c.  PPL  mencari  informasi  nomor  telepon  responden  melalui
+Ketua/Pengurus  SLS,  atau  langsung  mengunjungi  rumah  tangga
+sampel;
+
+d. PPL berkoordinasi dengan pegawai organik BPS untuk menghubungi
+responden melalui telepon. PPL dapat memperkenalkan diri,
+menjelaskan  secara  singkat  tentang  Sakernas  Februari  2026,
+menginformasikan perkiraan durasi wawancara, dan menyepakati
+waktu wawancara. Di awal percakapan tersebut perlu diinformasikan
+kepada responden agar menyiapkan Kartu Keluarga atau dokumen
+lainnya yang memuat informasi NIK seluruh anggota rumah tangga
+sebelum wawancara melalui telepon untuk pengisian E-Form
+SAK.FEB26-AK dilakukan;
+
+7
+
+
+MITIGASI PENDATAAN DENGAN TELEPON(2)
+
+e.  Pada waktu yang telah disepakati, PPL menghubungi responden
+melalui  telepon  untuk  melakukan  wawancara  dengan   E-Form
+SAK.FEB26-AK.  Tata  cara  pengisian  dan  konsep  definisi  yang
+digunakan sama dengan ketika wawancara secara tatap muka;
+
+f.  Usahakan  wawancara  selesai  dalam  satu  waktu  telepon.  Jika
+responden menginginkan wawancara dilanjutkan di lain waktu, maka
+PPL dapat memfasilitasi dengan memperhatikan periode pendataan
+Sakernas Februari 2026;
+
+g.  Jika  responden  menolak  diwawancara  melalui  telepon,  PPL
+melaporkan kepada PML. Kemudian, PML meneruskan laporan ke
+BPS Kabupaten/Kota untuk ditindaklanjuti dengan pembuatan Berita
+Acara Nonrespon Rumah Tangga (Lampiran 1).
+
+8
+
+
+CATATAN
+
+Jika seluruh sampel rumah tangga dalam satu
+Satuan Lingkungan Setempat tidak dapat
+diwawancara, baik secara tatap muka maupun
+melalui telepon (misal: tertimpa bencana/force
+majeure sehingga tidak dapat diperoleh informasi
+nomor telepon responden tersebut atau tidak
+memungkinkan wawancara melalui telepon),
+maka      PPL melaporkan ke PML, kemudian PML
+melaporkan ke BPS Kabupaten/Kota untuk
+dibuatkan Berita Acara Nonrespon Satuan
+Lingkungan Setempat (Lampiran 2).
+
+9
+
+
+Diagram Alur
+Tahapan Pendataan
+
+10
+
+
+11
+

@@ -1,0 +1,207 @@
+16
+
+MODUL 7
+BEKERJA (ATW)
+
+
+BEKERJA-EMPLOYED, AT WORK (7.1-7.3)
+
+Tujuan Pertanyaan
+
+•  Sebagai awal dari pertanyaan-pertanyaan yang ditujukan untuk menetapkan status
+
+angkatan kerja responden
+
+•  Untuk memperoleh informasi kegiatan bekerja/berusaha dalam kurun waktu seminggu
+terakhir
+
+Konsep Definisi
+
+Seminggu terakhir adalah jangka waktu 7 hari berturut-turut yang berakhir sehari
+sebelum tanggal pencacahan. Misalnya, pendataan Sakernas Februari 2026 dilakukan
+tanggal 15 Februari 2026 maka yang dimaksud seminggu terakhir adalah dari tanggal 8
+Februari 2026 sampai dengan 14 Februari 2026
+
+2
+
+
+BEKERJA-EMPLOYED, AT WORK (7.1-7.3)
+
+Konsep Definisi
+
+Bekerja adalah kegiatan melakukan pekerjaan dengan maksud memperoleh atau
+membantu memperoleh bayaran/upah/gaji atau keuntungan/pendapatan paling sedikit
+selama satu jam dalam seminggu terakhir. Bekerja selama satu jam tersebut boleh
+dilakukan baik secara berturut-turut/tidak terputus maupun kumulatif satu jam dalam
+seminggu.
+
+Penghasilan mencakup bayaran/upah/gaji bagi karyawan/ pegawai/pekerja dan hasil
+usaha berupa sewa, bunga, atau keuntungan, baik berupa uang atau barang bagi
+pengusaha. Jika seseorang melakukan pekerjaan tetapi tidak bermaksud memperoleh
+atau membantu memperoleh penghasilan atau keuntungan maka dianggap tidak bekerja.
+
+3
+
+
+ATW_INTRO
+
+Sekarang saya akan menanyakan pekerjaan semua anggota rumah tangga yang berusia
+5 tahun ke atas, selain anggota rumah tangga yang berstatus pembantu rumah tangga
+dan sopir/tukang kebun. Pekerjaan yang dimaksud adalah kegiatan yang dilakukan
+untuk memperoleh pendapatan dan tidak harus sebagai buruh/pegawai, misalnya
+berjualan secara online, membantu menjaga warung, bantu cuci gosok, bertani, kader
+PKK, atau kegiatan lain yang menghasilkan uang.
+
+4
+
+
+7.1 ATW_PAY
+
+Tujuan Pertanyaan
+
+•  Untuk mengidentifikasi orang yang bekerja untuk
+orang lain dengan imbalan remunerasi seperti gaji,
+upah, tip, komisi, dll.
+
+•  Pertanyaan ini ditujukan kepada seseorang yang bekerja untuk orang lain untuk memperoleh bayaran,
+dalam hubungan ketergantungan (dependent relationship). Imbalan atau bayaran dari pekerjaan ini bisa
+dalam bentuk upah, gaji, komisi, tip, atau pembayaran lainnya, untuk setiap pekerjaan yang telah 
+dilakukan
+atau untuk setiap jam kerja. Pembayaran bisa dalam bentuk tunai (uang) maupun barang (misalnya 
+dengan
+makanan dan penginapan/tempat tinggal, produk, atau voucher, dll).
+
+•  Pertanyaan ini tidak digunakan untuk menentukan status dalam pekerjaan. Penentuan status 
+pekerjaan
+akan ditanyakan pada pertanyaan di modul karakteristik pekerjaan utama.
+
+5
+
+
+7.1 ATW_PAY
+
+(lanjutan)
+
+Termasuk bekerja untuk mendapatkan bayaran/upah/gaji, yaitu:
+
+•  Orang yang bekerja dengan tujuan untuk dibayar (terlepas dari apakah imbalan/bayaran tersebut
+
+benar-benar diterima atau tidak).
+
+•  Mereka yang bekerja pada seminggu terakhir dalam semua jenis pekerjaan yang berbayar, misalnya:
+sebagai karyawan, termasuk karyawan lepas, pekerja bebas, pekerja informal, dan pekerja paruh
+waktu, magang dibayar, yang dilakukan minimal selama satu jam.
+
+Contoh:
+
+•  Pekerja serabutan/bebas baik yang bekerja di sektor pertanian maupun nonpertanian yang dianggap
+bekerja untuk mendapatkan bayaran/upah/gaji.
+
+Tidak termasuk bekerja untuk mendapatkan bayaran/upah/gaji, yaitu:
+
+•  Mereka yang bekerja sebagai wiraswasta, misalnya dalam kegiatan bisnis atau pasar dengan tujuan
+mendapatkan keuntungan, baik sebagai pemberi kerja atau berusaha sendiri, atau membantu dalam
+bisnis keluarga.
+
+6
+
+
+7.2 ATW_PFT
+
+Tujuan Pertanyaan
+
+•  Untuk mengidentifikasi orang-orang yang bekerja dalam usaha/bisnis mereka, termasuk kegiatan 
+skala kecil yang
+bersifat usaha sendiri.
+
+•  Pertanyaan ini merujuk pada mereka yang bekerja dalam kurun waktu seminggu terakhir dalam segala 
+jenis
+kegiatan usaha untuk menghasilkan pendapatan berupa keuntungan, baik uang maupun barang, minimal 
+satu jam
+
+7
+
+
+7.2 ATW_PFT
+
+(lanjutan)
+
+PENJELASAN:
+
+Termasuk menjalankan usaha, bertani atau melakukan kegiatan lainnya untuk memperoleh
+
+keuntungan/ pendapatan, yaitu:
+
+1.  Mereka yang bekerja sebagai pengusaha (pemberi kerja atau berusaha sendiri) yang memproduksi
+barang atau menyediakan jasa yang ditujukan terutama untuk dijual, atau sebagai anggota keluarga
+yang bekerja pada usaha atau pertanian keluarga yang menghasilkan terutama untuk dijual.
+
+2.  Mereka yang bekerja dalam kegiatan usaha dengan tujuan menghasilkan keuntungan, meskipun usaha
+tersebut tidak menghasilkan keuntungan atau mengalami kerugian pada saat wawancara.
+
+Tidak termasuk menjalankan usaha, bertani atau melakukan kegiatan lainnya untuk memperoleh
+keuntungan/ pendapatan, yaitu:
+
+•  Mereka yang bekerja dalam kurun waktu seminggu terakhir dalam segala jenis pekerjaan berbayar,
+
+sebagai karyawan/buruh/pegawai atau magang.
+
+8
+
+
+7.3 ATW_FAM
+
+Keluarga atau kerabat adalah orang-orang yang memiliki
+hubungan darah, hubungan pernikahan, adopsi, atau orang
+lain yang dianggap keluarga/kerabat.
+
+Tujuan Pertanyaan
+
+•  Tujuan pertanyaan ini untuk mengidentifikasi orang yang
+bekerja tanpa menerima upah dalam usaha keluarga atau
+membantu anggota keluarga dengan pekerjaan berbayar
+
+mereka.
+
+•  Termasuk dalam membantu kegiatan usaha atau pekerjaan keluarga/orang lain, yaitu: mereka yang 
+bekerja pada
+
+jenis usaha apa pun yang dijalankan oleh anggota keluarga, minimal satu jam dalam seminggu. Usaha 
+tersebut bisa
+berupa kegiatan wirausaha apa pun, termasuk pertanian, produksi barang, atau penyediaan jasa yang 
+ditujukan
+terutama untuk pasar/dijual. Usaha tersebut bisa dioperasikan oleh anggota keluarga yang tinggal di 
+rumah yang
+sama atau di rumah lain.
+
+•  Tidak termasuk membantu pekerjaan anggota Keluarga yang berstatus pekerja 
+(Buruh/Karyawan/Pegawai/Pekerja
+Bebas) pada sektor pekerjaan Pemerintahan, Pendidikan (SD/SMP/SMA/Perguruan Tinggi), Kesehatan 
+(Puskesmas/
+Rumah Sakit), dan BUMN/BUMD.
+
+
+7.3 ATW_FAM
+
+(lanjutan)
+
+Contoh:
+
+1.  Anggota rumah tangga yang membantu melaksanakan pekerjaan kepala rumah tangga atau
+anggota rumah tangga yang lain minimal satu jam dalam seminggu, misalnya di sawah, ladang,
+warung/toko, dan sebagainya dianggap bekerja walaupun tidak menerima
+upah/gaji/pendapatan.
+
+2.  Mereka yang membantu tugas atau kewajiban anggota keluarga yang bekerja sebagai
+buruh/karyawan), minimal satu jam dalam seminggu. Anggota keluarga tersebut bisa tinggal di
+rumah    yang sama atau di rumah lain.
+
+
+Bagan Keterkaitan Antara Modul 7 Bekerja (ATW), Modul 8 Sementara Tidak
+Bekerja (ABS), dan Modul 9 Pekerjaan Pertanian (AGF)
+
+11
+
+
+12
+

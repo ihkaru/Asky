@@ -1,0 +1,453 @@
+17
+
+MODUL 8
+SEMENTARA TIDAK BEKERJA (ABS)
+
+
+SEMENTARA TIDAK
+
+BEKERJA–TEMPORARY
+ABSENCE FROM
+EMPLOYMENT (ABS)
+
+    Modul 8 
+
+Modul ini mencakup sejumlah pertanyaan untuk
+mengidentifikasi orang-orang yang sementara
+tidak bekerja dari pekerjaan berbayar atau
+usaha/bisnisnya dalam periode seminggu terakhir.
+
+
+8.1 ABS_JOB
+
+Penjelasan
+
+Pertanyaan ini hanya ditanyakan jika pertanyaan
+7.1,  7.2, dan 7.3 semua berkode 2
+
+Jika pertanyaan Nomor 8.1 berkode 1 (YA)
+informasi mengenai pekerjaan utama (Modul 10-
+12) diisikan keterangan mengenai pekerjaan yang
+sementara ditinggalkan responden.
+
+Dikategorikan mempunyai pekerjaan tetapi
+sementara tidak bekerja adalah mereka yang
+mempunyai pekerjaan/usaha tetapi selama
+seminggu terakhir tidak bekerja karena suatu
+alasan tertentu, serta memiliki jaminan atau
+kepastian untuk kembali bekerja pada
+
+pekerjaan/usahanya tersebut.
+
+3
+
+
+8.1 ABS_JOB
+
+Penjelasan
+
+Khusus untuk pekerja bebas yang sedang tidak bekerja
+dalam seminggu terakhir, tidak dapat dikategorikan sebagai
+"sementara tidak bekerja". Hal ini karena pekerja  bebas
+tidak    memiliki jaminan hubungan kerja yang tetap atau
+kepastian untuk kembali bekerja, sebagaimana disyaratkan
+dalam definisi “sementara tidak bekerja” menurut konsep
+ketenagakerjaan.
+
+Petugas perlu menilai secara cermat konteks pekerjaan
+
+responden atau memastikan terlebih dahulu status
+pekerjaan responden sebelum menetapkan status
+“sementara tidak bekerja”. Jika diketahui bahwa responden
+merupakan pekerja bebas, maka pertanyaan 8.1
+(ABS_JOB)   dapat langsung diisikan dengan kode 2 (tidak
+
+termasuk sedang sementara tidak bekerja).       ₄
+
+
+8.1 ABS_JOB
+
+(lanjutan)
+
+Contoh sementara tidak bekerja
+
+•  Pekerja profesional (mempunyai keahlian tertentu/khusus) yang sedang tidak bekerja
+karena sakit atau menunggu pekerjaan berikutnya. Seperti dalang, artis, ahli akupuntur,
+penyanyi komersial, dan lain-lain.
+
+•  Pekerja tetap, pegawai pemerintah atau swasta yang sedang tidak bekerja karena cuti,
+sakit, mangkir, mogok kerja, sedang tugas belajar, atau diistirahatkan sementara karena
+perusahaan menghentikan kegiatannya sementara. Termasuk juga buruh/pegawai yang
+dirumahkan namun masih mendapat gaji.
+
+•  Petani yang mengusahakan tanah pertanian namun sedang tidak bekerja karena alasan
+sakit atau menunggu pekerjaan berikutnya seperti menunggu panen atau musim hujan
+untuk menggarap sawah.
+
+5
+
+
+8.1 ABS_JOB
+
+(lanjutan)
+
+Contoh sementara tidak bekerja
+
+•  Seseorang yang mengusahakan penyewaan kamar kos dan biasanya secara rutin melakukan
+aktivitas mengurus usaha kosnya, tetapi seminggu terakhir tidak melakukan kegiatan apapun
+terkait penyewaan kamar/rumah kosnya. Namun jika pemilik kos sama sekali tidak pernah
+melakukan aktivitas yang berkaitan dengan usaha penyewaan kamar/rumah kosnya, maka
+dianggap tidak bekerja
+
+•  Dokter yang biasanya bekerja di rumah sakit tetapi seminggu terakhir sementara sedang tidak
+bekerja di rumah sakit karena mengobati anggota rumah tangga sendiri.
+
+•  Pak Makmur seorang PNS di Pemda. Dia juga mempunyai pekerjaan tambahan sebagai
+pedagang pulsa. Seminggu yang lalu Pak Makmur sedang cuti dengan alasan pribadi sehingga
+tidak masuk kantor, tetapi masih menjalankan usaha jual pulsanya. Dalam hal ini pekerjaan Pak
+Makmur yang tercatat adalah sebagai penjual pulsa (pertanyaan 7.2 berkode 1), sehingga
+modul   ini tidak ditanyakan (tidak termasuk sementara tidak bekerja).
+
+6
+
+
+8.2 ABS_WHY
+
+Penjelasan
+
+Pertanyaan ini hanya ditanyakan jika pertanyaan
+8.1, berkode 1 (YA).
+
+Pilih salah satu alasan utama responden tidak
+bekerja selama seminggu terakhir.
+
+Jika alasan responden tidak termasuk diantara
+salah satu pilihan jawaban yang tersedia, maka
+pilih kode 13 (LAINNYA) dan isikan alasan
+selengkapnya pada kolom yang tersedia.
+
+7
+
+
+8.2 ABS_WHY
+
+(lanjutan)
+
+Penjelasan
+
+01. Menunggu untuk memulai pekerjaan atau usaha baru
+
+Alasan bagi seseorang yang sementara tidak bekerja seminggu terakhir karena sudah mendapatkan
+pekerjaan atau sudah mempunyai usaha, tetapi belum mulai bekerja atau berusaha dalam seminggu
+terakhir.
+
+Contoh: Laila baru saja mendapatkan pekerjaan dua minggu yang lalu, tetapi Laila tidak langsung 
+bekerja.
+Sehingga ketika diwawancarai dalam seminggu terakhir Laila belum bekerja.
+
+02. Musim sepi/sedang tidak musim
+
+Alasan bagi seseorang yang sementara tidak bekerja seminggu terakhir karena musim sepi atau sedang
+tidak musim (low or off-season).
+
+Contoh:
+
+a. Pak Gunawan seorang petani sudah sebulan ini dia tidak bekerja karena sedang menunggu masa 
+tanam.
+
+b. Rudi memiliki usaha penyewaan pelampung dan ban renang di daerah pantai yang ramai hanya saat 
+libur
+sekolah atau lebaran. Saat pendataan dilakukan di bulan Februari (di luar musim liburan), usahanya
+sedang tidak beroperasi karena sepi pengunjung.
+
+8
+
+
+8.2 ABS_WHY
+
+(lanjutan)
+
+Penjelasan
+
+03.Aturan waktu kerja/sistem shift
+
+Alasan bagi seseorang yang sementara tidak bekerja seminggu terakhir disebabkan oleh sistem
+aturan waktu kerja yang ditetapkan oleh perusahaan/instansi tempat kerja atau karena sifat
+dari pekerjaannya.
+
+Contoh: Pekerja di pertambangan yang bekerja selama 10 minggu berturut-turut dan selama 2
+minggu berturut-turut istirahat/libur.
+
+04. Liburan/libur
+
+Alasan bagi seseorang yang sementara tidak bekerja karena sedang liburan atau karena libur
+namun memiliki jaminan atau kepastian untuk kembali bekerja pada pekerjaan/usahanya
+tersebut. Termasuk jika tempat bekerjanya meliburkan pekerja karena alasan tertentu.
+
+Contoh: Pak Abidin seorang ustadz yang mengajar di TPA, seminggu yang lalu pak Abidin tidak
+bekerja sebab TPA tempatnya bekerja sedang libur kenaikan tingkat.
+
+9
+
+
+8.2 ABS_WHY
+
+(lanjutan)
+
+Penjelasan
+
+05. Sakit/kecelakaan
+
+Alasan bagi seseorang yang sementara tidak bekerja karena sedang sakit atau alasan terkait
+kesehatan. Sakit pada kode 5 ini adalah sakit yang sifatnya nonkronis, bukan sakit kronis yang
+bersifat menahun/jangka panjang (jika menderita sakit kronis masuk kode 12).
+
+Contoh: Ibu Anisa terkena demam berdarah sehingga sudah seminggu dia tidak masuk kantor.
+
+06.Cuti melahirkan/Cuti istri melahirkan anak
+
+Mengacu pada periode cuti melahirkan atau cuti istri melahirkan anak yang ditetapkan dalam
+undang-undang nasional sekitar waktu kelahiran anak. Termasuk juga paternity leave/cuti ayah
+atau cuti istri melahirkan anak yaitu hak cuti yang diberikan untuk seorang ayah setelah
+pasangannya melahirkan.
+
+Contoh: Anto sudah seminggu tidak masuk kerja karena istrinya baru saja melahirkan dan dia
+mengajukan cuti ayah.
+
+10
+
+
+8.2 ABS_WHY
+
+(lanjutan)
+
+Penjelasan
+
+07. Tugas belajar atau pelatihan
+
+Alasan bagi seseorang yang sementara tidak bekerja seminggu terakhir karena sedang sekolah/
+kuliah/tugas belajar dan tetap mendapatkan gaji dari pemberi kerja. Termasuk semua jenis
+pendidikan atau pelatihan yang tidak diwajibkan oleh tempat/pemberi kerja, Sementara
+pendidikan atau pelatihan yang diwajibkan oleh pemberi kerja harus dianggap sebagai "Bekerja,
+sedang bekerja" dan dicatat dalam modul sebelumnya.
+
+Contoh: Pak Hendra seorang pengusaha bengkel. Seminggu yang lalu tidak bekerja di bengkel
+karena sedang mengikuti pelatihan merakit motor listrik.
+
+Contoh tidak termasuk sementara tidak bekerja:
+
+Bu Melinda seorang PNS yang sedang mengikuti diklat pimpinan selama 1 bulan di pusat
+pelatihan, sehingga tidak mengerjakan pekerjaannya di kantor (termasuk bekerja karena
+diklatpim wajib).
+
+
+8.2 ABS_WHY
+
+(lanjutan)
+
+Penjelasan
+
+08. Cuti pribadi lainnya (merawat keluarga, menikah, ibadah, dsb)
+
+Adalah alasan sementara tidak bekerja dikarenakan cuti untuk alasan pribadi lainnya, misalnya
+cuti untuk merawat orang tua yang sakit, cuti karena harus mengantar anak ke dokter, cuti
+menikah, cuti untuk umroh, dll.
+
+Contoh: Nasya sudah seminggu tidak bekerja di Hotel Alana, dia meminta cuti karena ibunya
+masuk rumah sakit karena terkena serangan jantung dan Nasya harus merawat ibunya.
+
+09.Diberhentikan/dirumahkan sementara, penurunan aktivitas ekonomi (penurunan permintaan
+pasar/jumlah pesanan), atau jeda bekerja
+
+Alasan bagi seseorang yang sedang sementara tidak bekerja disebabkan oleh menurunnya
+aktivitas ekonomi di tempat kerja yang dapat disebabkan oleh terjadinya penurunan permintaan
+dari konsumen/pasar, keterbatasan pekerjaan, bahan baku, kesulitan tempat (misal: gedung
+sedang dibangun, pasar kebakaran). Termasuk dalam kategori ini adalah alasan sementara tidak
+bekerja karena sedang sepi pelanggan maupun tidak ada pelanggan. Pekerja masih mempunyai
+harapan untuk kembali dipekerjakan di tempat kerjanya.
+
+
+8.2 ABS_WHY
+
+(lanjutan)
+
+Penjelasan
+
+09.Diberhentikan/dirumahkan sementara, penurunan aktivitas ekonomi (penurunan permintaan
+
+pasar/jumlah pesanan), atau jeda bekerja
+
+Contoh: Bu Ratna biasanya membuat kue bolu sesuai pesanan orang. Selama seminggu terakhir
+Bu Ratna tidak menerima pesanan dari pihak mana pun, sehingga Bu Ratna tidak membuat
+pesanan bolu. Dalam kasus ini Bu Ratna dikategorikan sementara tidak bekerja karena alasan
+penurunan permintaan pasar/jumlah pesanan.
+
+10. Cuaca buruk, bencana alam
+
+Alasan bagi seseorang di mana usaha/perusahaan/tempat kerja sementara berhenti beroperasi
+disebabkan berbagai hal seperti banjir, gelombang panas, gempa, puting beliung, longsor, dll.
+
+Contoh: Belinda biasanya bekerja di Toko Buku Grademia sebagai pelayan toko, sudah dua
+minggu ini dia tidak bekerja karena toko buku tempatnya bekerja kebanjiran.
+
+13
+
+
+8.2 ABS_WHY
+
+(lanjutan)
+
+Penjelasan
+
+11. Pemogokan atau sengketa ketenagakerjaan
+
+Alasan bagi seseorang yang sedang mogok kerja atau ada konflik dalam pekerjaannya. Jika tidak 
+bekerja
+dikarenakan ada aktivitas mogok kerja yang dilakukan orang lain, dianggap kode 09.
+
+Contoh: Pak Budi bersama teman-temannya menuntut kenaikan gaji dan melakukan aksi protes dengan
+
+mogok kerja. Sudah seminggu ini Pak Budi melakukan pemogokan kerja.
+
+12.Disabilitas jangka panjang
+
+Alasan bagi seseorang yang sementara tidak bekerja karena mengalami disabilitas dalam jangka
+panjang, yaitu merujuk pada kondisi fisik atau mental yang secara signifikan membatasi aktivitas 
+sehari-
+hari untuk jangka waktu yang lama, sering kali lebih dari enam bulan atau seumur hidup. Contoh 
+disabilitas
+jangka panjang: kebutaan, gangguan pendengaran, kelumpuhan, termasuk penyakit kronis seperti
+diabetes atau penyakit jantung, dan gangguan mental seperti skizofrenia atau depresi kronis.
+
+Contoh: Bu Kartini sudah enam bulan mengalami kebutaan karena terjatuh di kamar mandi, sehingga
+sudah enam bulan juga dia tidak berjualan kue di depan SDN 12.
+
+13. Lainnya, tuliskan
+
+Adalah alasan seseorang yang sementara tidak bekerja di luar alasan yang telah disebutkan dari no 1 
+sd 12.
+
+
+8.3 ABS_SEA
+
+(lanjutan)
+
+Penjelasan
+
+Pertanyaan ini ditanyakan jika nomor 8.2 berkode
+02 (sedang tidak musim), bertujuan untuk
+memperoleh informasi apakah responden masih
+melakukan pekerjaan terkait pekerjaan/kegiatan
+usaha tersebut.
+
+Hanya ditanyakan kepada orang mengaku
+sementara tidak bekerja karena musim sepi atau
+sedang tidak musim.
+
+Bertujuan untuk menentukan apakah selama
+periode yang dianggap sebagai musim sepi atau
+sedang tidak musim, orang tersebut tetap
+melaksanakan beberapa tugas atau kewajiban
+pekerjaan mereka. Misalnya, membersihkan ladang,
+memberikan pupuk, memeriksa kondisi tanaman di
+kebun,  dll, sebagai persiapan untuk musim akti1f5.
+
+
+8.4 ABS_DUR
+
+Penjelasan
+
+Pertanyaan ini bertujuan untuk memperoleh
+informasi apakah responden akan kembali ke
+pekerjaan/kegiatan usaha yang sama dalam waktu
+3       bulan atau kurang.
+
+Tujuan pertanyaan untuk mengidentifikasi orang
+yang sedang sementara tidak bekerja dari
+pekerjaan berbayar atau usaha.
+
+16
+
+
+8.4 ABS_DUR
+
+Penjelasan
+
+Mengacu pada perkiraan total durasi sementara
+tidak bekerja. Durasi yang dimaksud mencakup
+durasi sementara tidak bekerja yang telah berlalu
+hingga saat pendataan, dan periode sementara
+tidak bekerja yang diharapkan di masa mendatang.
+
+Jawaban "YA" hanya dapat digunakan untuk
+responden yang memiliki kepastian akan kembali
+bekerja, seperti pegawai tetap, buruh kontrak, atau
+pelaku usaha dengan usaha yang bersifat tetap
+dan hanya mengalami jeda sementara (misalnya
+karena musim atau perbaikan lokasi usaha).
+
+17
+
+
+8.4 ABS_DUR
+
+(lanjutan)
+
+Contoh
+
+Pasar tempat Santi berdagang sedang direnovasi karena terkena angin topan sejak 2 bulan
+yang lalu sehingga Santi sementara tidak bekerja, tetapi minggu depan ia sudah mulai
+bekerja maka Santi termasuk kode 1.
+
+Pak Mahmud sudah dirumahkan oleh perusahaannya selama 2 bulan dan baru akan
+dipekerjakan 2 bulan lagi, sehingga total durasi adalah 4 bulan sehingga Pak Mahmud
+termasuk kode 2.
+
+Bu Ranti seorang PNS yang mengalami kecelakaan mengakibatkan disabilitas permanen, dia
+sudah sementara tidak bekerja selama 5 bulan maka Bu Ranti termasuk kode 2.
+
+Lakukan probing untuk memperkirakan total durasi sementara tidak bekerja apakah kurang atau
+lebih dari 3 bulan.
+
+18
+
+
+8.5 ABS_PAY
+
+Penjelasan
+
+Pertanyaan ini bertujuan untuk memperoleh
+informasi apakah (NAMA) tetap memperoleh
+penghasilan/gaji/upah selama periode sementara
+tidak     bekerja.
+
+Tujuan pertanyaan ini untuk mengidentifikasi orang
+yang sedang sementara tidak bekerja dari
+pekerjaan berbayar atau usaha.
+
+Pendapatan mencakup semua pendapatan dalam
+bentuk uang atau barang yang terkait dengan
+pekerjaan mereka yang sementara sedang
+ditinggalkan dan yang terus mereka terima selama
+sementara tidak bekerja.
+
+19
+
+
+8.5 ABS_PAY
+
+(lanjutan)
+
+Contoh
+
+Pak Adi sudah dirumahkan selama tiga bulan lebih karena perusahaan tempatnya
+bekerja sedang ada masalah keuangan, tetapi hingga saat ini pak Adi masih tetap
+mendapatkan gaji walau tidak mendapat tunjangan seperti biasanya. Maka pak Adi
+masuk dalam kode 1 (tetap memperoleh penghasilan/gaji/upah selama periode
+sementara tidak bekerja)
+
+20
+
+
+21
+

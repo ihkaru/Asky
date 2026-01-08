@@ -1,0 +1,264 @@
+34
+
+MODUL 24  - SUMBER PENDAPATAN
+RUMAH TANGGA (HLL)   - WAKTU SELESAI
+
+
+SUMBER PENDAPATAN RUMAH TANGGA (HLL)
+
+Pertanyaan 24.1 – 24.2
+
+•  Modul   ini   mengidentifikasi   semua   sumber
+pendapatan rumah tangga dalam 12 bulan terakhir
+sebelum tanggal wawancara, serta sumber utama
+yang dinyatakan sendiri oleh orang yang menjadi
+referensi atau kepala rumah tangga.
+
+•  Modul ini membedakan  antara pendapatan dari
+pekerjaan dan sumber pendapatan rumah tangga
+lainnya,  termasuk  kiriman  uang,  transfer,  dan
+produksi bahan pangan untuk konsumsi sendiri.
+
+•  Modul ini hanya ditanyakan kepada kepala rumah
+
+tangga atau anggota rumah tangga yang mewakili.
+
+
+HLL_INTRO
+
+Sekarang saya ingin menanyakan beberapa pertanyaan tentang rumah tangga
+
+24.1 HLL_SRC
+
+Dalam 12 bulan terakhir, apa saja sumber pendapatan rumah tangga ini?
+
+HLL_SRC_A: Pendapatan usaha rumah tangga pertanian
+
+1. YA
+
+2. TIDAK
+
+HLL_SRC_B: Pendapatan usaha rumah tangga non-pertanian
+
+1. YA
+
+2. TIDAK
+
+HLL_SRC_C: Penghasilan dari pekerjaan yang dibayar (dikerjakan oleh anggota rumah tangga atau
+Anda sendiri)
+
+1. YA
+
+2. TIDAK
+
+3
+
+
+24.1 HLL_SRC
+
+Dalam 12 bulan terakhir, apa saja sumber pendapatan rumah tangga ini?
+
+HLL_SRC_D: Bahan pangan yang dihasilkan oleh rumah tangga dari pertanian, peternakan atau
+perikanan
+
+1. YA
+
+2. TIDAK
+
+HLL_SRC_E: Uang atau kiriman dari orang yang tinggal di luar negeri
+
+1. YA
+
+2. TIDAK
+
+HLL_SRC_F: Pendapatan dari rumah tangga lain di dalam negeri
+
+1. YA
+
+2. TIDAK
+
+HLL_SRC_G: Pendapatan dari properti, investasi atau tabungan
+
+1. YA
+
+2. TIDAK
+
+4
+
+
+24.1 HLL_SRC
+
+Dalam 12 bulan terakhir, apa saja sumber pendapatan rumah tangga ini?
+
+HLL_SRC_H: Pensiun swasta atau negara atau bantuan pemerintah lainnya
+
+1. YA
+
+2. TIDAK
+
+HLL_SRC_I: Bantuan dari LSM atau organisasi lainnya
+
+1. YA
+
+2. TIDAK
+
+HLL_SRC_J: Selain sumber di atas
+
+1. YA, TULISKAN.................................
+
+2. TIDAK
+
+5
+
+
+24.1 HLL_SRC
+
+Penjelasan terkait poin-poin pertanyaan:
+
+a) Pendapatan usaha rumah tangga pertanian mencakup semua pendapatan yang diterima
+oleh anggota rumah tangga dari penjualan barang/jasa hasil usaha rumah tangga di
+bidang pertanian, termasuk kegiatan tanaman pangan, hortikultura, perkebunan,
+peternakan, kehutanan dan perburuan, dan perikanan (budidaya ikan, penangkapan ikan),
+serta  jasa pertanian dan praktik kegiatan pertanian.
+
+b) Pendapatan usaha rumah tangga non-pertanian mencakup semua pendapatan, baik
+berupa uang tunai maupun barang, yang diterima oleh anggota rumah tangga dari usaha
+rumah tangga di luar bidang pertanian. Contohnya seperti usaha perdagangan, salon
+(jasa potong rambut), serta usaha rumah tangga non-pertanian lainnya.
+
+c) Penghasilan dari pekerjaan yang dibayar mencakup pendapatan atau pembayaran lain
+(termasuk pembayaran dalam bentuk barang) dari pekerjaan berbayar yang dilakukan
+oleh anggota rumah tangga mana pun. Ini termasuk pekerjaan sambilan atau paruh
+waktu yang memberikan pendapatan dalam 12 bulan terakhir. Contoh: Upah/gaji dari
+bekerja pada toko, buruh pabrik, pns, dst.
+
+6
+
+
+24.1 HLL_SRC
+
+Penjelasan terkait poin-poin pertanyaan:
+
+d) Bahan pangan yang dihasilkan oleh rumah tangga dari pertanian, peternakan atau
+perikanan  mencakup bahan pangan (dari pertanian, perikanan, peternakan) yang
+diproduksi langsung oleh rumah tangga untuk keperluan atau konsumsi sendiri. Sumber ini
+tidak termasuk pembelian makanan dan kegiatan memasak makanan sehari-hari.
+
+e) Uang atau kiriman dari orang yang tinggal di luar negeri mencakup semua kiriman uang
+yang diterima dari orang yang tinggal di luar negeri. Ini dapat mencakup uang atau
+barang yang dibeli di luar negeri, baik yang dikirim atau dibawa langsung. Orang yang
+mengirim atau membawa kiriman bisa yang memiliki hubungan keluarga maupun tidak
+dengan rumah tangga tersebut.
+
+f) Pendapatan dari rumah tangga lain di  dalam  negeri  mencakup segala bentuk
+pendapatan yang diberikan oleh rumah tangga lain di dalam negeri. Utamanya mencakup
+dukungan finansial, seperti pinjaman uang tunai, hadiah uang tunai, pembayaran
+tunjangan atau nafkah anak, warisan uang tunai, dan sebagainya yang berasal dari orang
+yang tinggal di rumah tangga lain di dalam negeri. Selain itu, juga mencakup dukungan
+non-finansial yang menjadi bagian dari sumber pendapatan rumah tangga (misalnya
+produk seperti bahan pangan, pakaian, dan kebutuhan pokok lainnya).
+
+7
+
+
+24.1 HLL_SRC
+
+Penjelasan terkait poin-poin pertanyaan:
+
+g) Pendapatan dari properti, investasi atau tabungan mencakup pendapatan dari sewa
+properti, tabungan, atau investasi, tetapi tidak termasuk pensiun yang tercakup dalam
+kode (h).
+
+h) Pensiun swasta atau negara atau bantuan pemerintah lainnya mencakup uang pensiun,
+baik swasta maupun publik, dan bentuk bantuan lain dari Pemerintah seperti Program
+Keluarga Harapan (PKH), Bantuan Pangan Non Tunai (BPNT) atau sembako, Bantuan
+Langsung Tunai (BLT), dll. Contoh bantuan pemerintah yang umum dikenal oleh
+masyarakat harus disertakan untuk meningkatkan pelaporan. Contoh : pensiun pegawai
+negeri, pensiun swasta, tunjangan jaminan sosial, bantuan subsidi pemerintah.
+
+i) Bantuan dari LSM atau organisasi lainnya mencakup bantuan dari Lembaga Swadaya
+Masyarakat (LSM) atau organisasi non-pemerintah lainnya. Ini merujuk pada bantuan
+yang diberikan melalui organisasi nirlaba, bukan bantuan dari rumah tangga pribadi
+lainnya yang harus dimasukkan dalam butir (f). Contoh : bantuan paket sembako dari
+yayasan, program bantuan pangan dari NGO, dsb.
+
+j)  Selain sumber di atas mencakup sumber lainnya di luar dari sumber (a) hingga (i). Contoh :
+menang undian, menang doorprize, dst.
+
+8
+
+
+24.2 HLL_SMN
+
+TANYAKAN JIKA (R.24.1 LEBIH DARI 1 PILIHAN)
+
+Dalam 12 bulan terakhir, manakah yang menjadi sumber nafkah UTAMA rumah tangga ini?
+
+1.  PENDAPATAN USAHA RUMAH TANGGA PERTANIAN
+
+2.  PENDAPATAN USAHA RUMAH TANGGA NON-PERTANIAN
+
+3.  PENGHASILAN DARI PEKERJAAN YANG DIBAYAR (DIKERJAKAN OLEH ANGGOTA RUMAH TANGGA ATAU
+ANDA SENDIRI)
+
+4.  BAHAN PANGAN YANG DIHASILKAN OLEH RUMAH TANGGA DARI PERTANIAN, PETERNAKAN ATAU
+
+PERIKANAN
+
+5. UANG ATAU KIRIMAN DARI ORANG YANG TINGGAL DI LUAR NEGERI
+
+6.  PENDAPATAN DARI RUMAH TANGGA LAIN DI DALAM NEGERI
+
+7.  PENDAPATAN DARI PROPERTI, INVESTASI ATAU TABUNGAN
+
+8.  PENSIUN SWASTA ATAU NEGARA ATAU BANTUAN PEMERINTAH LAINNYA
+
+9. BANTUAN DARI LSM ATAU ORGANISASI LAINNYA
+
+10. SELAIN SUMBER DI ATAS, TULISKAN ….…………...
+
+CATATAN: Daftar opsi respons hanya menampilkan opsi yang dipilih di HLL_SRC
+
+9
+
+
+24.2 HLL_SMN
+
+Adapun tujuan dari pertanyaan ini adalah:
+
+1.  Untuk mengidentifikasi sumber utama pendapatanrumah tangga dalam
+12 bulan terakhir sebelum tanggal wawancara, sebagai karakteristik latar
+belakang dasar pada tingkat rumah tangga.
+
+2. Untuk mengidentifikasi rumah tangga yang bergantung pada sumber
+pendapatan tertentu sebagai sumber utama, termasuk pendapatan yang
+berasal dari pekerjaan, produksi pangan untuk konsumsi sendiri dari
+pertanian atau perikanan, serta kiriman uang.
+
+10
+
+
+24.2 HLL_SMN
+
+Penjelasan:
+
+1.  Pertanyaan ini hanya diajukan kepada orang yang menjadi referensi atau kepala
+rumah tangga dan diajukan ketika beberapa sumber pendapatan rumah tangga
+telah dilaporkan dalam pertanyaan sebelumnya.
+
+2. Pilihan  jawaban  untuk  pertanyaan  ini  hanya  akan  menampilkan  sumber
+
+pendapatan yang dipilih pada pertanyaan sebelumnya (nomor 24.1).
+
+3. Jika rumah tangga memiliki lebih dari satu sumber pendapatan, pilih satu sumber
+yang merupakan sumber nafkah utama rumah tangga.
+
+Sumber nafkah utama adalah sumber pendapatan atau penghasilan yang
+menjadi kontributor dominan dalam memenuhi kebutuhan pokok dan operasional
+rumah tangga selama periode tertentu (12 bulan terakhir).
+
+11
+
+
+12
+

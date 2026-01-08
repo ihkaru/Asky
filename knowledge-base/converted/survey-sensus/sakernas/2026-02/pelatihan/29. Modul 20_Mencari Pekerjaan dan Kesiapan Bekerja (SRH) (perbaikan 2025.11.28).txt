@@ -1,0 +1,835 @@
+29
+
+MODUL 20  - MENCARI PEKERJAAN
+DAN KESIAPAN BEKERJA (SRH)
+
+
+20. MENCARI PEKERJAAN DAN KESIAPAN BEKERJA
+(JOB SEARCH AND AVAILABILITY–SRH)
+
+Pertanyaan mengenai aktivitas mencari pekerjaan dan kesiapan untuk
+bekerja hanya diajukan kepada anggota rumah tangga berusia 15 tahun
+ke atas.
+
+Pertanyaan terkait kegiatan mencari pekerjaan atau mempersiapkan usaha
+dalam seminggu terakhir tetap digunakan di Sakernas Februari 2026, (untuk
+penduduk usia 15 tahun ke atas sebagai bagian dari penerapan konsep ICLS
+ke-13).
+
+Tujuan:
+
+Untuk mengidentifikasi berbagai bentuk kurangnya pemanfaatan tenaga
+kerja (labour underutilization), termasuk pengangguran dan kelompok yang
+berpotensi menjadi bagian dari angkatan kerja (sesuai ICLS-19).
+
+2
+
+
+20. MENCARI PEKERJAAN DAN KESIAPAN BEKERJA
+(JOB SEARCH AND AVAILABILITY–SRH)
+
+Mencakup juga pertanyaan mengenai alasan tidak mencari pekerjaan
+dan alasan ketidaksiapan untuk bekerja. Informasi ini penting untuk
+menangkap berbagai hambatan yang lebih luas dalam keterlibatan
+individu  di pasar tenaga kerja.
+
+Menjadi dasar penghitungan indikator tingkat pengangguran dan
+indikator lain yang mencerminkan kurangnya pemanfaatan tenaga
+kerja (labour underutilization).
+
+3
+
+
+SRH_KERJA
+
+Nomor 20.1: Dalam seminggu terakhir, apakah (NAMA) mencari pekerjaan? (Termasuk
+saat ini sedang menunggu panggilan/pengumuman pekerjaan)
+
+1. YA
+
+
+2. TIDAK
+
+MENCARI  PEKERJAAN  kegiatan  seseorang
+untuk  mendapatkan  pekerjaan  dalam  kurun
+waktu seminggu terakhir dari saat pendataan
+dilakukan
+
+Kegiatan  mencari  pekerjaan  tidak  terbatas  dalam
+jangka waktu  seminggu  terakhir  saja,  tetapi  bisa
+dilakukan  beberapa  waktu  yang  lalu  asalkan
+seminggu terakhir masih mencari pekerjaan. Dalam
+kategori   ini   termasuk   mereka   yang   telah
+memasukkan  lamaran  dan  sedang  menunggu
+hasilnya.
+
+Termasuk Mencari Pekerjaan
+
+a)  Seseorang yang sedang bekerja atau mempunyai
+pekerjaan, tetapi masih berusaha mendapatkan
+pekerjaan lain;
+
+b) Seseorang yang dibebastugaskan dari pekerjaan
+dan sudah dipastikan akan kembali ke pekerjaan
+tersebut, tetapi sedang berusaha mendapatkan
+pekerjaan lain;
+
+c)  Seseorang  yang  belum  pernah  bekerja  sama
+sekali,  dan  sedang  berusaha  mendapatkan
+pekerjaan;
+
+d) Seseorang yang sudah pernah bekerja, kemudian
+berhenti  atau  diberhentikan  dari  pekerjaan
+tersebut,  dan  sedang  berusaha  mendapatkan
+pekerjaan;
+
+e)  Seseorang  yang  tidak  sedang  bekerja  atau
+biasanya sekolah atau mengurus rumah tangga,
+dan sedang berusaha mendapatkan pekerjaan.
+
+
+SRH_USAHA
+
+Nomor 20.2: Dalam seminggu terakhir, apakah (NAMA) sedang mempersiapkan suatu
+kegiatan usaha yang baru?
+
+1. YA
+
+2. TIDAK
+
+Pertanyaan ini ditujukan kepada semua anggota rumah tangga berusia 15 tahun
+ke atas yang tidak bekerja, maupun yang bekerja tetapi tidak berstatus
+sebagai berusaha.
+
+Mempersiapkan usaha adalah kegiatan yang dilakukan seseorang dalam rangka
+memulai ‘usaha baru’ (bukan perluasan atau pengembangan dari usaha yang
+sudah ada) selama seminggu terakhir sebelum waktu pendataan. Tujuannya
+adalah untuk memperoleh penghasilan atau keuntungan atas risiko sendiri, baik
+dengan atau tanpa mempekerjakan buruh/karyawan/pegawai, baik yang dibayar
+maupun tidak dibayar.
+
+
+SRH_USAHA
+
+Nomor 20.2: Dalam seminggu terakhir, apakah (NAMA) sedang mempersiapkan suatu
+kegiatan usaha yang baru?
+
+1. YA
+
+2. TIDAK
+
+▪ Mempersiapkan usaha merujuk pada tindakan nyata yang telah/sedang dilakukan,
+seperti:  mengumpulkan  modal  atau  perlengkapan/alat,  mencari  lokasi/tempat,
+mengurus surat ijin usaha, dan sebagainya.
+
+▪ Mempersiapkan usaha baru tidak termasuk yang baru merencanakan, berniat, dan
+baru selesai mengikuti kursus/pelatihan dalam rangka membuka usaha.
+
+▪ Mempersiapkan usaha baru cenderung mengarah pada pekerjaan dengan status
+pekerjaan  berusaha,  baik  berusaha  sendiri,  berusaha  dibantu  buruh  tidak
+tetap/pekerja  keluarga/tidak  dibayar,  atau  berusaha  dibantu  buruh  tetap/buruh
+dibayar.
+
+
+Termasuk sedang mempersiapkan suatu usaha adalah mereka yang tidak
+
+mempunyai usaha dan:
+
+seminggu terakhir/saat pendataan
+
+Sedang mengumpulkan modal berupa uang atau barang untuk keperluan suatu usaha atau
+pekerjaan baik dengan cara menabung (rencana usaha sudah jelas/pasti) atau meminjam dari
+orang lain atau lembaga/instansi yang dapat memberikan kredit usaha.
+
+Sedang/telah mengurus surat izin usaha dalam rangka akan menciptakan suatu usaha atau
+pekerjaan.
+
+Sedang/telah mencari/membangun lokasi/tempat dalam rangka akan menciptakan suatu
+usaha atau pekerjaan, dan
+
+Sedang mempersiapkan suatu usaha bagi mereka yang pernah berusaha dan
+berhenti/bangkrut.
+
+7
+
+
+Contoh sedang mempersiapkan usaha
+
+1    David berencana mendirikan toko mainan di dekat rumahnya. Karena belum punya cukup
+modal, dia sedang menghubungi saudara dan teman terdekatnya untuk mengajak kerja
+sama dalam rangka mengumpulkan modal.
+
+Setelah menyelesaikan kursus teknik makeup, lima hari yang lalu, Stevy berbelanja peralatan
+
+2    makeup guna membuka jasa makeup menggunakan uang tabungannya.
+
+3    Oliver adalah seorang manajer penjualan di supermarket terkenal di kotanya. Akan tetapi dua
+bulan yang lalu dia di-PHK, karena supermarket tempatnya bekerja bangkrut. Seminggu yang
+lalu Oliver mendapat uang pesangon sebanyak 3 bulan gaji. Uang tersebut langsung Brata
+gunakan untuk menyewa sebuah toko kecil yang akan digunakannya untuk menjual barang-
+barang dari plastik di pasar.
+
+Dhita yang bekerja sebagai sekretaris di suatu perusahaan swasta, tiga hari yang lalu
+
+4   mengurus surat izin dalam rangka menyiapkan usaha jasa cuci baju.
+
+Hamiz saat ini sedang mencari lokasi untuk mendirikan rumah makan masakan Padang,
+
+5    setelah tiga bulan yang lalu usaha toko sarung bantal dan seprei yang dibuka di pasar
+bangkrut.
+
+8
+
+
+TIDAK DIGOLONGKAN SEDANG MEMPERSIAPKAN SUATU USAHA:
+
+Sudah mempunyai pekerjaan dengan status berusaha, baik berusaha sendiri, berusaha
+dengan buruh tetap atau berusaha dengan dibantu buruh tidak tetap,
+
+Pada saat pendataan sedang mengadakan perluasan atau pengembangan usaha, seperti:
+menambah jenis komoditi penjualan, membuka cabang baru, menambah usaha baru, dan
+sebagainya.
+
+Contoh:    1) Deddy adalah seorang guru senam yang juga membuka sanggar
+beladiri di rumahnya. Dikarenakan banyak muridnya yang tertarik
+dengan  pakaian  beladiri  yang  dipakai  oleh  Deddy,  dia  juga
+
+
+membuka toko yang menjual pakaian beladiri. Dalam kasus ini
+Deddy tidak dikategorikan sebagai sedang mempersiapkan suatu
+usaha.
+
+2) Haliem mempunyai usaha bubur pedas dengan mempekerjakan
+sepuluh  orang  karyawan  di  Pontianak.  Oleh  karena  banyak
+permintaan dari pelanggannya di daerah Jakarta maka Haliem
+sedang mempersiapkan untuk membuka cabang di Jakarta.
+
+Tidak sedang
+mempersiap
+kan usaha
+
+Kondisi pada saat pendataan     ⁹
+
+
+SRH_LAMA
+
+Nomor 20.3: Sudah berapa lama (NAMA) mencari pekerjaan/mempersiapkan usaha?
+
+
+SRH_LAMA_Y
+
+SRH_LAMA_M
+
+     TAHUN
+
+      BULAN
+
+⮚ Bertujuan untuk memperoleh informasi lamanya seseorang (dalam bulan dan tahun)
+mencari pekerjaan atau mempersiapkan usaha baru.
+
+⮚ Mengidentifikasi pengangguran jangka panjang yaitu mereka yang telah menganggur satu tahun atau 
+lebih.
+
+⮚ Lama mencari pekerjaan/mempersiapkan usaha baru dihitung sejak seseorang melakukan usaha 
+untuk
+mendapatkan pekerjaan.
+
+⮚ Jika seseorang pernah mencari pekerjaan/mempersiapkan usaha lebih dari sekali dalam 
+beberapa
+
+penggal waktu, maka yang dicatat adalah penggal waktu terakhir.
+Contoh pengisian:
+
+a. Jika lamanya mencari pekerjaan adalah 6 bulan:
+
+b. Jika lamanya mencari pekerjaan adalah 1 tahun:
+
+c. Jika lamanya mencari pekerjaan adalah 1 tahun 3 bulan:                                          
+10
+
+
+SRH_ALSN
+
+Nomor 20.4: Apakah alasan utama (NAMA) tidak mencari pekerjaan dan memulai kegiatan
+usaha dalam rentang waktu seminggu terakhir?
+
+SUDAH DITERIMA BEKERJA TAPI BELUM MULAI BEKERJA: alasan bagi seseorang yang tidak mencari
+
+1   pekerjaan karena sudah diterima bekerja tapi pada saat pendataan belum memulainya. Orang yang 
+sudah diterima
+
+bekerja tetapi belum mulai bekerja pada saat pendataan tidak dikategorikan bekerja.
+
+2   SUDAH MEMPUNYAI USAHA TAPI BELUM MEMULAINYA: alasan bagi seseorang yang tidak mempersiapkan
+usaha karena sudah mempunyai usaha yang siap untuk dibuka namun belum mulai dijalankan.
+
+PUTUS ASA (MERASA TIDAK MUNGKIN MENDAPATKAN PEKERJAAN, KURANGNYA PENGALAMAN KERJA,
+KETIDAKSESUAIAN  DENGAN  KEAHLIAN  YANG  DIMILIKI,  ATAU  CALON  PEMBERI  KERJA/MAJIKAN
+MENGANGGAP TERLALU MUDA/TUA):
+
+Alasan bagi seseorang yang berkali-kali mencari pekerjaan tetapi tidak berhasil mendapatkan 
+pekerjaan sehingga ia
+merasa tidak mungkin mendapat pekerjaan yang diinginkan.
+
+Kelompok yang juga termasuk pekerja putus asa adalah seseorang yang sebelumnya gagal memperoleh 
+pekerjaan,
+yang disebabkan karena kurangnya pengalaman kerja, ketidaksesuaian dengan keahlian yang dimiliki, 
+kurangnya
+lapangan pekerjaan, atau calon pemberi kerja/majikan menganggap terlalu muda/tua.
+
+
+SRH_ALSN
+
+Nomor 20.4: Apakah alasan utama (NAMA) tidak mencari pekerjaan dan memulai kegiatan
+usaha dalam rentang waktu seminggu terakhir?
+
+Alasan  bagi  seseorang  yang  putus  asa  (merasa  tidak  mungkin  mendapatkan
+pekerjaan) tidak termasuk:
+
+a. Sibuk mengurus rumah tangga;
+
+b. Sedang sekolah;
+
+c. Ketidakmampuan secara fisik dalam bekerja atau sudah lanjut usia (jompo).
+
+Apabila alasan yang dikemukakan adalah seperti pada butir a sampai dengan c di atas, maka
+kembalikan ke alasan yang sesuai dengan kode yang tersedia, yaitu:
+
+a. Bagi seseorang yang mengurus rumah tangga, maka kode 5 yang dipilih.
+
+b. Bagi seseorang yang sedang sekolah, maka kode 5 yang dipilih.
+
+c. Bagi seseorang yang tidak mampu melakukan pekerjaan karena lanjut usia atau cacat
+fisik, dan seminggu terakhir tidak bekerja, maka kode 7 yang dipilih.
+
+
+SRH_ALSN
+
+Nomor 20.4: Apakah alasan utama (NAMA) tidak mencari pekerjaan dan memulai kegiatan
+usaha dalam rentang waktu seminggu terakhir?
+
+SUDAH MEMPUNYAI PEKERJAAN/USAHA: alasan ini terutama ditujukan kepada seseorang yang telah
+
+4   mempunyai pekerjaan/usaha atau telah bekerja, sehingga mereka merasa tidak perlu mencari 
+pekerjaan dan
+
+mempersiapkan usaha.
+
+MELAKUKAN KEGIATAN LAIN (MENGURUS RUMAH TANGGA/SEKOLAH): adalah alasan bagi seseorang
+
+5   yang tidak mencari pekerjaan dan tidak mempersiapkan usaha, karena mengurus rumah tangga, atau 
+karena
+
+sedang bersekolah/baru lulus sekolah/akan melanjutkan sekolah.
+
+KURANGNYA INFRASTRUKTUR (ASET, JALAN, TRANSPORTASI, LAYANAN KETENAGAKERJAAN)
+
+ATAU TIDAK ADA MODAL: adalah alasan bagi seseorang yang tidak mencari pekerjaan dan tidak
+mempersiapkan usaha karena:
+
+a. Keterbatasan aset pribadi, contohnya: tempat, peralatan, dll;
+
+b. Keterbatasan/buruknya kondisi jalan;
+
+c. Keterbatasan akses transportasi;
+
+d. Tidak adanya layanan/agen ketenagakerjaan yang diharapkan dapat membantu penyediaan lapangan
+
+pekerjaan; atau
+
+e. Tidak punya atau kekurangan modal.
+
+
+SRH_ALSN
+
+Nomor 20.4: Apakah alasan utama (NAMA) tidak mencari pekerjaan dan memulai kegiatan
+usaha dalam rentang waktu seminggu terakhir?
+
+TIDAK MAMPU MELAKUKAN PEKERJAAN: alasan bagi seseorang yang tidak mencari pekerjaan dan atau
+tidak mempersiapkan usaha, karena keadaan fisik dan mentalnya tidak memungkinkan untuk melakukan
+
+7    pekerjaan, seperti sudah jompo atau disable. Orang jompo dianggap tidak mampu lagi melakukan
+
+pekerjaan. Cacat yang dimaksud adalah yang benar-benar tidak bisa melakukan pekerjaan apa pun 
+karena
+
+kecacatannya. Contohnya lumpuh, tidak punya tangan dan kaki sama sekali, dll.  Jika responden cacat 
+tapi
+sebenarnya masih dapat bekerja, maka tidak masuk alasan ini. Alasan ini hanya boleh terisi bagi 
+responden
+yang tidak bekerja seminggu terakhir dan bukan sementara tidak bekerja (Pertanyaan nomor 7.1–7.3=2,
+pertanyaan nomor 8.1=2).
+
+SELAIN ALASAN DI ATAS,TULISKAN: ........ : alasan bagi seseorang yang tidak mencari pekerjaan dan 
+atau
+
+8   tidak mempersiapkan usaha, karena alasan-alasan lain yang tidak disebutkan di atas. Jika 
+jawaban responden
+sudah terdapat pada kategori 1 s.d. 7 maka tidak diperbolehkan ditulis pada pilihan lainnya.
+
+Jika jawaban pertanyaan 20.4 berkode 8 (SELAIN ALASAN DI ATAS), maka akan ada pertanyaan lanjutan,
+yaitu Tuliskan alasan utama lainnya: ..........
+
+Contohnya: merasa sudah cukup/mempunyai penghasilan, hamil, melahirkan, nifas, masih kecil, sudah 
+tua,
+malas, tidak diperbolehkan orang tua, sedang berlibur, sedang ada acara adat, responden yang 
+termasuk ART
+yang sedang ditahan oleh pihak berwajib, belum sembuh dari sakit, dan pekerjaan dibatasi karena 
+jabatan adat.
+
+Jika responden menyatakan lebih dari satu alasan, tanyakan satu alasan utama
+
+
+SRH_JOB
+
+Nomor 20.5: Dalam sebulan terakhir, apakah (NAMA) aktif mencari pekerjaan?
+
+1. YA
+
+2. TIDAK
+
+Bertujuan untuk membentuk kategori pengangguran dan angkatan kerja potensial menurut
+konsep ICLS-19.
+
+Mencari pekerjaan dalam rincian ini harus dilakukan secara aktif (tidak termasuk yang hanya
+menunggu jawaban lamaran pekerjaan) dan dilakukan dalam periode sebulan terakhir.
+
+Aktivitas apa pun untuk mencari pekerjaan berbayar harus dicatat sebagai kode 1 (YA),
+meskipun jumlah aktivitasnya sedikit atau jika pekerjaan yang dicari adalah pekerjaan
+sambilan yang hanya berlangsung beberapa jam dalam seminggu.
+
+Pertanyaan ini hanya ditujukan kepada semua anggota rumah tangga
+berusia 15 tahun ke atas yang sebelumnya teridentifikasi tidak bekerja
+
+
+SRH_BUS
+
+Nomor 20.6: Dalam sebulan terakhir, apakah (NAMA) aktif mempersiapkan suatu
+kegiatan usaha yang baru?
+
+1. YA
+
+2. TIDAK
+
+Bertujuan untuk membentuk kategori pengangguran dan angkatan kerja
+
+potensial menurut konsep ICLS-19. Mempersiapkan usaha dalam rincian ini harus dilakukan
+secara aktif dan dilakukan dalam periode waktu sebulan terakhir.
+
+Aktivitas apa pun untuk dalam usaha untuk mencoba memulai suatu usaha harus dicatat, meskipun
+
+a.   jumlah aktivitasnya sedikit. Kegiatan yang umum dilakukan untuk memulai suatu usaha meliputi
+mengajukan pinjaman, mencari tanah, bangunan atau peralatan, atau mengajukan permohonan izin
+
+untuk memulai suatu usaha.
+
+Hal ini mengacu pada aktivitas yang berlangsung hingga usaha beroperasi dan siap menerima
+
+b.   pelanggan atau memproduksi barang atau jasa. Mencari klien setelah usaha beroperasi dianggap
+
+sebagai bagian dari pekerjaan dalam usaha dan bagian dari waktu kerja.
+
+Contoh aktif mempersiapkan usaha dalam sebulan terakhir adalah memasukkan berkas izin
+usaha ke kantor pemerintah dalam periode tersebut, tidak hanya menunggu izin usaha keluar.
+
+
+SRH_MTD
+
+Nomor 20.7: Dalam sebulan terakhir, apakah upaya utama yang (NAMA) lakukan untuk
+mendapatkan pekerjaan/mempersiapkan usaha?
+
+01. Mendaftar kepada majikan/pemberi kerja
+
+02. Memasang atau menjawab/merespon iklan lowongan kerja
+
+03. Membaca iklan lowongan pekerjaan
+
+04. Mengunggah/memperbarui CV pada situs profesional/jaringan sosial online
+
+05. Mendaftar pada bursa kesempatan kerja pemerintah
+
+06. Mendaftar pada bursa kesempatan kerja swasta
+
+07. Mengikuti tes/wawancara kerja
+
+08. Meminta bantuan keluarga, kenalan atau lainnya
+
+09. Mencari informasi pekerjaan di pabrik atau tempat-tempat kerja
+
+10. Mencari bantuan modal untuk memulai usaha
+
+11. Mencari tanah, gedung, peralatan, bahan-bahan untuk mempersiapkan usaha
+
+12. Mendaftarkan izin usaha untuk memulai usaha
+
+13. Lainnya (sebutkan) .......
+
+Jika responden menyatakan lebih dari satu upaya dalam mencari pekerjaan/
+mempersiapkan usaha, catat aktivitas pencarian kerja utama yang dilakukan responden.
+
+
+SRH_ACT
+
+Nomor 20.8: Selain membaca iklan lowongan kerja, apakah (NAMA)
+melakukan hal lain dalam sebulan terakhir untuk mencari
+pekerjaan/memulai usaha?
+
+1. YA
+
+2. TIDAK
+
+⮚ Pertanyaan ini hanya ditanyakan kepada mereka yang menjawab MEMBACA IKLAN LOWONGAN
+PEKERJAAN (pertanyaan Nomor 20.7 terisi kode 03) sebagai aktivitas utama mereka dalam
+mencari pekerjaan atau mempersiapkan usaha.
+
+⮚ Bertujuan untuk mengetahui metode pencarian kerja tambahan yang digunakan oleh mereka
+yang melaporkan metode pasif sebagai metode pencarian kerja utama.
+
+⮚ Membaca iklan lowongan pekerjaan dianggap sebagai metode pencarian kerja pasif karena 
+tidak
+melibatkan interaksi langsung dengan pekerjaan atau peluang usaha. Sebagai konsekuensinya,
+mereka yang hanya membaca iklan lowongan pekerjaan dapat dikecualikan dari pengukuran
+tenaga kerja yang kurangnya termanfaatkan (labour underutilization). Pertanyaan ini juga untuk
+memastikan bahwa mereka yang melaporkan membaca iklan lowongan pekerjaan sebagai
+metode utama pencarian kerja tetap dapat diidentifikasi apabila mereka juga melakukan aktivitas
+pencarian kerja lain yang bersifat aktif.
+
+18
+
+
+SRH_DUR
+
+Nomor 20.9: Sudah berapa lama (NAMA) tidak bekerja dan berusaha menemukan
+pekerjaan/memulai usaha?
+
+1. KURANG DARI 1 BULAN
+
+2. 1 BULAN SAMPAI < 3 BULAN
+
+3. 3 BULAN SAMPAI < 6 BULAN
+
+4. 6 BULAN SAMPAI < 12 BULAN
+
+5. 1 TAHUN SAMPAI < 2 TAHUN
+
+6. 2 TAHUN ATAU LEBIH
+
+Penjelasan:
+
+a.  Pertanyaan ini digunakan untuk mengidentifikasi durasi pengangguran bagi orang-orang yang sedang
+menganggur pada saat pendataan, dan
+
+b. Untuk mengidentifikasi orang-orang yang termasuk dalam kategori pengangguran jangka panjang.
+
+c.  Lama mencari pekerjaan/memulai usaha dihitung sejak seseorang melakukan usaha untuk mendapatkan
+
+pekerjaan.
+
+
+Contoh:
+
+Saat pendataan Ramdan tidak bekerja, dan saat ini sedang mencari
+pekerjaan. Proses mencari pekerjaan sudah dilakukan sejak 6 bulan
+yang lalu, walaupun saat itu ia masih bekerja. Ramdan sudah tidak
+bekerja lagi sejak 3 bulan yang lalu. Dalam kasus ini, isian jawaban
+dihitung sejak Ramdan berhenti bekerja yaitu selama 3 bulan.
+
+3 bulan
+
+Gambar ilustrasi penentuan lama mencari kerja
+saat responden tidak bekerja     19
+
+
+SRH_YER
+
+Nomor 20.10: Selama setahun terakhir, apakah (NAMA) mencari pekerjaan/
+
+mempersiapkan usaha?
+
+1. YA
+
+2. TIDAK
+
+Penjelasan:
+
+a. Hanya ditanyakan kepada responden yang saat ini tidak bekerja dan tidak sedang
+mencari pekerjaan seperti yang terdapat pada pertanyaan sebelumnya.
+
+b. Aktivitas apa pun selama 12 bulan sebelumnya harus dicatat sebagai kode 1 (YA).
+
+20
+
+
+SRH_DES
+
+Nomor 20.11: Saat ini, apakah (NAMA) menginginkan pekerjaan?
+
+1. YA
+
+2. TIDAK
+
+Bertujuan untuk mengidentifikasi salah satu kategori Bukan Angkatan Kerja (BAK) menurut ICLS-19
+yaitu penduduk yang benar-benar tidak menginginkan pekerjaan.
+
+⮚ Hanya ditanyakan kepada orang-orang yang saat ini tidak sedang mencari pekerjaan
+maupun mempersiapkan usaha. Fokus pertanyaannya harus pada keinginan orang
+tersebut untuk bekerja dan bukan pada jenis pekerjaan atau bagaimana pekerjaan itu bisa
+didapatkan.
+
+⮚ Jawaban yang diberikan harus merupakan indikasi spontan dari responden
+dan pewawancara tidak boleh memberikan arahan kepada responden tentang
+jenis pekerjaan atau tingkat gaji yang akan didapatkan.
+
+21
+
+
+SRH_DWY
+
+Nomor 20.12: Apakah alasan utama (NAMA) tidak mencari pekerjaan dan tidak memulai kegiatan
+usaha                                                                   dalam rentang waktu 4 
+minggu terakhir?
+
+..
+
+01. MENUNGGU HASIL PENCARIAN KERJA SEBELUMNYA
+
+02. MENUNGGU PEMANGGILAN DARI PEKERJAAN SEBELUMNYA
+
+03. MENUNGGU MUSIM DIMULAI
+
+04. MENUNGGU UNTUK MEMULAI PEKERJAAN/USAHA YANG BARU
+
+05. MERASA LELAH MENCARI PEKERJAAN ATAU TIDAK ADA PEKERJAAN DI AREA SEKITAR
+
+06. TIDAK ADA KETERAMPILAN YANG SESUAI ATAU TIDAK BERPENGALAMAN
+
+07. DIANGGAP TERLALU MUDA/TUA OLEH PENYEDIA PEKERJAAN
+
+08. SEDANG BERSEKOLAH/MENGIKUTI PELATIHAN
+
+09. MENGURUS RUMAH TANGGA
+
+10. BERTANI/MENANGKAP IKAN UNTUK KEBUTUHAN KELUARGA
+
+11. MEMILIKI KETERBATASAN (DISABILITAS, CEDERA, DAN PENYAKIT)
+
+12. MEMILIKI DANA PENSIUN/PESANGON ATAU MEMILIKI SUMBER PENDAPATAN YANG LAIN
+
+13. LAINNYA, TULISKAN ….
+
+Digunakan untuk mengidentifikasi alasan tidak mencari pekerjaan, yang mencakup pekerja yang putus 
+asa yang
+tidak mencari pekerjaan karena mereka tidak yakin pekerjaan itu tersedia.
+
+Mengidentifikasi mereka yang akan memulai suatu pekerjaan di masa mendatang yang dapat dianggap 
+sebagai
+pengangguran berdasarkan kriteria lainnya.
+
+Jika responden menyebutkan beberapa alasan, salah satunya adalah kategori 04 (menunggu untuk memulai
+pekerjaan atau bisnis baru), maka harus dicatat sebagai kode 04. Jika responden menyebutkan 
+beberapa alasan
+tanpa menyebutkan alasan kode 4 diantaranya, maka catat alasan utama sebagaimana dilaporkan secara
+subjektif oleh responden.
+
+Jika responden menyatakan lebih dari satu alasan, tanyakan satu alasan utama             ₂₂
+
+
+SRH_FTR
+
+Nomor 20.13: Berapa lama (NAMA) berharap mulai dapat bekerja pada pekerjaan atau
+
+kegiatan usaha baru ini?
+
+1. KURANG DARI 1 BULAN
+
+2. 1-3 BULAN
+
+3. LEBIH DARI 3 BULAN
+
+• Mengidentifikasi responden yang telah mendapatkan pekerjaan untuk memulai dalam periode
+singkat berikutnya atau yang memiliki rencana konkret/nyata untuk memulai usaha dalam
+periode singkat berikutnya.
+
+• Penghitungan waktu untuk pertanyaan ini dihitung saat pendataan.
+
+23
+
+
+SRH_FAN
+
+Nomor 20.14: Jika keputusan untuk memulai pekerjaan/usaha bergantung pada
+(NAMA), bisakah (NAMA) memulainya dalam rentang seminggu terakhir?
+
+1. YA
+
+2. TIDAK
+
+⮚ Mengidentifikasi apakah jika diberi wewenang, responden bersedia untuk memulai
+pekerjaan/usaha pada rentang seminggu terakhir.
+
+⮚ Merupakan bagian dari rangkaian pertanyaan yang diperlukan untuk mengidentifikasi
+pengangguran dan potential labour force.
+
+⮚ Fokus pertanyaan ini adalah pada ketersediaan waktu responden untuk
+mulai bekerja dalam waktu singkat (seminggu sebelum wawancara) jika
+pekerjaan atau peluang usaha yang mereka tunggu sudah siap untuk dimulai.
+Responden harus menjawab dengan mengacu pada ketersediaan waktu
+mereka   dan bukan berdasarkan karakteristik pekerjaan atau usaha.
+
+24
+
+
+SRH_AVN
+
+Nomor 20.15: Jika peluang bekerja/usaha telah tersedia, apakah (NAMA)
+
+siap/bersedia mulai bekerja/usaha dalam rentang seminggu terakhir?
+
+1. YA
+
+2. TIDAK
+
+⮚ Untuk mengidentifikasi responden yang siap bekerja, baik mereka sedang mencari
+pekerjaan atau tidak.
+
+⮚ Mengidentifikasi pengangguran dan potential labour force .
+
+⮚ Fokus pertanyaan ini adalah pada ketersediaan waktu responden untuk mulai bekerja
+dalam waktu singkat (seminggu sebelum wawancara) jika ada peluang pekerjaan atau
+usaha. Responden tidak perlu mempertimbangkan jenis pekerjaan atau gaji tertentu.
+Responden harus menjawab berdasarkan ketersediaan waktu mereka dan bukan
+berdasarkan karakteristik pekerjaan atau usaha.
+
+25
+
+
+SRH_AVL
+
+Nomor 20.16: Apakah (NAMA) siap/bersedia mulai bekerja/usaha dalam rentang 2 minggu ke
+depan?
+
+1. YA
+
+2. TIDAK
+
+Ilustrasi rentang waktu untuk menentukan kesiapan/kesediaan menerima tawaran pekerjaan.
+
+⮚ Ditanyakan jika jawaban pertanyaan nomor 20.14 atau 20.15 berkode 2.
+
+⮚ Untuk mengidentifikasi responden yang bersedia bekerja, baik mereka sedang mencari pekerjaan
+atau 
+tidak.
+
+⮚ Mengidentifikasi pengangguran dan potential labour force.
+
+⮚ Bagi responden yang tidak bersedia bekerja pada minggu referensi (yaitu mereka menjawab 
+tidak
+pada pertanyaan sebelumnya), mereka ditanya apakah mereka bersedia bekerja dalam dua minggu
+setelah wawancara.
+
+⮚ Fokus pertanyaan ini adalah pada ketersediaan waktu responden untuk mulai bekerja dalam waktu 
+singkat
+berikutnya jika ada pekerjaan atau peluang usaha. Responden tidak perlu mempertimbangkan jenis 
+pekerjaan
+atau                                                                           gaji apa pun. 
+Responden harus menjawab dengan mengacu pada ketersediaan waktu mereka dan bukan
+berdasarkan karakteristik pekerjaan atau usaha.
+
+
+⮚ Pertanyaan nomor 20.15 dan 20.16 bertujuan untuk memperoleh informasi mengenai
+kesiapan, ketersediaan waktu, atau kemauan responden untuk mulai bekerja jika ada
+tawaran pekerjaan atau peluang usaha.
+
+⮚ Dalam kerangka ICLS-19, aspek availability atau kesiapan/kemauan untuk
+
+berpartisipasi dalam pasar tenaga kerja diukur dengan dua pendekatan:
+
+1    Mengidentifikasi ketersediaan waktu atau kemauan untuk bekerja dalam rentang
+seminggu terakhir sebelum pendataan (Pertanyaan Nomor. 20.15)
+
+2    Mengidentifikasi ketersediaan waktu atau kemauan untuk bekerja
+dalam dua minggu ke depan sejak pendataan dilakukan
+(Pertanyaan Nomor.20.16)
+
+27
+
+
+SRH_NAR
+
+Nomor 20.17: Mengapa (NAMA) tidak siap/bersedia mulai bekerja/usaha
+dalam rentang 2 minggu ke depan?
+
+1. MENUNGGU PEMANGGILAN DARI PEKERJAAN SEBELUMNYA
+
+2. MENUNGGU MUSIM DIMULAI
+
+3. SEDANG BERSEKOLAH/MENGIKUTI PELATIHAN
+
+4. MENGURUS RUMAH TANGGA
+
+5. BERKEBUN/MENANGKAP IKAN UNTUK KEBUTUHAN KELUARGA
+
+6. MEMILIKI DANA PENSIUN/PESANGON
+
+7. MEMILIKI KETERBATASAN (DISABILITAS, CEDERA, DAN
+PENYAKIT)
+
+⮚ Ditujukan kepada individu yang tidak bekerja dan tidak tersedia untuk mulai
+bekerja dalam rentang 2 minggu ke depan, baik yang sedang mencari pekerjaan
+maupun yang tidak.
+
+⮚ Menganalisis alasan ketidaktersediaan untuk bekerja,
+
+28
+
+
+SRH_MAC
+
+Nomor 20.18: Manakah dari pernyataan berikut yang paling menggambarkan
+kegiatan utama yang sedang (NAMA) lakukan saat ini?
+
+1. Bersekolah/mengikuti pelatihan
+
+2. Terlibat dalam tanggung jawab rumah tangga/keluarga
+
+3. Bertani/menangkap ikan untuk menghasilkan pangan bagi keluarga
+
+4. Pensiunan atau penerima pesangon
+
+5. Memiliki penyakit, cedera, dan disabilitas jangka panjang
+
+6. Melakukan pekerjaan sukarela, komunitas, atau amal
+
+7. Terlibat dalam kegiatan budaya atau rekreasi
+
+8. Lainnya, tuliskan…..
+
+⮚ Untuk Mengevaluasi kegiatan utama responden yang tidak sedang bekerja, dengan menggali 
+aktivitas
+
+utama yang mereka anggap paling mencerminkan keadaan mereka saat ini.
+
+⮚ Merupakan pertanyaan terkait persepsi responden yang mencerminka pada kategori mana yang 
+menurut
+responden paling menggambarkan kegiatan yang mereka lakukan.
+
+⮚ Menganalisis dan membandingkan klasifikasi angkatan kerja, khususnya untuk 
+mengidentifikasi
+perbedaan antara persepsi subyektif responden dan status menurut definisi ketenagakerjaan.
+
+29
+
+
+CONTOH
+
+Seorang ibu rumah tangga yang menjawab kegiatan utamanya adalah
+"mengurus  rumah  tangga",  namun  dalam  pertanyaan  lain
+menyatakan  sedang  mencari  pekerjaan  dan  siap  mulai  bekerja
+minggu ini. Maka, secara persepsi dia tidak bekerja, tetapi secara
+statistik dia adalah penganggur aktif.
+
+30
+
+
+31
+

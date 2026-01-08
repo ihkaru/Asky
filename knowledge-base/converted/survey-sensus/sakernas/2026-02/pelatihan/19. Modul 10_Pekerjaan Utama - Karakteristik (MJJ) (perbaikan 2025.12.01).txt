@@ -1,0 +1,3042 @@
+20
+
+MODUL 10   - PEKERJAAN UTAMA      -
+KARAKTERISTIK (MJJ)
+
+
+Pengantar Modul 10 (1)
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+01
+
+Modul ini ditujukan untuk responden yang telah
+diidentifikasi sebagai bekerja berdasarkan pertanyaan
+sebelumnya.
+
+02
+
+Modul ini dimulai dengan menangkap informasi apakah
+responden hanya memiliki satu pekerjaan/usaha, atau
+beberapa pekerjaan/usaha.
+
+03
+
+Modul ini memandu responden untuk fokus pada pekerjaan/usaha
+mereka yang biasanya paling banyak jam kerjanya (yaitu
+pekerjaan atau usaha utama). Selanjutnya, modul akan
+menangkap informasi tentang karakteristik pekerjaan/usaha utama:
+lapangan pekerjaan, jenis pekerjaan dan status pekerjaan.
+
+2
+
+
+Pengantar Modul 10 (2)
+
+PEKERJAAN UTAMA – KARAKTERISTIK (MJJ)
+
+04
+
+Modul ini penting untuk menyediakan berbagai informasi,
+tidak hanya terkait analisis lapangan, jenis, dan status
+pekerjaan, namun juga untuk pertanyaan tambahan
+tentang pekerjaan utama.
+
+05
+
+Alur pertanyaan dapat berbeda, tergantung pada identifikasi
+pada status pekerjaan apakah sebagai pekerja dependen
+(pekerja, magang yang dibayar, atau pekerja keluarga), atau
+pekerja independen (berusaha).
+
+06
+
+Modul ini juga dapat mengidentifikasi pekerja yang mendapatkan
+upah/gaji, maupun kooperator (co-operator) dalam usaha
+keluarga  atau rumah tangga.
+
+3
+
+
+Kondisi Tidak
+Masuk Modul 10
+
+Responden sudah diterima kerja, namun belum mulai bekerja
+saat pendataan tidak masuk ke modul 10.
+
+Responden yang mempunyai usaha namun sudah tidak
+beroperasi lebih dari 3 bulan (misal: penjual bendera yang hanya
+berdagang saat Agustus-an) maka tidak masuk ke modul 10.
+
+
+Nomor 10.1 (MJJ_MULT) (1)
+
+Pertanyaan Nomor 10.1 ditujukan untuk responden yang teridentifikasi bekerja atau
+
+sementara tidak bekerja.
+
+JUMLAH PEKERJAAN/USAHA
+
+Pertanyaan ini untuk mengidentifikasi responden yang memiliki
+satu atau lebih dari satu pekerjaan/usaha.
+
+Tujuan pertanyaan ini adalah untuk identifikasi:
+
+1. Responden yang memiliki beberapa pekerjaan/usaha.
+
+2. Responden  yang  harus  memberikan  informasi  tentang
+pekerjaan kedua/pekerjaan tambahan.
+
+5
+
+
+Nomor 10.1 (MJJ_MULT) (2)
+
+Seseorang yang bekerja untuk lebih dari satu pelanggan tidak
+dianggap memiliki lebih dari satu pekerjaan/usaha.
+
+Pekerjaan/usaha  yang  terpisah  harus  melibatkan  kegiatan
+
+ekonomi yang berbeda atau status pekerjaan yang berbeda.
+
+Contoh: seseorang yang menjalankan usaha dan juga bekerja
+sebagai pegawai pemerintah, atau seorang yang menjalankan
+usaha toko kelontong dan menjadi sopir taksi di waktu lain.
+
+Untuk pekerja, ini merujuk pada jumlah pemberi kerja yang mereka miliki.
+
+Misalnya, seorang karyawan dari sebuah agensi memiliki satu pekerjaan, terlepas
+dari berapa banyak pelanggan yang mungkin mereka layani melalui agensi tersebut.
+
+6
+
+
+Pengantar untuk Nomor 10.2
+
+jika responden hanya memiliki satu
+pekerjaan/usaha
+
+jika responden memiliki lebih dari satu
+pekerjaan/usaha
+
+MJJ_INTROB
+
+Pernyataan ini membantu responden yang memiliki
+beberapa pekerjaan untuk mengidentifikasi pekerjaan/ 
+usaha utama (pekerjaan dengan waktu biasanya 
+terbanyak untuk menghasilkan pendapatan) mereka
+dalam menjawab pertanyaan-pertanyaan berikutnya.
+
+7
+
+
+Penjelasan PEKERJAAN/USAHA UTAMA (1)
+
+
+Pekerjaan/usaha utama menurut
+standar internasional adalah
+pekerjaan/usaha di mana
+seseorang   biasanya menghabiskan
+waktu paling banyak, meskipun
+mereka mungkin tidak bekerja
+pada seminggu terakhir.
+
+Jika biasanya memiliki dua
+pekerjaan dengan waktu yang 
+sama, maka pekerjaan/usaha
+utama adalah yang memberikan
+pendapatan tertinggi.
+
+Jika punya lebih dari
+satu pekerjaan dan
+salah satu
+pekerjaannya adalah
+subsisten, maka
+penentuan pekerjaan
+utama tidak boleh 
+pekerjaan yang 
+subsisten.
+
+Jika hanya punya 
+satu pekerjaan 
+subsisten, maka
+pekerjaan utama
+adalah pekerjaan
+subsisten tersebut.
+
+
+1 Waktu
+
+2 Pendapatan
+
+Salah Satu :
+
+SUBSISTEN
+
+UTAMA : tidak boleh
+SUBSISTEN
+
+HANYA Satu :
+SUBSISTEN 🡪
+UTAMA
+
+8
+
+
+Penjelasan PEKERJAAN/USAHA UTAMA (2)
+
+
+Contoh pencatatan:
+
+Jika responden bekerja di usaha pertanian dengan banyak
+komoditas, hanya dicatat satu pekerjaan. Untuk menentukan
+isian pertanyaan 9.3, 9.4, dan 10.2–10.4 (KBLI/KBJI), pilih
+komoditas  yang  paling  banyak  menyita  waktu.  Jika
+waktunya  sama,  pilih  yang  penghasilannya  paling  besar.
+Karakteristik lain di modul 10 dan seterusnya mengacu pada
+usaha pertanian tersebut.
+
+Pekerjaan : Usaha pertanian (padi, sayur, ayam).
+Komoditas : Petani padi (waktu terbanyak).
+
+Karakteristik  lainnya  merujuk  pada  usaha  pertanian
+(termasuk  petani  padi,  sayur  dan  peternak  ayam).
+Misalnya:  jam  kerja  yang  dicatat  total  jam  kerja  di
+pertanian padi, sayuran dan peternak ayam.
+
+Contoh Kasus:
+
+Pak Makmur seorang PNS di Pemda dan pedagang pulsa. Seminggu yang lalu Pak Makmur sedang
+cuti dengan alasan pribadi sehingga tidak masuk kantor, tetapi Pak Makmur masih menjalankan usaha
+jual pulsanya.
+
+🡪 Walaupun seminggu terakhir Pak Makmur sedang cuti dari pekerjaan PNS, dan masih berjualan
+pulsa, 
+maka pekerjaan utama pada modul 10 untuk Pak Makmur adalah sebagai PNS.
+
+9
+
+
+Nomor 10.2
+
+(MJJ_OCCTLE) (1)
+
+APA YANG DIKERJAKAN
+
+▪ Pertanyaan ini untuk mengidentifikasi lapangan dan jenis pekerjaan.
+
+▪ Lapangan   usaha/pekerjaan   ialah   bidang   kegiatan   dari
+pekerjaan/usaha/perusahaan/kantor tempat seseorang bekerja, atau yang
+dihasilkan oleh perusahaan/kantor tempat responden bekerja.
+
+▪ Jenis  pekerjaan  adalah  macam  pekerjaan  yang  dilakukan  oleh
+seseorang atau ditugaskan kepada seseorang atau apa yang dilakukan
+di tempat bekerjanya.
+
+PENGISIAN HARUS SELENGKAP-LENGKAPNYA untuk memudahkan pengkodean.
+
+Umumnya terdiri dari nama jabatan (spesifik) dan/atau apa yang dikerjakan.
+
+Penulisan jawaban dalam Bahasa Indonesia, hindari istilah-istilah daerah seperti bawon, matun, dsb.
+
+10
+
+10
+
+
+Nomor 10.2 (MJJ_OCCTLE) (2)
+
+
+PENULISAN YANG
+SALAH
+
+Petani padi
+
+Penjual pakaian di toko
+Operator mesin
+
+Tukang pembuat tekstil
+
+Manajer bagian produksi
+Manajer umum
+
+PENULISAN YANG BENAR
+
+Pemilik, pembajak dan penebar benih padi
+
+Pemilik,  melayani  pembeli,  dan  berbelanja  barang
+dagangan
+
+• Operator mesin pengolah kayu
+
+• Operator mesin produk barang dari karet
+
+• Tukang tenun, rajut
+
+• Tukang jahit, pembuat pakaian
+
+• Pembuat pakaian dari bulu
+
+• Manajer bagian produksi pertanian
+
+• Manajer hotel
+
+• Manajer bagian jasa profesional perusahaan
+
+• Manajer umum usaha industri pengolahan
+
+• Manajer umum usaha transportasi
+
+11
+
+
+Nomor 10.2 (MJJ_OCCTLE) (3)
+
+
+PENULISAN YANG
+SALAH
+
+Manajer umum
+
+Teknisi teknik
+Juru tata usaha
+
+Supervisor
+Polisi
+
+Buruh bangunan
+
+PENULISAN YANG BENAR
+
+• Manajer umum usaha industri pengolahan
+
+• Manajer umum usaha transportasi
+
+• Teknisi teknik sipil
+
+• Teknisi teknik kimia
+
+• Juru tata usaha akuntansi
+
+• Juru tata usaha pergudangan
+
+• Juru tata usaha perpustakaan
+
+• Supervisor konstruksi gedung
+
+• Supervisor perawatan sumur minyak
+
+• Foreman pekerjaan jalan
+
+• Perwira POLRI
+
+• Bintara POLRI
+
+• Tukang  tembok,  pasang  blok,  penyiapan  struktur
+bangunan
+
+• Kenek yang membantu tukang-buruh bangunan
+
+12
+
+
+Nomor 10.3 (MJJ_OCCMTD)
+
+KOMODITAS UTAMA
+
+Pertanyaan ini untuk menanyakan output yang
+dihasilkan dari tempat kerja. Informasi ini akan
+berguna   bagi PML untuk mengidentifikasi lapangan 
+pekerjaan responden sehingga harus diisi sejelas
+mungkin.
+
+13
+
+
+Nomor 10.4 (MJJ_BIDANG)
+
+BIDANG TEMPAT BEKERJA
+
+
+Isian dari pertanyaan ini digunakan
+untuk mengidentifikasi lapangan 
+pekerjaan sehingga harus diisi sejelas
+mungkin.
+
+Ada beberapa hal yang harus diperhatikan dalam mengisi jawaban
+pertanyaan ini:
+
+1.  Hindari   hanya   menulis   nama   usaha/perusahaan/kantor.
+Pengecualian dapat dilakukan pada nama yang sudah mencakup
+kegiatan yang dilakukan. Contoh: Rumah Makan “Mendang Mending”,
+Hotel “Swiss Bell”, “PT. KONSTRUKSI ERA MANDIRI’, dll.
+
+2.  Bidang berupa perdagangan eceran, ditulis juga lokasi penjualan
+(toko, kaki lima, los pasar, pedagang keliling, toko online, dll). Tuliskan
+Lokasi usahanya apakah di tok0, los pasar dan lain-lain.
+
+3.  Pada bidang pendidikan formal, jangan hanya ditulis jenjangnya 
+saja tetapi juga status negeri/swasta. Contoh: SD Negeri Cibubur 01
+Pagi, SMP Swasta Pangudi Luhur, SMA Swasta Tarakanita, dll.
+
+14
+
+
+CONTOH KASUS MODUL 10
+
+NOMFOeRbr1u0a.r1i 2S0.2D5. 10.4
+
+
+Nexa font family
+
+Nexa font family
+
+Master template
+
+Master template
+
+Change colors scheme
+
+SAKERNAS FEBRUARI 2026
+
+15
+
+
+10.1 MJJ_MULT
+
+  CONTOH 1         Apakah (NAMA) biasanya memiliki lebih dari satu pekerjaan/usaha?
+
+1. TIDAK, HANYA SATU PEKERJAAN/USAHA
+
+2. YA, LEBIH DARI SATU PEKERJAAN/USAHA
+
+10.2 MJJ_OCCTLE
+
+
+ASAHY
+
+Pegawai Swasta di
+
+Bidang Periklanan.
+
+Seminggu Terakhir
+Bekerja dari
+
+Senin - Jumat.
+
+?
+
+Apa yang dikerjakan (NAMA) di tempat kerja pada pekerjaan utama?
+MEMBUAT DESAIN PERIKLANAN
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: Mencangkul dan mencabut rumput, mengemudi ojek motor, menjual bubur ayam
+keliling, melakukan pekerjaan tukang bangunan, mengajar les piano, staf tata usaha, dll)
+
+10.3 MJJ_OCCMTD
+
+Apa komoditas utama yang diproduksi/dihasilkan/dijual/dilayani dari
+kegiatan usaha/perusahaan/kantor tempat (NAMA) bekerja?
+
+JASA PERIKLANAN
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: padi, meja/kursi kayu, jasa angkutan penumpang, jasa pendidikan, jasa
+pemerintahan, jasa konstruksi, dll)
+
+10.4 MJJ_BIDANG
+
+
+Bagaimana
+
+isian Nomor
+
+10.1 s.d. 10.4
+
+Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA)
+bekerja?
+
+PERIKLANAN PT. WARNA WARNI
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: pertanian padi di sawah milik sendiri, penyediaan makanan/minuman,
+
+16    ojek online, perusahaan konstru1k6si, sekolah musik, dll)
+
+
+10.1 MJJ_MULT
+
+  CONTOH 2         Apakah (NAMA) biasanya memiliki lebih dari satu pekerjaan/usaha?
+
+1. TIDAK, HANYA SATU PEKERJAAN/USAHA
+
+
+SUSI
+
+Seorang Dokter di
+Puskesmas.
+
+Seminggu Terakhir
+Dia Tidak Masuk
+Kerja karena Harus
+Mengurus
+Anaknya     yang
+Sakit.
+
+?
+
+2. YA, LEBIH DARI SATU PEKERJAAN/USAHA
+
+10.2 MJJ_OCCTLE
+
+Apa yang dikerjakan (NAMA) di tempat kerja pada pekerjaan utama?
+DOKTER MEMERIKSA PASIEN DI PUSKESMAS KELURAHAN SENEN
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: Mencangkul dan mencabut rumput, mengemudi ojek motor, menjual bubur ayam
+keliling, melakukan pekerjaan tukang bangunan, mengajar les piano, staf tata usaha, dll)
+
+10.3 MJJ_OCCMTD
+
+Apa komoditas utama yang diproduksi/dihasilkan/dijual/dilayani dari
+kegiatan usaha/perusahaan/kantor tempat (NAMA) bekerja?
+
+JASA PELAYANAN KESEHATAN
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: padi, meja/kursi kayu, jasa angkutan penumpang, jasa pendidikan, jasa
+pemerintahan, jasa konstruksi, dll)
+
+10.4 MJJ_BIDANG
+
+
+Bagaimana
+
+isian Nomor
+
+10.1 s.d. 10.4
+
+Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA)
+bekerja?
+
+PUSKESMAS KELURAHAN SENEN
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: pertanian padi di sawah milik sendiri, penyediaan makanan/minuman,
+
+17    ojek online, perusahaan konstru1k7si, sekolah musik, dll)
+
+
+10.1 MJJ_MULT
+
+  CONTOH 3         Apakah (NAMA) biasanya memiliki lebih dari satu pekerjaan/usaha?
+
+1. TIDAK, HANYA SATU PEKERJAAN/USAHA
+
+
+HARYONO
+
+Satpam Outsourcing di
+BPS.
+
+Dia juga membantu usaha
+istrinya berjualan bakso
+dirumah ketika libur shift
+sebagai satpam.
+
+Seminggu terakhir Haryono
+tidak bekerja sebagai
+satpam karena sedang
+mengalami cedera kaki
+
+Selama libur, Haryono
+membantu jualan bakso
+istrinya dirumah.
+
+?
+
+2. YA, LEBIH DARI SATU PEKERJAAN/USAHA
+
+10.2 MJJ_OCCTLE
+
+Apa yang dikerjakan (NAMA) di tempat kerja pada pekerjaan utama?
+SATPAM OUTSOURCING YANG MENJAGA KEAMANAN KANTOR
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: Mencangkul dan mencabut rumput, mengemudi ojek motor, menjual bubur ayam
+
+keliling, melakukan pekerjaan tukang bangunan, mengajar les piano, staf tata usaha, dll)
+
+10.3 MJJ_OCCMTD
+
+Apa komoditas utama yang diproduksi/dihasilkan/dijual/dilayani dari
+kegiatan usaha/perusahaan/kantor tempat (NAMA) bekerja?
+
+JASA KEAMANAN
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: padi, meja/kursi kayu, jasa angkutan penumpang, jasa pendidikan, jasa
+pemerintahan, jasa konstruksi, dll)
+
+10.4 MJJ_BIDANG
+
+
+Bagaimana
+
+isian Nomor
+
+10.1 s.d. 10.4
+
+Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA)
+bekerja?
+
+PERUSAHAAN PENYEDIA JASA TENAGA KERJA PT. SUKA CITA
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: pertanian padi di sawah milik sendiri, penyediaan makanan/minuman,
+
+18    ojek online, perusahaan konstru1k8si, sekolah musik, dll)
+
+
+  CONTOH 4  
+
+10.1 MJJ_MULT
+
+Apakah (NAMA) biasanya memiliki lebih dari satu pekerjaan/usaha?
+
+
+Seorang petani, selain menanam
+padi di sawah, dia juga menanam
+sayuran/cabai/tomat, dan
+memelihara ayam.
+
+1. TIDAK, HANYA SATU PEKERJAAN/USAHA
+
+2. YA, LEBIH DARI SATU PEKERJAAN/USAHA
+
+10.2 MJJ_OCCTLE
+
+Jika Berbagai Aktivitas Ekonomi yang
+Dilakukan Saling Terkait, maka Dapat
+Dianggap sebagai Bagian dari Satu
+Usaha Pertanian
+
+
+AMINAH
+
+Sebagian besar dari hasil taninya
+tersebut dijual dan sebagian juga
+untuk konsumsi sendiri.
+
+Dalam sehari-hari biasanya dia
+dari pagi sampai sore untuk
+mengurus semuanya.
+
+Waktu terbanyak habis digunakan
+untuk menanam padi.
+
+?
+
+Apa yang dikerjakan (NAMA) di tempat kerja pada pekerjaan utama?
+
+MENANAM BIBIT PADI DI SAWAH
+
+(BERDASARKAN KOMODITAS UTAMA-WAKTU TERBANYAK)
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: Mencangkul dan mencabut rumput, mengemudi ojek motor, menjual bubur ayam keliling,
+melakukan pekerjaan tukang bangunan, mengajar les piano, staf tata usaha, dll)
+
+10.3 MJJ_OCCMTD
+
+Apa komoditas utama yang diproduksi/dihasilkan/dijual/dilayani dari
+kegiatan usaha/perusahaan/kantor tempat (NAMA) bekerja?
+
+PADI HIBRIDA
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: padi, meja/kursi kayu, jasa angkutan penumpang, jasa pendidikan, jasa
+pemerintahan, jasa konstruksi, dll)
+
+10.4 MJJ_BIDANG
+
+
+Bagaimana
+
+isian Nomor
+
+10.1 s.d. 10.4
+
+Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA)
+bekerja?
+
+PERTANIAN PADI HIBRIDA DI SAWAH SENDIRI
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: pertanian padi di sawah milik sendiri, penyediaan makanan/minuman,
+
+19    ojek online, perusahaan konstru1k9si, sekolah musik, dll)
+
+
+  CONTOH 4  
+
+10.1 MJJ_MULT
+
+Apakah (NAMA) biasanya memiliki lebih dari satu pekerjaan/usaha?
+
+
+Seorang petani, selain menanam
+padi di sawah, dia juga menanam
+sayuran/cabai/tomat, dan
+
+1. TIDAK, HANYA SATU PEKERJAAN/USAHA
+
+2. YA, LEBIH DARI SATU PEPKEERNJEAAGNA/USSAAHNA :
+
+10.2 MJJ_OCCTLE
+
+Jika Berbagai Aktivitas Ekonomi yang
+Dilakukan Saling Terkait, maka Dapat
+Dianggap sebagai Bagian dari Satu
+Usaha Pertanian
+
+
+memelihara ayam.
+
+Sebagian besar dari hasil taninya
+tersebut dijual dan sebagian juga
+untuk konsumsi sendiri.
+
+Dalam sehari-hari biasanya dia
+
+•  Untuk kondisi ini, dalam menentukan isian
+
+Apa yang dipkeerrtjaankaynaa(NnAKMBAL)I/dKi BteJmI pteartkkaeirtjua spaahdaa 
+ppeekrtearnjaiaannnuytaama?
+
+MENANAM tBeIrBsIeTbPuAt,DmI DakI aSAdWiteAnHtukan dari komoditas yang
+
+(BERDASARmKeAnNgKguOnMaOkDanITwASakUtuTAteMrAb-aWnAyaKkTU(pTeEtaRnBi ApNaYdiA) K. )Jika
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: Mencangkul dan mencabut rumput, mengemudi ojek motor, menjual bubur ayam keliling,
+melakukan pekeyrjaaanngtukmaneg mbanilgikuniapn,emnegnghaajasr lielas pniatneo,rsbtaaf 
+ntaytaauksa.ha, dll)
+
+
+dari pagi sampai sore untuk
+
+10.3 M•
+
+JJS_eOdaCnCgkManTDuntuk karakteristik lainnya pada modul
+
+
+AMINAH
+
+mengurus semuanya.
+
+Waktu terbanyak habis digunakan
+untuk menanam padi.
+
+Apa komod1it0asduatnamseatyearungsndyiapr,omduekrusij/udkihapsaildkaanu/dsiajuhaal/dilayani dari
+kegiatan uspaheart/paenriuasnahtearasne/kbauntto(rtetermmpaastu(kNApMetAa)nbieskaeyrjua?r dan 
+PADI HIBRIpDeAternak ayam).
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: p•adi,Mmiesjaa/kl uursni tkuakyui,sjaiasanajnagmkutkaen 
+rpjean,uymapnangg,djaicsaatpaetndtoidtikaalnj,ajamsa
+
+
+pemerintahan,kjaesrajakopnestkruekrsjia, dalln)
+
+?  10.4 MJpJe_teBrInDaAk NayGam.
+
+di pertanian padi, sayuran dan
+
+
+Bagaimana
+
+isian Nomor
+
+10.1 s.d. 10.4
+
+Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA)
+bekerja?
+
+PERTANIAN PADI HIBRIDA DI SAWAH SENDIRI
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: pertanian padi di sawah milik sendiri, penyediaan makanan/minuman,
+
+20    ojek online, perusahaan konstru2k0si, sekolah musik, dll)
+
+
+10.1 MJJ_MULT
+
+  CONTOH 5         Apakah (NAMA) biasanya memiliki lebih dari satu pekerjaan/usaha?
+
+1. TIDAK, HANYA SATU PEKERJAAN/USAHA
+
+2. YA, LEBIH DARI SATU PEKERJAAN/USAHA
+
+10.2 MJJ_OCCTLE
+
+
+Pelajar SMP berusia
+13 tahun.
+
+Apa yang dikerjakan (NAMA) di tempat kerja pada pekerjaan utama?
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: Mencangkul dan mencabut rumput, mengemudi ojek motor, menjual bubur ayam
+keliling, melakukan pekerjaan tukang bangunan, mengajar les piano, staf tata usaha, dll)
+
+
+Sehari-hari Tono
+
+10.3 MJJ_OCCMTD
+
+TIDAK
+
+
+Hanya Bersekolah.
+
+TONO
+
+?
+
+Apa komoditas utama yanBg dEiprKoduEksRi/dJihaAsilkan/dijual/dilayani dari
+kegiatan usaha/perusahaan/kantor tempat (NAMA) bekerja?
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: padi, meja/kursi kayu, jasa angkutan penumpang, jasa pendidikan, jasa
+pemerintahan, jasa konstruksi, dll)
+
+10.4 MJJ_BIDANG
+
+
+Bagaimana
+
+isian Nomor
+
+10.1 s.d. 10.4
+
+Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA)
+bekerja?
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: pertanian padi di sawah milik sendiri, penyediaan makanan/minuman,
+
+21    ojek online, perusahaan konstru2k1si, sekolah musik, dll)
+
+
+  CONTOH 6  
+
+10.1 MJJ_MULT
+
+Apakah (NAMA) biasanya memiliki lebih dari satu pekerjaan/usaha?
+
+
+Seorang ibu rumah tangga.
+
+1. TIDAK, HANYA SATU PEKERJAAN/USAHA
+
+2. YA, LEBIH DARI SATU PEKERJAAN/USAHA
+
+10.2 MJJ_OCCTLE
+
+Tertangkap Sebagai PETANI 
+SUBSISTEN, Mengikuti ICLS KE-
+13 akan Tercatat Sebagai Bekerja
+dan Masuk Modul 10
+
+
+SUSI
+
+Untuk mengisi hari-
+harinya, Susi ada
+menanam singkong di
+halaman rumah.
+
+Tapi seluruh hasilnya
+hanya untuk dikonsumsi
+sendiri.
+
+?
+
+Apa yang dikerjakan (NAMA) di tempat kerja pada pekerjaan utama?
+MENANAM SINGKONG DI RUMAH
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: Mencangkul dan mencabut rumput, mengemudi ojek motor, menjual bubur ayam
+keliling, melakukan pekerjaan tukang bangunan, mengajar les piano, staf tata usaha, dll)
+
+10.3 MJJ_OCCMTD
+
+Apa komoditas utama yang diproduksi/dihasilkan/dijual/dilayani dari
+kegiatan usaha/perusahaan/kantor tempat (NAMA) bekerja?
+
+SINGKONG
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: padi, meja/kursi kayu, jasa angkutan penumpang, jasa pendidikan, jasa
+pemerintahan, jasa konstruksi, dll)
+
+10.4 MJJ_BIDANG
+
+
+Bagaimana
+
+isian Nomor
+
+10.1 s.d. 10.4
+
+Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA)
+bekerja?
+
+PERTANIAN UBI KAYU DI HALAMAN RUMAH UNTUK DIKONSUMSI
+SENDIRI
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: pertanian padi di sawah m2i2lik sendiri, penyediaan makanan/minuman,
+
+22     ojek online, perusahaan konstruksi, sekolah musik, dll)
+
+
+  CONTOH 7  
+
+Saat diwawancara, Ani awalnya
+mengaku hanya sebagai ibu rumah
+tangga dan tidak memiliki pekerjaan.
+
+Namun ternyata untuk mengisi hari-
+harinya Ani ada membantu pamannya
+mengurus pertanian sayuran.
+
+Ani dibayar dengan hasil dari panen
+sayuran tersebut yang biasanya
+digunakan untuk konsumsi sendiri.
+
+Namun jika hasilnya banyak maka
+
+10.1 MJJ_MULT
+
+Apakah (NAMA) biasanya memiliki lebih dari satu pekerjaan/usaha?
+
+1. TIDAK, HANYA SATU PEKERJAAN/USAHA
+
+2. YA, LEBIH DARI SATU PEKERJAAN/USAHA
+
+10.2 MJJ_OCCTLE
+
+Apa yang dikerjakan (NAMA) di tempat kerja pada pekerjaan utama?
+MENANAM, MENYIRAM, PANEN HASIL PERTANIAN HORTIKULTURA
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: Mencangkul dan mencabut rumput, mengemudi ojek motor, menjual bubur ayam
+keliling, melakukan pekerjaan tukang bangunan, mengajar les piano, staf tata usaha, dll)
+
+10.3 MJJ_OCCMTD
+
+Apa komoditas utama yang diproduksi/dihasilkan/dijual/dilayani dari
+kegiatan usaha/perusahaan/kantor tempat (NAMA) bekerja?
+
+
+ANI
+
+sebagian akan dijual.
+
+?
+
+SAYUR-SAYURAN, SEPERTI BAYAM, BUNCIS, DLL
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: padi, meja/kursi kayu, jasa angkutan penumpang, jasa pendidikan, jasa
+pemerintahan, jasa konstruksi, dll)
+
+10.4 MJJ_BIDANG
+
+
+Bagaimana
+
+isian Nomor
+
+10.1 s.d. 10.4
+
+Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA)
+bekerja?
+
+PERTANIAN HORTIKULTURA SAYURAN DAUN
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: pertanian padi di sawah milik sendiri, penyediaan makanan/minuman,
+
+23    ojek online, perusahaan konstru2k3si, sekolah musik, dll)
+
+
+  CONTOH 8  
+
+Memiliki usaha warung dirumah.
+
+Budiman juga seorang petani
+sayur yang biasanya dikerjakan di
+pagi hari pada jam 7-12 siang.
+
+Setelah makan siang, Budiman
+biasanya menjaga warung sampai
+malam, biasanya warung tutup
+jam  10 malam.
+
+Hasil dari pertanian sayur,
+
+10.1 MJJ_MULT
+
+Apakah (NAMA) biasanya memiliki lebih dari satu pekerjaan/usaha?
+
+1. TIDAK, HANYA SATU PEKERJAAN/USAHA
+
+2. YA, LEBIH DARI SATU PEKERJAAN/USAHA
+
+10.2 MJJ_OCCTLE
+
+Apa yang dikerjakan (NAMA) di tempat kerja pada pekerjaan utama?
+JUALAN BARANG SEMBAKO DI WARUNG SENDIRI
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: Mencangkul dan mencabut rumput, mengemudi ojek motor, menjual bubur ayam
+keliling, melakukan pekerjaan tukang bangunan, mengajar les piano, staf tata usaha, dll)
+
+10.3 MJJ_OCCMTD
+
+Apa komoditas utama yang diproduksi/dihasilkan/dijual/dilayani dari
+kegiatan usaha/perusahaan/kantor tempat (NAMA) bekerja?
+
+
+BUDIMAN
+
+sebagian kecil dikonsumsi sendiri.
+
+?
+
+SEMBAKO DAN KEBUTUHAN RUMAH TANGGA LAINNYA
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: padi, meja/kursi kayu, jasa angkutan penumpang, jasa pendidikan, jasa
+pemerintahan, jasa konstruksi, dll)
+
+10.4 MJJ_BIDANG
+
+
+Bagaimana
+
+isian Nomor
+
+10.1 s.d. 10.4
+
+Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA)
+bekerja?
+
+PERDAGANGAN ECERAN DI WARUNG
+
+BACAKAN JIKA DIBUTUHKAN
+
+(Contoh: pertanian padi di sawah milik sendiri, penyediaan makanan/minuman,
+
+24    ojek online, perusahaan konstru2k4si, sekolah musik, dll)
+
+
+Nomor 10.5
+(MJJ_EMPREL)
+
+STATUS
+PEKERJAAN
+
+
+✔ Status  pekerjaan  adalah  jenis  kedudukan
+seseorang dalam pekerjaan.
+
+✔ Status   pekerjaan   merujuk   pada   jenis 
+hubungan antara responden dan unit tempat 
+mereka bekerja.
+
+✔ Bagian ini merupakan serangkaian pertanyaan
+untuk membentuk status berdasarkan klasifikasi
+The International Classification Of Status In 
+Employment (ICSE-18).
+
+•  Pastikan bahwa mereka yang berusaha tidak
+diidentifikasi sebagai pekerja terutama
+pekerja bebas. Pekerja professional
+umumnya diidentifikasi sebagai berusaha
+seperti Tukang bangunan.
+
+•  Jika di awal sudah diketahui bahwa
+responden adalah pekerja bebas maka
+pastikan isian pertanyaan 13.3 berkode 1
+
+atau pertanyaan 13.5 berkode 1.
+
+25
+
+25
+
+
+PENJELASAN STATUS PEKERJAAN (1)
+
+Kode 1. Buruh, karyawan, pegawai, atau pekerja bebas (1)
+
+•  Responden memiliki pekerjaan dengan perjanjian atau kesepakatan baik tertulis maupun lisan dan 
+mendapatkan 
+pembayaran.
+
+•  Pembayaran yang didapatkan tanpa mempertimbangkan seberapa besar pendapatan atau keuntungan yang
+dihasilkan oleh tempat kerja.
+
+•  Istilah pekerja mencakup buruh/karyawan/pegawai kontrak maupun tetap, pekerja bebas di pertanian 
+maupun 
+
+nonpertanian, baik dalam situasi pekerjaan formal ataupun informal.
+
+
+Termasuk dalam kode 1:
+
+Buruh/Karyawan/Pegawai: dipekerjakan dengan perjanjian/kontrak kerja
+
+1. Buruh/Karyawan/Pegawai KONTRAK: Seseorang yang dipekerjakan untuk jangka waktu
+tertentu berdasarkan perjanjian atau kontrak kerja yang telah disepakati. Kontrak ini bisa
+berkisar  dari  beberapa  bulan  hingga  beberapa  tahun,  tergantung  pada  kebutuhan
+perusahaan/usaha dan kesepakatan yang dibuat.
+
+2. Buruh/Karyawan/Pegawai TETAP: Seseorang yang dipekerjakan untuk jangka waktu
+
+tidak terbatas dengan perjanjian kerja yang bersifat terus-menerus. Mereka biasanya
+
+menjadi bagian permanen dari staf perusahaan/usaha.
+
+26
+
+
+PENJELASAN STATUS PEKERJAAN (2)
+
+Kode 1. Buruh, karyawan, pegawai, atau pekerja bebas (2)
+
+
+Termasuk dalam kode 1:
+
+Pekerja Bebas: bekerja pada orang lain/majikan/institusi yang tidak tetap (lebih dari satu
+majikan dalam sebulan terakhir)
+
+3.  Pekerja Bebas Pertanian: seseorang yang bekerja pada orang lain/majikan/institusi yang tidak 
+tetap (lebih dari
+satu majikan dalam sebulan terakhir) di usaha pertanian baik yang berupa usaha rumah tangga maupun
+bukan usaha rumah tangga atas dasar balas jasa dengan menerima upah atau imbalan baik berupa uang
+maupun barang, baik dengan sistem pembayaran harian maupun borongan.
+
+Usaha pertanian meliputi pertanian tanaman pangan, perkebunan, kehutanan, peternakan, perikanan dan 
+perburuan, termasuk jasa pertanian.
+
+Contoh pekerja bebas di pertanian:
+
+Buruh panen padi, buruh cangkul sawah/ladang, buruh penyadap karet, buruh panen udang dari tambak, 
+buruh 
+pemetik kopi, kelapa, cengkeh, dan sebagainya.
+
+4.  Pekerja Bebas Nonpertanian: adalah seseorang yang bekerja pada orang lain/majikan/institusi 
+yang tidak tetap
+(lebih dari satu majikan dalam sebulan terakhir), di usaha nonpertanian dengan menerima upah atau 
+imbalan
+baik berupa uang maupun barang, dan baik dengan sistem pembayaran harian maupun borongan.
+
+Usaha nonpertanian adalah usaha di seluruh sektor selain sektor pertanian.
+Contoh pekerja bebas nonpertanian:
+
+Kuli-kuli di pasar, stasiun, atau tempat-tempat lainnya yang tidak mempunyai majikan tetap, tukang 
+cuci keliling, 
+
+kuli/kenek bangunan, tukang parkir bebas, dan lainnya.
+
+27
+
+
+PENJELASAN STATUS PEKERJAAN (3)
+
+Kode 2. Berusaha sendiri, berusaha dibantu buruh tidak tetap/pekerja
+keluarga/tidak dibayar, atau berusaha dibantu buruh tetap dan dibayar (1)
+
+Responden bekerja atas nama sendiri atau dengan mitra.
+
+Status berusaha ini menanggung risiko secara ekonomi, di antaranya
+
+dengan tidak kembalinya ongkos produksi yang telah dikeluarkan dalam rangka usahanya tersebut.
+
+Status berusaha mencakup:
+
+Berusaha  Sendiri:  yaitu  mereka  yang  dalam  menjalankan  usaha  tidak  mempekerjakan  
+buruh/karyawan/ 
+pegawai/pekerja bebas baik yang dibayar maupun tidak dibayar.
+
+Contoh: Sopir lepas (tidak mendapat gaji) dengan sistem setoran, tukang becak, tukang kayu, tukang 
+batu, tukang
+listrik, tukang pijat, tukang gali sumur, agen koran, tukang ojek pangkalan, tukang ojek online, 
+pedagang yang
+berusaha sendiri, dokter/bidan/dukun yang buka praktik sendiri, calo tiket, calo tanah/rumah, dan 
+lain sebagainya.
+
+Berusaha Dibantu Buruh Tetap dan Dibayar adalah berusaha atas risiko sendiri dan mempekerjakan 
+paling 
+
+sedikit satu orang buruh/karyawan/pegawai tetap dan dibayar.
+Contoh:
+
+1. Pemilik toko yang mempekerjakan satu atau lebih buruh tetap dan dibayar.
+
+2. Pengusaha pabrik kripik singkong yang memakai buruh tetap dan dibayar
+
+28
+
+
+PENJELASAN STATUS PEKERJAAN (4)
+
+Kode 2. Berusaha sendiri, berusaha dibantu buruh tidak tetap/pekerja
+keluarga/tidak dibayar, atau berusaha dibantu buruh tetap dan dibayar (2)
+
+Berusaha Dibantu Buruh Tidak Tetap/Pekerja Keluarga/Tidak Dibayar adalah bekerja atau berusaha atas
+
+risiko sendiri, dengan mempekerjakan buruh tidak tetap/pekerja keluarga/pekerja tidak dibayar.
+
+•  Buruh tidak tetap adalah  mereka yang bekerja pada orang lain atau instansi/kantor/perusahaan 
+dan hanya
+menerima upah berdasarkan banyaknya waktu kerja atau volume pekerjaan yang dikerjakan.
+
+•  Sedangkan pekerja keluarga/tidak dibayar merujuk pada konsep definisi pada penjelasan status 
+pekerjaan
+kode 3 (Membantu Usaha Keluarga atau Rumah Tangga).
+
+Contoh Berusaha dibantu buruh tidak tetap/pekerja keluarga/tidak dibayar:
+
+1. Pengusaha warung/toko yang dibantu oleh anggota rumah tangga/pekerja tidak dibayar dan atau 
+dibantu
+
+pegawai tidak tetap yang diberi upah berdasarkan hari masuk kerja.
+
+2.  Pedagang keliling yang dibantu pekerja tidak dibayar atau orang lain yang diberi upah pada saat 
+membantu
+saja.
+
+3.  Petani yang mengusahakan lahan pertaniannya dengan dibantu pekerja tidak dibayar. Walaupun pada 
+waktu
+panen petani tersebut memberikan hasil bagi panen (bawon), pemanen tidak dianggap sebagai buruh 
+tetap.
+
+29
+
+
+PENJELASAN STATUS PEKERJAAN (5)
+
+Kode 3. Membantu dalam Usaha Keluarga atau Rumah Tangga
+
+Responden berpartisipasi dalam kegiatan apa pun untuk mendukung kegiatan usaha keluarga/rumah
+tangga/kerabat                                                            lain atau anggota 
+keluarga yang tinggal di tempat lain.
+
+Contoh:
+
+1. Anggota rumah tangga (tinggal dalam rumah yang sama) dari
+orang yang dibantunya, seperti istri yang membantu suaminya
+bekerja di sawah.
+
+2. Membantu  kerabat/famili  lain  (berbeda  tempat  tinggal)
+
+melayani penjualan di warung.
+
+30
+
+30
+
+
+PENJELASAN STATUS PEKERJAAN (6)
+
+Kode 4. Sebagai Magang/
+Praktik Kerja Dibayar
+
+•  Responden memiliki pekerjaan sementara untuk memperoleh pengalaman atau keterampilan di
+tempat kerja.
+
+•  Magang pada kode ini merupakan magang profesional yang mendapatkan kompensasi upah/gaji
+
+baik berupa uang maupun barang.
+
+Contoh:
+
+•  Nura lulusan kampus di Bandung, saat ini sedang mengikuti program
+magang di perusahaan marketplace Toko Pak Edi yang direncanakan
+berjalan selama 6 bulan.
+
+•  Pada perjanjian magang, Nura mendapatkan kompensasi berupa gaji
+dan tunjangan transportasi.
+
+Dalam hal ini jawaban pertanyaan nomor 10.5 untuk Nura adalah kode 4 
+(Sebagai magang/praktik kerja dibayar).                ₃₁
+
+
+PENJELASAN STATUS PEKERJAAN (7)
+
+Kode 5. Membantu Anggota Keluarga yang Bekerja untuk Orang Lain.
+
+
+▪  Responden membantu dengan tugas atau tanggung jawab 
+pekerjaan  seorang anggota rumah tangga atau anggota
+keluarga yang tinggal di tempat lain.
+
+▪  Untuk  responden  dengan  status  pekerjaan  membantu 
+anggota keluarga yang bekerja untuk orang lain, maka
+informasi terkait unit kerjanya akan mengikuti pekerjaan 
+yang dibantu.
+
+Contoh:
+
+Seorang anak yang membantu 
+ibunya memanen biji kopi sebagai
+bagian dari pekerjaan ibunya 
+sebagai buruh kebun kopi.
+
+Catatan:
+
+Kode  5  hanya  untuk  Membantu  Pekerjaan  Anggota  Keluarga  yang
+Berstatus Pekerja (Buruh/Karyawan/Pegawai/Pekerja Bebas), tidak 
+termasuk pekerjaan di sektor pekerjaan Pemerintahan, Pendidikan
+(SD/SMP/SMA/Perguruan  Tinggi),  Kesehatan  (Puskesmas/Rumah
+Sakit), dan BUMN/BUMD.
+
+32
+
+
+Nomor 10.6 (MJJ_KBLI)
+
+KLASIFIKASI LAPANGAN USAHA
+
+Contoh Pengisian Kode KBLI
+
+
+No.  10.2: Apa yang
+
+dikerjakan
+
+1.  Menanam
+
+tembakau
+
+Mengantarkan
+
+2.  penumpang dan
+mengantarkan
+
+barang
+
+10.3: Apa yang
+diproduksi
+
+Tembakau
+
+basah
+
+Jasa ojek
+
+online
+
+10.4: Bergerak
+di bidang apa
+
+Pertanian
+
+tembakau
+
+Angkutan ojek
+
+online
+
+10.6: Kode KBLI
+
+01150
+
+(Perkebunan Tembakau)
+
+49424
+
+(Angkutan ojek motor)
+
+
+Klasifikasi lapangan usaha menggunakan
+
+Klasifikasi Baku Lapangan Usaha 
+
+Indonesia (KBLI) 2020.
+
+3.  Mengemudi truk
+kelapa sawit
+
+Jasa angkutan  Perkebunan
+
+kelapa sawit
+
+Pembuatan
+
+01262
+
+(Perkebunan kelapa sawit)
+
+74141 (Aktivitas Desain
+
+
+Penentuan KBLI berdasarkan
+informasi dari jawaban
+pertanyaan  10.2, 10.3, dan 10.4.
+
+4.  Desainer karakter
+animasi
+
+5.  Mengumpulkan
+besi/baja bekas
+
+Konten film
+animasi
+
+Jasa
+pengumpulan
+besi/baja
+bekas
+
+konten film
+animasi
+
+Pengumpulan
+besi/baja
+bekas
+
+Khusus Film, Video, Program
+TV, Animasi dan Komik)
+
+38110
+
+(Pengumpulan limbah dan
+sampah tidak berbahaya)
+
+33      33
+
+
+Nomor 10.7 (MJJ_KBJI) (1)
+
+KLASIFIKASI JENIS PEKERJAAN
+
+Contoh Pengisian Kode KBJI
+
+
+No.   10.2: Apa yang
+
+dikerjakan
+
+Pertanyaan 10.5:
+
+Status pekerjaan
+
+10.7: Kode KBJI
+
+
+Klasifikasi  jenis  pekerjaan  dalam  Sakernas
+
+November 2025 ini menggunakan Klasifikasi Baku
+
+1.  Membajak sawah,
+menebar benih padi
+
+Membajak sawah,
+
+Berusaha (kode 2)    6111 (Pekerja pertanian tanaman
+
+pangan dan tanaman semusim)
+
+
+Jabatan Indonesia (KBJI) 2014.
+
+2.   menebar benih padi     Pekerja (kode 1)      9211 (buruh pertanian)
+
+
+Sakernas Februari 2026 menggunakan struktur KBJI
+hingga 4 (empat) digit.
+
+3.   Mengoperasikan mesin   Pekerja (kode 1)
+pengolah kayu
+
+8172 (Operator mesin
+pengolahan kayu)
+
+
+Penentuan kode KBJI berdasarkan informasi dari
+jawaban pertanyaan 10.2 dan 10.5
+
+4.   Menjahit pakaian      Berusaha (kode 2)     7533 (Tukang Jahit, Penyulam,
+
+Dan YBDI
+
+34
+
+
+Nomor 10.6 (MJJ_KBLI) dan 10.7 (MJJ_KBJI)
+
+KLASIFIKASI LAPANGAN USAHA DAN JENIS PEKERJAAN
+
+
+Contoh untuk menentukan lapangan
+usaha/ pekerjaan, jenis pekerjaan, dan
+
+No   Nama   Lapangan
+usaha
+
+Industri
+
+KBLI      Jenis pekerjaan     KBJI   Status pekerjaan
+
+
+status pekerjaan adalah sebagai berikut:
+
+1  Pak
+
+Ahmad
+
+sepatu olah
+raga
+
+Industri
+
+15202   Manajer manufaktur
+
+industri sepatu olah raga
+
+Juru tata usaha
+
+1321  Berusaha
+
+Membantu dalam
+
+
+Iwan, Yusuf, Basuki, Budi, dan Widi bekerja pada perusahaan
+industri sepatu olah raga milik Pak Ahmad.
+
+2  Wati
+
+sepatu olah
+raga
+
+Industri
+
+15202
+
+akuntansi dan
+pembukuan di industri
+sepatu olah raga
+
+4311
+
+usaha keluarga atau
+rumah tangga
+
+
+Iwan  mengawasi  tukang-tukang  yang  membuat
+sepatu, Yusuf sebagai juru ketik, Basuki sebagai
+sopir, Budi pembuat sepatu, dan Widi sebagai buruh
+pengemasan.
+
+3  Iwan
+
+4  Yusuf
+
+sepatu olah
+raga
+
+Industri
+sepatu olah
+raga
+
+Industri
+
+15202   Pengawas tukang di
+
+industri sepatu olah raga
+
+15202   Juru ketik di industri
+
+sepatu olah raga
+
+Sopir di industri sepatu
+
+3122  Pekerja
+
+4131  Pekerja
+
+Pekerja
+
+
+Dalam pekerjaan sehari-hari, Pak Ahmad dibantu oleh
+anaknya, Wati sebagai bendahara tanpa dibayar.
+
+5  Basuki
+
+sepatu olah
+raga
+
+Industri
+
+15202
+
+olah raga          8322
+
+
+Pak Ahmad adalah manajer umum di perusahaan
+
+6  Budi
+
+sepatu olah
+raga
+
+Industri
+
+15202   Pembuat sepatu di
+
+industri sepatu olah raga
+
+Buruh pengemasan di
+
+7536  Pekerja
+
+Pekerja
+
+
+tersebut.
+
+7  Widi
+
+sepatu olah
+raga
+
+15202
+
+industri sepatu olah raga  9321
+
+35
+
+
+Nomor 10.8 (MJJ_CFWCHK) (1)
+
+KEPUTUSAN PENGELOLAAN USAHA
+KELUARGA/RUMAH TANGGA
+
+Ditanyakan untuk status pekerjaan pada pekerjaan/usaha utama:
+
+Membantu dalam usaha keluarga atau rumah tangga
+
+Pertanyaan ini bertujuan untuk:
+
+1. Menilai   partisipasi   dalam   pengambilan
+keputusan dalam usaha keluarga/rumah tangga;
+
+2. Membedakan antara pekerja keluarga dan rekan 
+kerja dalam usaha keluarga/rumah tangga;
+
+3. Bagian   dari   rangkaian   pertanyaan   untuk
+pengkodean  terperinci  menurut  International 
+Clasisification of Status in Employment (ICSE).
+
+36
+
+
+Nomor 10.8 (MJJ_CFWCHK) (2)
+
+KEPUTUSAN PENGELOLAAN USAHA KELUARGA/RUMAH TANGGA
+
+Penjelasan:
+
+Merujuk pada pengambilan keputusan yang biasa diambil tentang pengelolaan usaha seperti
+
+jenis barang dan jasa yang ditawarkan, perekrutan karyawan, dll.
+
+
+Kode 1.
+
+Diri Sendiri
+
+• Jika keputusan terkait
+pengelolaan usaha
+
+keluarga/rumah tangga hanya
+dilakukan oleh responden
+sendiri.
+
+Kode 2.
+
+Diri Sendiri Bersama
+
+Keluarga/Orang Lain
+
+• Jika keputusan terkait
+pengelolaan usaha
+
+keluarga/rumah tangga
+dilakukan oleh responden
+bersama orang lain (baik
+keluarga ataupun bukan).
+
+Kode 3.
+
+Anggota Keluarga Lain
+
+Saja
+
+• Jika keputusan terkait
+pengelolaan usaha
+
+keluarga/rumah tangga
+dilakukan oleh anggota
+keluarga lain saja.
+
+Kode 4.
+
+Orang Lain (Bukan
+Keluarga/Kerabat) Saja
+
+• Jika keputusan terkait
+
+pengelolaan usaha
+keluarga/rumah tangga hanya
+dilakukan oleh orang lain
+yang  bukan keluarga/kerabat.
+
+37
+
+
+Nomor 10.9 (MJJ_CFWINC) (1)
+
+KEPUTUSAN PENGGUNAAN PENDAPATAN YANG
+DIPEROLEH USAHA KELUARGA/RUMAH TANGGA
+
+Ditanyakan untuk status pekerjaan pada pekerjaan/usaha utama:
+Membantu dalam usaha keluarga atau rumah tangga
+
+Pertanyaan ini bertujuan untuk:
+
+1. Menilai   partisipasi   dalam   pengambilan
+keputusan   dalam   usaha   keluarga/rumah
+tangga;
+
+2. Pertanyaan   ini   tidak   digunakan   untuk
+menetapkan status pekerjaan dalam ICSE-18
+namun digunakan sebagai informasi tambahan
+tentang peran pengambilan keputusan.
+
+38
+
+
+Nomor 10.9 (MJJ_CFWINC) (2)
+
+KEPUTUSAN PENGGUNAAN PENDAPATAN YANG
+DIPEROLEH USAHA KELUARGA/RUMAH TANGGA
+
+Penjelasan:
+
+Merujuk pada pengambilan keputusan yang biasa diambil tentang pendapatan yang berasal dari
+usaha/usaha rumah tangga/keluarga seperti menggunakan pendapatan untuk membayar gaji 
+pemilik usaha, membayar pengeluaran rumah tangga, menginvestasikan kembali dalam 
+usaha, dll.
+
+
+Kode 1.
+
+Diri Sendiri
+
+• Jika keputusan terkait
+pengelolaan pendapatan dari
+usaha/usaha keluarga hanya
+
+dilakukan oleh responden
+sendiri.
+
+Kode 2.
+
+Diri Sendiri Bersama
+
+Keluarga/Orang Lain
+
+• Jika keputusan terkait
+pengelolaan pendapatan dari
+usaha/usaha keluarga hanya
+
+dilakukan oleh responden
+bersama orang lain (baik
+keluarga ataupun bukan).
+
+Kode 3.
+
+Anggota Keluarga Lain
+
+Saja
+
+• Jika keputusan terkait
+pengelolaan pendapatan dari
+usaha/usaha keluarga hanya
+
+dilakukan oleh anggota
+keluarga lain saja.
+
+Kode 4.
+
+Orang Lain (Bukan
+
+Keluarga/Kerabat) Saja
+
+• Jika keputusan terkait
+pengelolaan pendapatan dari
+usaha/usaha keluarga hanya
+
+dilakukan oleh orang lain
+yang bukan keluarga/kerabat.
+
+39
+
+
+Nomor 10.10 (MJJ_HIRES) (1)
+
+USAHA MEMPEKERJAKAN BURUH/KARYAWAN/PEGAWAI YANG DIBAYAR SECARA RUTIN
+
+
+Nomor 10.10 (MJJ_HIRESA dan MJJ_HIRESB)
+
+REDAKSI PERTANYAAN 10.10A AKAN
+MUNCUL JIKA:
+
+responden  berstatus  sebagai  seseorang 
+yang   menjalankan   suatu   usaha 
+(berusaha) atau 10.5 berkode 2
+
+REDAKSI PERTANYAAN 10.10B AKAN
+MUNCUL JIKA:
+
+responden   berstatus   sebagai   yang 
+membantu  dalam usaha keluarga atau 
+rumah tangga atau 10.5 berkode 3
+
+pertanyaan nomor 10.8 berkode 1 atau 2
+yakni   responden   atau   responden 
+bersama keluarga/orang lain.
+
+40
+
+
+Nomor 10.10 (MJJ_HIRES) (3)
+
+USAHA MEMPEKERJAKAN BURUH/KARYAWAN/PEGAWAI YANG DIBAYAR SECARA RUTIN
+
+Pertanyaan nomor 10.10 ini menanyakan apakah responden mempekerjakan buruh/karyawan/pegawai yang
+diberi upah/gaji secara rutin menurut jangka waktu tertentu.
+
+Penjelasan:
+
+Untuk memastikan apakah responden yang “berusaha” atau usaha keluarga yang dibantu 
+mempunyai buruh/karyawan/pegawai yang dibayar secara rutin atau tidak.
+
+Bagian dari pertanyaan ini untuk membedakan antara
+
+pemberi kerja/majikan dan berusaha sendiri.
+
+Pertanyaan ini mengacu pada kondisi referensi waktu yang ditetapkan (seminggu terakhir) dan
+usaha yang dimaksud dianggap sebagai pekerjaan utama responden.
+
+41                                           41
+
+
+Nomor 10.10 (MJJ_HIRES) (4)
+
+USAHA MEMPEKERJAKAN BURUH/KARYAWAN/PEGAWAI YANG DIBAYAR SECARA RUTIN
+
+Penjelasan:
+
+•  Mempekerjakan buruh/karyawan/pegawai “secara rutin” ditujukan untuk
+
+membatasi definisi pemberi kerja/majikan, merujuk pada mereka yang mempekerjakan buruh/ 
+
+karyawan/pegawai yang dibayar dengan frekuensi tertentu, dan bukan yang di luar kebiasaan.
+
+•  Untuk tujuan pengumpulan data, ini berarti bahwa seorang pemberi kerja/majikan setidaknya 
+mempekerjakan 
+minimal satu buruh/karyawan/pegawai selama sebulan terakhir, meskipun buruh/karyawan/pegawai
+tersebut sedang tidak bekerja sementara waktu (baik orang yang sama atau berbeda) selama seminggu
+terakhir.
+
+Buruh/karyawan/pegawai yang dicakup di sini meliputi
+
+buruh/karyawan tetap dan buruh/ karyawan/pegawai jangka waktu tertentu.
+
+Tidak termasuk
+
+1. Pekerja keluarga,
+
+2. Rekan bisnis dan relawan,
+
+3. Pekerja magang tidak dibayar,
+
+4. Pekerja pelatihan yang tak dibayar atau orang yang membantu usaha yang tidak dibayar.
+
+Buruh/karyawan lepas, karyawan sementara atau paruh waktu, serta pekerja magang dibayar, atau 
+peserta
+pelatihan yang dibayar jika bekerja kurang dari 1 bulan dianggap seperti konsep pekerja bebas 
+(dicakup pada 
+
+42
+
+pertanyaan nomor 10.12).
+
+42
+
+
+Nomor 10.11 (MJJ_JMLBRH)
+
+JUMLAH BURUH/KARYAWAN/
+PEGAWAI TETAP YANG DIBAYAR
+
+1.  Pertanyaan ini: ditanyakan jika jawaban pertanyaan 
+nomor 10.10 A atau 10.10 B berkode 1 (YA).
+
+
+2.   Jumlah          buruh/karyawan/pegawai/pekerja
+magang/pekerja  pelatihan  yang  dibayar  (tidak
+termasuk  pemilik  dan  pekerja  keluarga  tidak
+dibayar)
+
+3.  Isikan jumlah buruh/karyawan/pegawai/pekerja
+magang/pekerja pelatihan yang dibayar pada kotak
+yang tersedia.
+
+4.  Terkait usaha Bersama, maka jumlah buruhnya
+(nomor 10.11) merupakan total seluruh
+buruh.karyawan/pegawai tetap yang dibayar) pada
+usaha     tersebut
+
+□ Usaha mempekerjakan buruh/karyawan/pegawai
+yang dibayar secara rutin
+
+Atau
+
+□ Usaha keluarga mempekerjakan
+buruh/karyawan/pegawai yang dibayar secara rutin
+
+43
+
+
+Nomor 10.12
+(MJJ_PTT)
+
+
+Pertanyaan ini digunakan untuk mengidentifikasi apakah
+mereka yang bekerja dengan status berusaha maupun
+mereka yang membantu dalam usaha keluarga/rumah
+tangga dan sekaligus terlibat dalam pengambilan
+keputusan pengelolaan usaha 🡪 apakah mempekerjakan
+pekerja tidak tetap yang dibayar, pekerja keluarga, atau
+tidak dibantu siapapun dalam menjalankan usahanya.
+
+□ Pekerja tidak tetap yang dibayar adalah seseorang yang bekerja
+
+CONTOH KASUS
+
+1.  Pengusaha warung/toko kelontong yang dibantu oleh
+anggota rumah tangga dan juga dibantu pegawai tidak
+tetap yang diberi upah berdasarkan hari masuk kerja
+
+
+pada orang lain/majikan/institusi yang tidak tetap (lebih dari
+satu   majikan   dalam   sebulan   terakhir)   di   usaha
+pertanian/nonpertanian baik yang berupa usaha rumah tangga
+maupun bukan usaha rumah tangga atas dasar balas jasa dengan
+menerima upah atau imbalan baik berupa uang maupun barang,
+baik dengan sistem pembayaran harian maupun borongan.
+
+□ Pekerja keluarga adalah seseorang yang bekerja membantu
+orang lain yang bekerja/berusaha, baik ART atau bukan, dengan
+tidak mendapat upah/gaji, baik berupa uang maupun barang.
+
+2.  Pedagang keliling yang dibantu pekerja tidak dibayar
+atau orang lain yang diberi upah pada saat membantu
+saja
+
+3.  Petani  yang  mengusahakan  lahan  pertaniannya
+dengan dibantu pekerja tidak dibayar. Walaupun pada
+waktu panen petani tersebut memberikan hasil bagi
+panen (bawon), pemanen tidak dianggap sebagai buruh
+tetap
+
+44
+
+
+Nomor 10.13
+(MJJ_JPTT)
+
+□ Pertanyaan ini ditanyakan jika seseorang dalam berusaha dibantu pekerja tidak tetap yang 
+dibayar
+
+□ Pertanyaan ini menanyakan jumlah pekerja tidak tetap yang dibayar yang dipekerjakan oleh 
+seseorang dalam menjalankan usahanya.
+
+□ Tidak termasuk pekerja keluarga, pemberi kerja/ majikan dan buruh/karyawan/pegawai tetap yang 
+dibayar
+
+CONTOH KASUS
+
+Pak Tarjo mempunyai usaha warung bubur. Sehari-hari untuk menyiapkan dagangannya mulai dari belanja 
+bahan dan memasak
+dia dibantu oleh Bu Ismi istrinya dan seorang anak perempuannya, keduanya tidak dibayar. Sementara 
+itu, pada hari Sabtu dan
+Minggu saat karena dagangannya lebih ramai, Pak Tarjo kadang-kadang dibantu Ihsan atau Doni 
+keponakannya untuk
+membantu melayani pembeli dan membersihkan peralatan makan. Ihsan dan Doni hanya bekerja bila 
+diperlukan dan
+menerima upah berdasarkan hari mereka masuk kerja.
+
+□ Jika  Pak Tarjo menjadi responden Sakernas, maka Pak Tarjo mempunyai dua orang pegawai tidak 
+tetap yang
+dibayar yaitu Ihsan dan Doni.
+
+45
+
+
+Nomor 10.14
+(MJJ_REM_T)
+
+□  Pertanyaan 10.14 tentang bentuk pembayaran/pengupahan yang diterima
+oleh seseorang responden dari pekerjaan/usaha utamanya.
+
+□  Pertanyaan ini ditanyakan jika pertanyaan 10.5 berkode 1, 4, 5 atau 10.5
+
+berkode 3 dan 10.8 berkode 3, 4 yakni status dalam pekerjaan/usaha utama
+dari responden adalah:
+
+a.  Pekerja (buruh/karyawan/pegawai/pekerja bebas) 🡪 10.5 = Kode 1
+
+b.  Magang/praktek kerja dibayar 🡪 10.5 = Kode 4
+
+c.  Membantu anggota keluarga yang bekerja untuk orang lain 🡪 10.5 = Kode 
+5
+
+d.  Mereka yang membantu usaha keluarga atau usaha rumah tangga (10.5 = 
+Kode  3) namun tidak terlibat dalam membuat keputusan dalam
+pengelolaan usaha keluarga/ rumah tangga (10.8 = Kode 3,4)
+
+1.  Pertanyaan ini untuk analisis terhadap jenis pembayaran yang diterima responden.
+
+2.  Pertanyaan  ini  bertujuan  untuk  mencatat  seluruh  bentuk  pembayaran/pengupahan  yang  
+diterima  oleh  responden,  tidak  hanya
+pembayaran/pengupahan yang bersifat rutin saja.
+
+3.  Pertanyaan ini untuk mengkonfirmasi status pekerjaan responden.
+
+4.  Pertanyaan ini untuk memastikan apakah responden yang mengidentifikasi dirinya sebagai pekerja 
+memang menerima pembayaran/upah/gaji
+atau tidak. Sedangkan mereka yang tidak menerima gaji dapat diklasifikasikan ulang sebagai 
+dependent contractor tergantung pada
+jawaban mereka atas pertanyaan tambahan lainnya.
+
+5.  Pertanyaan ini hanya mengacu pada pembayaran yang diterima langsung oleh responden.
+
+6.  Pilihan jawaban bisa lebih dari 1 untuk a s.d. i.
+
+7.  Pilihan jawaban j (TIDAK DIBAYAR) tidak boleh terpilih bersama pilihan jawaban yang lain.
+
+46
+
+
+Nomor 10.14a
+(MJJ_REM_TA)
+
+PENJELASAN
+
+a.  Upah/gaji berupa uang adalah segala bentuk pembayaran dan manfaat yang
+diperoleh dalam bentuk uang yang diterima dalam periode tertentu oleh
+seseorang sebagai imbalan atas pekerjaan yang dilakukan
+
+✓ Pembayaran dan manfaat bisa berasal dari pemberi kerja, profit, manfaat
+jaminan sosial terkait pekerjaan (misalnya program bantuan pemerintah),
+atau asuransi wajib pemerintah.
+
+b.  Pembayaran bisa dihitung berdasarkan jumlah per jam, hari, minggu,
+
+bulan, atau periode waktu lainnya.
+
+✓  Upah  atau  gaji  tidak  bergantung  langsung  pada  keuntungan
+usaha/organisasi tempat responden bekerja, penjualan, dan sebagainya.
+
+CONTOH KASUS
+
+Ahmad bekerja di perusahaan perkebunan dengan gaji sebulan sebesar Rp1.800.000. Selain itu, ia juga 
+mendapatkan upah
+
+dalam bentuk beras 8 kg setiap bulannya, maka :
+
+1.  Gaji berupa uang yang diterima Ahmad sebesar Rp1.800.000 sebulan dicatat sebagai “YA” di 
+pertanyaan 10.14a yakni upah
+atau gaji dalam bentuk uang,
+
+2.  Sedangkan upah beras yang diterima termasuk dalam pembayaran berupa barang dicatat di 
+pertanyaan 10.14g yakni
+
+pembayaran dalam bentuk produk/barang.
+
+47
+
+
+Nomor 10.14b
+(MJJ_REM_TB)
+
+PENJELASAN
+
+□ Pembayaran satuan hasil yaitu apabila besarnya upah
+didasarkan pada jumlah barang yang dihasilkan oleh
+seseorang.
+
+□ Satuan hasil dihitung per potong barang, per satuan
+panjang, atau per satuan berat.
+
+□ Dengan kata lain, pembayaran ini diberikan secara khusus
+berdasarkan output yang dihasilkan
+
+🡪 misalnya jumlah unit yang diselesaikan atau layanan yang
+diberikan,  tanpa  dikaitkan  langsung  dengan  jumlah 
+waktu yang dihabiskan untuk bekerja.
+
+
+CONTOH KASUS
+
+✓ Upah pemetik daun teh dihitung per kilogram
+
+✓ upah pasang payet yang dihitung per baju
+
+✓ upah lem kipas yang dihitung per 100 buah
+
+✓ upah sablon kaos per buah, dsb.
+
+✓ Kuli panggul yang dibayar setiap membawakan
+barang (tidak tergantung pada jumlah waktu yang
+dihabiskan untuk bekerja)
+
+48
+
+
+Nomor 10.14c
+(MJJ_REM_TC)
+
+PENJELASAN
+
+
+□ Komisi  adalah  pembayaran  yang  biasanya  berdasarkan
+persentase dari suatu nilai – paling umum dalam pekerjaan
+penjualan, misalnya dibayar 5% dari nilai penjualan yang
+diselesaikan.
+
+□ Komisi memungkinkan penjual dibayar berdasarkan produk
+atau layanan yang dijualnya, bukan berdasarkan upaya
+penjualan atau jam kerja atau unit yang diproduksi.
+
+Nomor 10.14d
+(MJJ_REM_TD)
+
+CONTOH KASUS
+
+✓  Salesman, calo/makelar yang memperoleh komisi dari nilai penjualan yang
+berhasil dilakukan.
+
+PENJELASAN
+
+
+•  "Tip" adalah uang tambahan yang diberikan secara sukarela oleh
+pelanggan kepada penyedia layanan sebagai bentuk apresiasi atas
+pelayanan yang baik.
+
+•  Tip biasanya diberikan dalam bentuk uang tunai atau melalui kartu
+kredit, dan umum di restoran, hotel, layanan antar, atau tempat lain di
+mana seseorang menerima layanan secara langsung.
+
+•  Jumlah tip bisa bervariasi tergantung pada negara atau budaya,
+namun umumnya antara 10-20% dari total biaya layanan.
+
+CONTOH KASUS
+
+✓ Tip yang diperoleh seorang pegawai barbershop dari pelanggannya, tip yang
+diperoleh pegawai bengkel, tip yang diperoleh room boy/bell boy hotel, dll .
+
+49
+
+
+Nomor 10.14e
+(MJJ_REM_TE)
+
+PENJELASAN
+
+•  Ongkos jasa yaitu pembayaran yang biasanya untuk tugas
+jangka panjang atau untuk layanan profesional 🡪 misalnya jenis
+pembayaran yang dapat diterima oleh dokter, orang yang
+memberikan nasihat hukum atau konsultan.
+
+•  Ongkos jasa merupakan cara paling umum untuk membayar
+layanan dokter di seluruh dunia 🡪 Dokter dibayar dengan biaya
+terpisah untuk setiap layanan yang diberikan, terlepas dari
+dampaknya terhadap kesehatan pasien
+
+CONTOH KASUS
+
+•  Pada sektor kesehatan 🡪 biaya memeriksa pasien, biaya meresepkan obat, biaya
+memberikan perawatan, dan biaya merujuk pasien ke spesialis.
+
+•  Pada sektor real estat 🡪 ongkos jasa untuk membayar broker misalnya biaya penunjuk
+jalan, dll.
+
+Nomor 10.14f
+(MJJ_REM_TF)
+
+
+PENJELASAN
+
+Pembayaran dengan makanan atau akomodasi yaitu apabila biaya
+makan dan akomodasi (tempat tinggal dan transportasi) dipotong
+dari gaji pekerja jika kondisi kerja mengharuskan pemberi kerja
+untuk menyediakan makanan dan akomodasi atau memastikan
+bahwa akomodasi disediakan untuk pekerja.
+
+CONTOH KASUS
+
+Pegawai sebuah restoran yang mendapat makan dan tempat tinggal sebagai
+upah/gaji selain upah/gaji berupa uang atau barang 🡪  pegawai tersebut
+mendapatkan upah dalam bentuk uang dan juga fasilitas makan dan tempat tinggal.   50
+
+
+Nomor 10.14g
+(MJJ_REM_TG)
+
+
+PENJELASAN
+
+□ Pembayaran dalam bentuk barang adalah kompensasi yang
+diberikan kepada pekerja dalam bentuk barang atau jasa, bukan uang
+tunai 🡪 sudah memang merupakan perjanjian kerja diawal
+pekerjaan
+
+□ Bentuknya bisa bermacam-macam, seperti makanan (kecuali
+makanan/minuman yang diberikan kepada pegawai restoran/rumah
+makan/   warung makan/kedai makan dan sejenisnya), pakaian, bahan
+makanan, voucher pulsa, dll.
+
+Nomor 10.14h
+(MJJ_REM_TH)
+
+CONTOH KASUS
+
+•  Pegawai sebuah restoran yang mendapat voucher pulsa setiap bulan;
+
+•  Buruh pabrik rokok yang diberi jatah rokok setiap bulan;
+
+•  Buruh pabrik roti yang mendapat jatah roti setiap bulan sebagai bagian dari upah.
+
+PENJELASAN
+
+
+□ Pembayaran borongan yaitu apabila pembayaran upah berdasarkan atas
+kesepakatan bersama antara pemberi dan penerima pekerjaan mengenai
+satuan barang ataupun tugas yang harus dikerjakan.
+
+□ Upah model ini harus jelas bukan hanya besarnya upah yang disepakati,
+tetapi juga lamanya waktu yang diperlukan untuk menyelesaikan pekerjaan
+tersebut.
+
+□ Sistem upah borongan umumnya memberikan fleksibilitas bagi pekerja dan
+
+pemberi kerja untuk mengatur waktu dan fokus pada hasil pekerjaan.
+
+CONTOH KASUS
+
+•  Seorang pekerja bangunan yang menerima upah membangun rumah, mulai dari
+fondasi, dinding, lantai dan atap dibayar seluruh rangkaian tersebut dengan
+perjanjian sekali bayar dan tempo yang ditentukan misal pengerjaan rumah
+dua bulan.
+
+51
+
+
+Nomor 10.14i
+(MJJ_REM_TI)
+
+PENJELASAN
+
+□ Yaitu apabila bentuk pembayaran/pengupahan tidak termasuk kategori a, b, c, d, e, f, g,
+atau 
+h.
+
+□ Pembayaran lainnya dalam bentuk uang kepada pekerja yang sulit diklasifikasikan sering
+disebut sebagai pembayaran insidental atau pembayaran lain-lain.
+
+CONTOH KASUS
+
+•  Honorarium: Pembayaran kepada seseorang atas kontribusi tertentu, seperti narasumber seminar, 
+pelatih pelatihan, atau anggota komite yang bukan merupakan bagian dari gaji reguler
+
+mereka.
+
+•  Uang lembur spontan: terjadi di luar jam kerja dan tidak rutin diberikan dalam bentuk pembayaran 
+tunai.
+
+•  Uang makan atau transportasi darurat: saat pekerja harus bekerja lembur secara mendadak dan 
+diberikan uang makan atau transportasi langsung di luar tunjangan tetap.
+
+•  Hadiah tunai (cash rewards) : Perusahaan memberikan hadiah tunai spontan sebagai penghargaan 
+atas prestasi tertentu atau keberhasilan mencapai target.
+
+Nomor 10.14j
+(MJJ_REM_TJ)
+
+PENJELASAN
+
+□ Jika responden sama sekali tidak memperoleh pembayaran tunai dalam bentuk apapun dari 
+pekerjaannya maka pertanyaan 10.14 “j” ini
+harus dijawab “YA”.
+
+□ Jawaban ini hanya boleh digunakan untuk responden yang melaporkan bahwa mereka tidak menerima 
+pembayaran dalam bentuk apa
+pun secara langsung (misalnya membantu di usaha keluarga yang menyatakan tidak menerima pembayaran 
+apa pun).
+
+52
+
+
+Nomor 10.15A
+(MJJ_P_UPH)
+
+
+PENJELASAN
+
+1.  BULANAN yaitu apabila upah dibayarkan setiap bulan.
+Contoh:   karyawan/pegawai   yang   upah/gajinya
+dibayarkan rutin tiap 1 bulan sekali.
+
+2.  MINGGUAN  yaitu  apabila  upah  dibayarkan  setiap
+minggu.  Termasuk  sistem  pembayaran  mingguan
+apabila upah dibayarkan secara 10 harian, setengah
+bulanan, atau 2 mingguan. Contoh: buruh cuci yang
+upah/gajinya dibayarkan mingguan.
+
+3.  HARIAN yaitu apabila upah dibayarkan setiap hari.
+Contoh:   tukang   bangunan   yang   upah/gajinya
+dibayarkan harian.
+
+4.  PER  JAM  yaitu  sistem  pembayaran  apabila  upah
+dibayarkan per jam kerja. Contoh: penyanyi, notaris,
+guru les privat, instruktur gym, pelatih olah raga, dll
+(yang upah/gajinya dibayar per jam).
+
+5.  LAINNYA,   TULISKAN..............,   jika   periode
+
+pembayaran/pengupahan  selain  yang  disebutkan  di
+atas. Misalnya, guru honorer yang mendapatkan gaji
+setiap tiga bulan sekali.
+
+CONTOH KASUS
+
+•  Maya, seorang guru les privat dengan kontrak kerja di bimbingan
+belajar Nurul Fitri, setiap hari mengajar dari pagi hingga sore. Setelah
+selesai mengajar, Maya dibayar Rp.400.000 setiap harinya. Maka isian
+pertanyaan 10.15.a adalah harian.
+
+•  Maya, seorang guru les privat dengan kontrak kerja di bimbingan
+belajar di Nurul Fitri, setiap hari mengajar dengan bayaran Rp.400.000
+per hari, namun dibayarkan setiap tanggal 1 di awal bulan. Maka isian
+pertanyaan 10.15.a adalah bulanan.
+
+•  Maya, seorang guru les privat dengan kontrak kerja di bimbingan
+belajar di Nurul Fitri, dibayar Rp.50.000 per jam. Maya mengajar les
+selama 3 jam, kemudian dibayar Rp.150.000 setelah selesai mengajar.
+Maka isian pertanyaan 10.15.a adalah per jam.
+
+CATATAN
+
+Periode pembayaran ditentukan dari waktu kapan upah
+
+benar-benar dibayarkan.
+
+53
+
+
+
+Nomor 10.15B
+(MJJ_C_UPH)
+
+PENJELASAN
+
+1.  Tunai/cash  adalah  bentuk  pembayaran/pengupahan
+biasanya  mengacu  pada  kompensasi  moneter  yang
+dibayarkan kepada pekerja dalam bentuk mata uang (uang
+kertas dan koin).
+
+2.  Transfer/digital atau pembayaran upah elektronik adalah
+pembayaran upah langsung ke rekening bank perorangan
+(setoran langsung), dompet digital (OVO, Gopay, Dana,
+Shopeepay, dll),  kartu prabayar (prepaid card), atau kartu
+gaji (payroll card)
+
+✓ Definisi ini juga mencakup kartu penggajian.
+
+✓  Intinya, upah digital adalah pembayaran upah apa pun yang
+dilakukan secara elektronik, bukan dalam bentuk uang
+tunai.
+
+CATATAN
+
+1.  Kartu gaji/Payroll card adalah kartu prabayar yang diterbitkan oleh
+pemberi kerja untuk membayar gaji atau upah karyawan mereka. Kartu
+ini memungkinkan karyawan untuk mengakses uang mereka tanpa harus
+memiliki rekening bank
+
+2.  Kartu prabayar/Prepaid card adalah kartu pembayaran yang saldo
+awalnya harus diisi sebelum dapat digunakan. Kartu ini mirip dengan
+kartu debit, tetapi tidak terikat pada rekening bank dan tidak menawarkan
+kredit.  Pengguna  dapat  menggunakan  saldo  yang  tersedia  untuk
+melakukan pembelian, tetapi tidak dapat membelanjakan lebih dari saldo
+yang ada.
+
+3.  Pilih cara pembayaran/pengupahan biasanya pada pekerjaan utama
+yang diterima oleh responden.
+
+4.  Pembayaran upah digital, yang kadang disebut juga pembayaran upah
+elektronik, meliputi pembayaran upah yang dilakukan ke rekening bank
+individu (setoran langsung), dompet uang elektronik, atau kartu prabayar.
+
+5.  Dalam konteks pembayaran upah, kartu prabayar ini juga sering dikenal
+sebagai kartu penggajian (payroll card)
+
+54
+
+
+
+Nomor 10.16A
+(MJJ_UPAH)
+
+PENJELASAN
+
+1.  Pertanyaan ini ditanyakan jika pertanyaan nomor 10.5 = 1, 4 atau pertanyaan nomor 
+
+10.5 berkode 3 dan pertanyaan nomor 10.8 berkode 3 atau 4 atau pertanyaan nomor
+
+10.5 berkode 5 dan pertanyaan nomor 10.14.a s.d. i ada yang terisi YA.
+
+2.  Mulai Sakernas Februari 2025, konsep pendapatan (earning) yang digunakan
+berusaha mengacu kepada ICLS ke-21 tahun 2023 resolusi untuk mengubah
+Resolusi  ICLS  ke-16  mengenai  pengukuran  pendapatan  terkait  pekerjaan
+(employment-related income) 🡪 Pada pertanyaan 10.16.A menggunakan konsep
+upah (wage) dari ICLS ke-12.
+
+3.  Dengan tambahan pertanyaan 10.16B diharapkan diperoleh juga pendapatan
+orang yang bekerja untuk bayaran (work for pay) sesuai konsep pendapatan
+(earning) yang sejalan dengan ICLS ke-21.
+
+4.  Upah/gaji pokok adalah imbalan dalam bentuk uang dan atau barang yang diterima
+oleh buruh/karyawan/ pegawai/pekerja dibayar yang ditetapkan dan dibayarkan
+menurut suatu perjanjian kerja, kesepakatan, atau peraturan perundang-undangan.
+
+5.  Tunjangan yang dimaksud adalah penerimaan buruh/karyawan/pegawai yang
+berhubungan dengan pekerjaannya seperti tunjangan kinerja, tunjangan jabatan,
+dan tunjangan biaya hidup/tunjangan kemahalan yang diberikan dalam bentuk uang
+atau barang.
+
+
+UP
+
+DATE
+
+KHUSUS UNTUK ASN/TNI/POLRI, MAKA ISIAN 10.16.A (MJJ_UPAH_U ATAU UANG)
+ADALAH JUMLAH UPAH/GAJI + TUNJANGAN KINERJA + TUNJANGAN JABATAN
+
+CATATAN
+
+✓  Termasuk tunjangan : tunjangan kinerja; tunjangan jabatan; tunjangan biaya hidup/ tunjangan 
+kemahalan
+
+✓  Tidak termasuk tunjangan : upah lembur; tunjangan makan; tunjangan transportasi; tunjangan hari 
+raya; tunjangan istri; tunjangan anak;
+bonus tahunan; bonus kuartalan; bonus prestasi, dll.
+
+55
+
+
+
+Nomor 10.16A
+(MJJ_UPAH)
+
+UP
+DATE
+
+CATATAN
+
+1.  Pertanyaan nomor 10.16.A pada aplikasi FASIH harus terisi dan tidak
+boleh 0 (nol).
+
+2.  Bagi  buruh/karyawan/pegawai/pekerja  bebas/pekerja  dibayar  yang
+sementara tidak bekerja selama seminggu terakhir 🡪 isian upah/gaji
+selama  sebulan  terakhir  tetap  harus   diisi   sesuai  dengan
+perjanjian/kesepakatan dengan perusahaan/kantor/majikan.
+
+3.  Bagi buruh/karyawan/pegawai tetap, apabila pada saat pendataan baru
+bekerja  selama  seminggu  atau  beberapa  hari  dan  dalam
+perjanjian/kesepakatan menerima upah/gaji yang dibayarkan dalam bulanan
+
+🡪 isian upah/gaji yang diterima selama sebulan tetap harus diisikan
+sesuai dengan perjanjian dengan perusahaan/kantor/ majikan.
+
+4.  Bagi buruh/karyawan/pegawai tetap, apabila pada saat pendataan baru bekerja selama
+seminggu atau beberapa hari dan dalam perjanjian/kesepakatan menerima upah/gaji yang
+dibayarkan dalam mingguan atau setengah bulanan 🡪 upah/gaji sebulan yang dicatat adalah
+sebagai berikut:
+
+
+a.  Upah/gaji mingguan :
+
+𝑢𝑝𝑎ℎ 𝑎𝑡𝑎𝑢 𝑔𝑎𝑗𝑖 𝑚𝑖𝑛𝑔𝑔𝑢𝑎𝑛
+
+5 ℎ𝑎𝑟𝑖 𝑘𝑒𝑟𝑗𝑎 =                 𝑋 21 ℎ𝑎𝑟𝑖 𝑘𝑒𝑟𝑗𝑎
+
+5
+
+6 ℎ𝑎𝑟𝑖 𝑘𝑒𝑟𝑗𝑎 = 𝑢𝑝𝑎ℎ 𝑎𝑡𝑎𝑢 𝑔𝑎𝑗𝑖 𝑚𝑖𝑛𝑔𝑔𝑢𝑎𝑛 𝑋 25 hari kerja
+
+6
+
+
+b. Upah/gaji setengah bulanan :
+
+5 ℎ𝑎𝑟𝑖 𝑘𝑒𝑟𝑗𝑎 =
+
+6 ℎ𝑎𝑟𝑖 𝑘𝑒𝑟𝑗𝑎 =
+
+𝑢𝑝𝑎ℎ 𝑎𝑡𝑎𝑢 𝑔𝑎𝑗𝑖 𝑠𝑒𝑡𝑒𝑛𝑔𝑎ℎ 𝑏𝑢𝑙𝑎𝑛𝑎𝑛
+10
+
+𝑢𝑝𝑎ℎ 𝑎𝑡𝑎𝑢 𝑔𝑎𝑗𝑖 𝑠𝑒𝑡𝑒𝑛𝑔𝑎ℎ 𝑏𝑢𝑙𝑎𝑛𝑎𝑛
+
+12
+
+𝑋 21 ℎ𝑎𝑟𝑖 𝑘𝑒𝑟𝑗𝑎
+
+𝑋 25 ℎ𝑎𝑟𝑖 𝑘𝑒𝑟𝑗𝑎
+
+56
+
+
+
+Nomor 10.16A
+(MJJ_UPAH)
+
+CATATAN
+
+5.  Bagi  buruh/karyawan/pegawai  tetap  yang  menerima  upah/gaji  yang
+dibayarkan dalam mingguan atau setengah bulanan, maka isian upah/gaji
+sebulan yang dicatat adalah sebagai berikut:
+
+
+a. Upah/gaji mingguan :
+
+𝑢𝑝𝑎ℎ 𝑎𝑡𝑎𝑢 𝑔𝑎𝑗𝑖 𝑚𝑖𝑛𝑔𝑔𝑢𝑎𝑛
+
+𝟓 𝒉𝒂𝒓𝒊 𝒌𝒆𝒓𝒋𝒂 =
+
+5
+
+𝑢𝑝𝑎ℎ 𝑎𝑡𝑎𝑢 𝑔𝑎𝑗𝑖 𝑚𝑖𝑛𝑔𝑔𝑢𝑎𝑛
+
+𝟔 𝒉𝒂𝒓𝒊 𝒌𝒆𝒓𝒋𝒂 =
+
+6
+
+𝑋 𝑗𝑢𝑚𝑙𝑎ℎ ℎ𝑎𝑟𝑖 𝑘𝑒𝑟𝑗𝑎 𝑏𝑖𝑎𝑠𝑎𝑛𝑦𝑎 𝑑𝑎𝑙𝑎𝑚 𝑠𝑒𝑏𝑢𝑙𝑎𝑛
+
+𝑋 𝑗𝑢𝑚𝑙𝑎ℎ ℎ𝑎𝑟𝑖 𝑘𝑒𝑟𝑗𝑎 𝑏𝑖𝑎𝑠𝑎𝑛𝑦𝑎 𝑠𝑒𝑙𝑎𝑚𝑎 𝑠𝑒𝑏𝑢𝑙𝑎𝑛
+
+
+b. Upah/gaji setengah bulanan :
+
+𝑢𝑝𝑎ℎ 𝑎𝑡𝑎𝑢 𝑔𝑎𝑗𝑖 𝑠𝑒𝑡𝑒𝑛𝑔𝑎ℎ 𝑏𝑢𝑙𝑎𝑛𝑎𝑛
+
+𝟓 𝒉𝒂𝒓𝒊 𝒌𝒆𝒓𝒋𝒂 =
+
+10
+
+𝑢𝑝𝑎ℎ 𝑎𝑡𝑎𝑢 𝑔𝑎𝑗𝑖 𝑠𝑒𝑡𝑒𝑛𝑔𝑎ℎ 𝑏𝑢𝑙𝑎𝑛𝑎𝑛
+
+𝟔 𝒉𝒂𝒓𝒊 𝒌𝒆𝒓𝒋𝒂 =
+
+12
+
+𝑋 𝑗𝑢𝑚𝑙𝑎ℎ ℎ𝑎𝑟𝑖 𝑘𝑒𝑟𝑗𝑎 𝑏𝑖𝑎𝑠𝑎𝑛𝑦𝑎 𝑠𝑒𝑙𝑎𝑚𝑎 𝑠𝑒𝑏𝑢𝑙𝑎𝑛
+
+𝑋 𝑗𝑢𝑚𝑙𝑎ℎ ℎ𝑎𝑟𝑖 𝑘𝑒𝑟𝑗𝑎 𝑏𝑖𝑎𝑠𝑎𝑛𝑦𝑎 𝑠𝑒𝑙𝑎𝑚𝑎 𝑠𝑒𝑏𝑢𝑙𝑎𝑛
+
+6.  Bagi tukang bangunan atau pekerjaan sejenis yang menerima
+upah harian, isian pada pertanyaan 10.16 🡪 total upah/gaji
+yang  diterima  selama 1  bulan terakhir  periode
+survei, bukan hanya mencatatkan besaran upah harian saja
+
+UP
+DATE
+
+57
+
+
+
+Nomor 10.16A
+
+CATATAN
+
+
+(MJJ_UPAH)
+
+7.  Bagi pegawai honorer, sebaiknya dilakukan probing mendalam karena
+biasanya upah/gaji yang diterima sangat kecil. Jika terkadang mereka juga
+mendapatkan pendapatan lain berupa upah lembur, uang transportasi,
+uang  makan,  dsb  maka  tidak  dimasukkan  ke  dalam  komponen
+upah/gaji.
+
+8.  Petugas pewawancara (PPL) membekali diri dengan pengetahuan umum
+mengenai Upah Minimum Provinsi, Upah Minimum Kabupaten/Kota,
+Upah/Gaji ASN, TNI/Polri di wilayah tugasnya untuk mendapatkan angka
+upah/gaji yang paling mendekati keadaan sebenarnya.
+
+CONTOH KASUS : Pekerja (10.5=1)
+
+Pak  Agus,  seorang  guru  di  SD  Negeri  setiap  bulannya  mendapat  gaji
+Rp3.400.000; tunjangan fungsional Rp1.200.000; tunjangan sertifikasi (3 bulan
+sekali) Rp6.000.000; tunjangan makan berupa uang dan barang, masing-
+masing sebesar Rp500.000 dan beras 30 kg. Harga setempat untuk beras
+Rp10.000 per kg. Selain itu, Pak Agus mendapatkan fasilitas rumah dinas yang
+harga sewa setempat senilai Rp400.000 per bulan. Selama sebulan terakhir, Pak
+Agus bekerja selama 27 hari. Biasanya dalam seminggu Pak Agus bekerja
+selama 5 hari kerja.
+
+
+UP
+DATE
+
+Maka isian pada pertanyaan nomor 10.16A :
+
+Upah/gaji pokok dan tunjangan dalam bentuk uang dicatat sebagai upah/gaji:
+
+Rp3.400.000 + Rp1.200.000 + Rp2.000.000 = Rp6.600.000
+
+Tunjangan  makan  (uang  dan  barang)  dan  fasilitas  rumah  dinas  tidak
+diperhitungkan  karena   bukan  merupakan  komponen  upah/gaji  pokok  dan
+tunjangan.
+
+58
+
+
+Nomor 10.16B
+(MJJ_PLUS)
+
+PENJELASAN
+
+1.  Syarat pertanyaan 10.16B sama dengan syarat pertanyaan 10.16B.
+
+2.  Pertanyaan ini ditujukan untuk melengkapi informasi yang diperoleh dari pertanyaan
+nomor 10.16A sehingga mendapatkan informasi pendapatan (earning) mengacu pada
+ICLS ke-12 dan diharapkan sejalan dengan konsep pada ICLS ke-21.
+
+3.  Yang ditanyakan di pertanyaan 10.16B ini adalah komponen-komponen upah
+lembur, uang makan, tunjangan transportasi, THR, tunjangan istri/anak, dan bonus
+rutin.
+
+4.  Untuk Bonus yang diterima tidak rutin maka yang dimasukkan ke dalam pertanyaan
+
+nomor 10.16.B ini adalah bonus yang diterima dalam sebulan terakhir.
+
+5.  Untuk THR dan Bonus lainnya yang diterima secara berkala lebih dari 1 bulan (misal
+triwulanan, semesteran, tahunan), maka isian 10.16B merupakan bonus per bulan,
+yakni membagi jumlah bonus dengan jumlah bulan periode pembagian bonus.
+
+CONTOH KASUS
+
+
+UP
+DATE
+
+Pak Budiono bekerja di perusahaan industri makanan. Setiap bulannya, ia menerima gaji
+Rp3.000.000 dan tunjangan sebesar Rp2.000.000. Pak Budiono juga mendapat tunjangan
+makan sebesar Rp30.000 per hari dan tunjangan transportasi Rp20.000 per hari. Biasanya,
+Pak Budiono masuk selama 5 hari kerja selama seminggu.
+
+Namun, dalam sebulan ini selama dua minggu berturut-turut, pada hari Sabtu, Pak Budiono
+masuk kerja karena ada peningkatan permintaan pesanan. Pak Budiono mendapat tambahan
+uang sebesar Rp150.000 setiap kali masuk pada hari Sabtu.
+
+Maka isian pertanyaan nomor 10.16B (MJJ_PLUS_U) adalah:
+
+Tunjangan makan, tunjangan transportasi, dan uang tambahan bekerja di hari Sabtu: Rp30.000 x
+20 + Rp20.000x20 + Rp150.000x2
+
+= Rp600.000 + Rp400.000 + Rp300.000 = Rp1.300.000
+
+59
+
+
+
+Nomor 10.17
+(MJJ_LABA)
+
+PENJELASAN
+
+1.  Pertanyaan ini ditanyakan jika jawaban pertanyaan nomor 10.5
+berkode  2  (Berusaha)  atau  pertanyaan  10.5  berkode  3
+(Membantu usaha keluarga) dan pertanyaan 10.8 berkode 1 atau
+2 (terlibat dalam pembuatan keputusan pengelolaan usaha) 🡪
+yaitu  seseorang  yang  bekerja  dengan  status  berusaha,  atau
+membantu dalam usaha keluarga atau rumah tangga dan biasanya
+membuat keputusan tentang pengelolaan usaha tersebut.
+
+2.  Berdasarkan  ICLS  ke-21  tahun  2023,  penghasilan  dari
+berusaha/wirausaha (income related to employment for profit)
+
+🡪 sebagai pendapatan yang diterima, selama periode referensi
+tertentu, oleh individu, untuk diri mereka sendiri atau sehubungan
+dengan anggota keluarga mereka yang membantu dalam bisnis
+keluarga sebagai pekerja keluarga yang berkontribusi, sebagai
+hasil dari keterlibatan mereka saat ini atau sebelumnya dalam
+pekerjaan untuk keuntungan (berusaha/wirausaha).
+
+3.  Penghasilan dari berusaha/wirausaha berupa keuntungan atau bagi hasil.
+
+✓ Yang dimaksud dengan keuntungan jika usaha tersebut dilakukan seorang diri (pemilik
+
+tunggal).
+
+✓ Bagi hasil jika usaha dilakukan secara bersama (pemilik gabungan) dan masing-masing
+anggota kelompok tersebut berstatus berusaha.
+
+4.  Tidak termasuk penghasilan berusaha/wirausaha:
+
+a) Penghasilan yang diperoleh dari pekerjaan tambahan;
+
+b) Deviden atau keuntungan dari kepemilikan modal;
+
+c) Penghasilan dari asuransi swasta;
+
+d) Remitansi yaitu transfer berupa uang dari anggota rumah tangga/mantan ART/orang lain
+yang bekerja di luar negeri kepada seseorang yang tinggal di negara asal pekerja migran
+tersebut;
+
+e) Transfer dari pihak lain;
+
+f) atau Hadiah.
+
+5.  Penghasilan bersih berusaha/wirausaha dapat diperoleh melalui:
+
+a) Jawaban langsung;
+
+b) Omzet/nilai produksi/hasil usaha dan biaya produksi;
+
+c) Omzet/nilai produksi/hasil usaha dan persentase keuntungan.
+
+6.  Omzet/Nilai Produksi/Hasil Usaha adalah seluruh penghasilan yang diperoleh dari
+penjualan barang atau jasa atau hasil dari usaha selama sebulan terakhir.
+
+7.  Biaya Produksi adalah jumlah dari semua biaya yang dibutuhkan dalam kegiatan usaha
+selama sebulan terakhir.
+
+8.  Termasuk biaya produksi :
+
+a) bahan baku,
+
+b) pemeliharaan/perbaikan kecil barang modal;
+
+c) listrik,air dn gas;
+
+d) uang transportasi;
+
+e) ATK;
+
+f) upah/gaji pekerja.
+
+9.  Tidak termasuk biaya produksi :
+
+Biaya pembelian barang modal/barang tahan lama untuk penunjang usaha yang tidak
+habis sekali pakai 🡪 tanah, rumah, gedung, kendaraan, mesin, kompor, panci, dll).
+
+60
+
+
+
+Nomor 10.17
+
+CONTOH
+
+
+(MJJ_LABA)
+
+•  Pak  Indra  Purwadi  seorang  tukang  sol  sepatu  mengaku
+mendapatkan penghasilan bersih Rp20.000 per hari. Selama
+sebulan terakhir, Pak Indra Purwadi bekerja selama 27 hari. Maka
+isian pada pertanyaan nomor 10.17:
+
+Penghasilan Bersih = 27 x Rp20.000 = Rp540.000
+
+
+•  Untuk Usaha Non Pertanian : merujuk kondisi
+sebulan terakhir
+
+•  Untuk usaha Pertanian : merujuk kepada periode
+
+pertaniannya yang dikonversi menjadi sebulan
+
+•  Bagi  responden,  apabila  pada  saat  pendataan
+
+pada
+
+masa
+
+baru
+
+•  Pak Indra Purwadi mempunyai usaha laundry “Super Bersih”. Dia
+mempekerjakan 2 karyawan yang digaji setiap bulan masing-
+masing sebesar Rp1.500.000. Pengeluaran tiap bulan untuk
+sabun, pengharum, pemutih, rekening air, listrik, dan lain-lain rata-
+rata sebesar Rp3.500.000. Pemasukan dari usaha setiap bulan
+rata-rata sebesar Rp12.000.000. Maka isian pada pertanyaan
+nomor 10.17 :
+
+Penghasilan Bersih = Omzet/Nilai Produksi/Hasil Usaha –
+
+Biaya Produksi
+
+= Rp12.000.000 –
+
+(2xRp1.500.000 + Rp3.500.000)
+
+
+berusaha selama seminggu atau beberapa hari 🡪 isian
+laba yang diperoleh adalah perkiraan laba dalam sebulan
+terakhir
+
+•  Nilai laba bisa NOL jika memang baru berusaha dan tidak
+
+bisa mengestimasi keuntungan dalam sebulan terakhir
+
+•  Nilai laba bisa minus jika mengalami kerugian (omset <
+biaya produksi) selama sebulan terakhir
+
+= Rp5.500.000
+
+•  CONTOH LAIN BISA DILIHAT DI BUKU PEDOMAN
+HALAMAN 166 s/d 169
+
+61
+
+
+Nomor 10.18
+(MJJ_TI)
+
+Nomor 10.18a-d
+(MJJ_TIA - TID)
+
+PENJELASAN
+
+1.  Pertanyaan Nomor 10.18 ditanyakan jika responden yang berstatus pekerja
+dan berusaha dalam sebulan terakhir menggunakan computer, telepon seluler, 
+teknologi digital lain atau menggunakan internet yang ada di pertanyaan
+Nomor 6.2.
+
+2.  Pertanyaan Nomor 10.18 bertujuan untuk mendapatkan jumlah tenaga kerja
+yang terlibat dalam aktivitas ekonomi digital.
+
+□ Ekonomi digital adalah semua kegiatan ekonomi yang menggunakan teknologi
+digital.
+
+□ Teknologi   digital   dalam   konsep   ini   mencakup   komputer,
+smartphone/handphone, teknologi digital lain yang digunakan untuk
+keperluan pekerjaan utama, dan internet.
+
+□ Penjelasan rinci terkait dengan konsep dan definisi dari pertanyaan ini sudah
+tercantum dalam pertanyaan nomor 6.2
+
+PENJELASAN
+
+Penjelasan pilihan jawaban:
+
+1. 1 - Jika terjadi dalam rentang waktu 1 bulan terakhir
+
+2.  2 - Jika terjadi dalam rentang waktu lebih dari 1 bulan
+terakhir hingga 3 bulan terakhir
+
+3.  3 - Jika terjadi lebih dari 3 bulan yang lalu atau tidak
+
+pernah menggunakan sama sekali
+
+62
+
+
+Nomor 10.19a-i
+
+(MJJ_INET_A-I)
+
+PENJELASAN
+
+
+Penggunaan internet dalam pekerjaan utama untuk:
+
+a.  Komunikasi
+
+b.  Promosi
+
+c.  Mengakses informasi
+
+d.  Melakukan proses penjualan barang/jasa melalui email/sosial
+media (Instagram, Facebook, X/Twitter, dll)/layanan pesan
+instan (LINE, Whatsapp, Telegram, dll)
+
+e.  Melakukan proses penjualan barang/jasa melalui website,
+aplikasi marketplace (Tokopedia, Bukalapak, OLX, Shopee,
+dll), atau platform digital lainnya (Gojek, Grab, dll)
+
+f.  Melakukan proses pembelian barang/jasa melalui email/sosial
+media (Instagram, Facebook, X/Twitter, dll)/layanan pesan
+instan (LINE, Whatsapp, Telegram, dll)
+
+g.  Melakukan proses pembelian barang/jasa melalui
+website/aplikasi marketplace (Tokopedia, Bukalapak, OLX,
+Shopee,  dan lain-lain), atau platform digital lainnya (Gojek,
+Grab, dll)
+
+Penjelasan pilihan jawaban:
+
+CATATAN
+
+
+h.  Internet banking
+
+i.  Lainnya, contoh : Billy adalah progammer game online yang
+bekerja menggunakan internet.
+
+1.  1 - Jika terjadi dalam rentang waktu 1 bulan terakhir
+
+2.  2 - Jika terjadi dalam rentang waktu lebih dari 1 bulan terakhir hingga 3 bulan
+terakhir
+
+3.  3 - Jika terjadi lebih dari 3 bulan yang lalu atau tidak pernah menggunakan sama
+
+sekali
+
+63
+
+
+Nomor 10.20
+(WKT_UA)
+
+UP
+DATE
+
+PENJELASAN
+
+a.  Pertanyaan ini bertujuan untuk memperoleh informasi jam kerja aktual seminggu terakhir pada
+
+pekerjaan utama.
+
+b.  Jumlah jam kerja pada pekerjaan utama 🡪 lama waktu (dalam jam) yang digunakan untuk
+bekerja pada pekerjaan utama 🡪 Isikan jam kerja per hari sesuai dengan jam kerja responden
+dalam 
+bilangan desimal (satu angka di belakang koma)
+
+c.  Penghitungannya dimulai dari satu hari sebelum pendataan (hari ke-7), dua hari yang lalu (hari 
+ke-
+6)                                                        dan seterusnya sampai dengan tujuh hari 
+yang lalu (hari ke-1)
+
+d.  Untuk isial total Jam kerja selama seminggu terakhir,
+
+isikan sesuai hasil penjumlahan yang tertera diaplikasi Fasih
+
+e.  Jika seminggu terakhir sedang tidak bekerja isikan 0 (nol) di setiap tempat per hari.
+
+CATATAN
+
+
+KETERANGAN
+
+Isikan jumlah jam kerja per hari di tempat yang disediakan.
+
+1. Bagi para buruh/karyawan/pegawai yang biasanya mempunyai jam kerja tetap,
+
+□ Penghitungan jam kerja resmi dikurangi dengan jam istirahat resmi maupun jam
+meninggalkan kantor/bolos.
+
+□ Jam kerja tidak termasuk waktu di perjalanan baik datang dan pulang.
+
+□ Bila melakukan lembur, maka jumlah jam kerja lembur juga harus dihitung.
+
+2. Jam kerja pedagang keliling dihitung mulai berangkat dari rumah sampai tiba kembali  di
+rumah dikurangi jam yang tidak merupakan jam kerja seperti mampir ke rumah famili/kawan dan
+sebagainya.
+
+□ Penghitungan jam kerja untuk pedagang keliling meliputi kegiatan belanja bahan baku ke
+pasar, memasak, menyiapkan makanan dagangan, berjualan keliling, dan merapikan
+peralatan dagangan.
+
+2.  Bagi responden yang mempunyai kegiatan penyewaan rumah atau alat-alat pesta maka :
+
+□ untuk mencatat jam kerja selama seminggu yang lalu dihitung sejak responden mulai siap
+menunggu penyewa dan membersihkan rumah atau alat-alat pesta yang akan disewakan.
+
+64
+
+
+
+Nomor 10.21
+(WKT_MJJ)
+
+PENJELASAN
+
+□ Isian jam dalam bilangan bulat
+
+(pembulatan matematis)
+
+□ Isikan jumlah jam kerja pada
+pekerjaan/usaha utama yang biasa dijalani
+dalam seminggu oleh responden pada
+tempat yang disediakan.
+
+65
+
+
+66
+

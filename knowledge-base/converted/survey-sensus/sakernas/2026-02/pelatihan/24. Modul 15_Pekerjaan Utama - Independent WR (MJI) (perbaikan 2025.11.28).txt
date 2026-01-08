@@ -1,0 +1,411 @@
+24
+
+MODUL 15 – PEKERJAAN UTAMA   –
+
+INDEPENDENT WORKER RELATIONSHIP     (MJI)
+
+
+MODUL 15.
+
+PEKERJAAN UTAMA –
+
+INDEPENDENT WORKER RELATIONSHIP (MJI)
+
+□ Modul ini berfungsi untuk mengidentifikasi dependent contractors
+pada pekerjaan utama, yaitu orang yang bekerja secara mandiri
+namun bergantung secara ekonomi dan/atau operasional kepada
+satu pihak tertentu untuk pekerjaan atau penghasilan utamanya.
+
+□ Modul ini ditujukan kepada responden umur 15 tahun ke atas
+yang menyatakan dirinya sebagai pekerja mandiri (independent
+worker).
+
+□ Merupakan bagian dari rangkaian pertanyaan yang diperlukan
+untuk menangkap informasi rinci tentang status pekerjaan sesuai
+ICSE-18.
+
+2
+
+
+Nomor 15.1
+
+(MJD_SINGLE)
+
+Tujuan
+
+✓ Untuk mengetahui apakah responden bergantung pada satu pelanggan atau banyak 
+pelanggan
+
+dalam menghasilkan pendapatan
+
+✓ Untuk mengidentifikasi hubungan ketergantungan sebagai salah satu faktor untuk 
+menentukan
+
+dependent contractors
+
+✓ Digunakan untuk mengarahkan responden ke pertanyaan lebih lanjut dalam 
+mengidentifikasi
+
+dependent contractors
+
+3
+
+
+Nomor 15.1 (Lanjutan)
+
+(MJD_SINGLE)
+
+Keterangan
+
+a.  Pertanyaan ini hanya ditanyakan kepada responden bekerja umur 15 tahun ke atas dengan status
+berusaha yang dibantu pekerja keluarga saja atau berusaha sendiri, atau kepada pekerja keluarga
+yang ikut serta dalam pengambilan keputusan pada usaha keluarga tanpa karyawan tetap.
+
+b. Jika responden meminta periode referensi untuk menilai dari mana sebagian besar pendapatan
+
+usaha/kegiatan diperoleh, maka periode referensi yang digunakan adalah 12 bulan terakhir.
+
+4
+
+
+Nomor 15.1 (Lanjutan)
+
+(MJD_SINGLE)
+
+Keterangan
+
+c.  Kode 1 digunakan jika sebagian besar pendapatan berasal dari satu pelanggan. Kode ini juga
+berlaku  untuk  responden  yang  memiliki  lebih  dari  satu  pelanggan,  namun  terdapat  satu
+pelanggan utama yang memberikan kontribusi terbesar terhadap pendapatan dalam 12 bulan
+terakhir. Sebagai contoh seorang penjahit rumahan hanya menerima pesanan dari satu butik di kota
+tempat tinggalnya.
+
+d.  Kode 2 digunakan jika sebagian besar pendapatan dihasilkan lebih dari satu pelanggan. Hal ini
+biasanya mencakup orang-orang yang menjual barang/jasa kepada masyarakat.
+
+e.  Kode 3 digunakan untuk orang yang belum memiliki pelanggan, misalnya karena bisnis tersebut
+
+baru saja dimulai.
+
+5
+
+
+
+Nomor 15.2
+
+(MJD_SOURCE)
+
+Tujuan
+
+a. Untuk mengetahui cara responden yang memiliki
+usaha dalam mendapatkan pelanggan.
+
+b. Untuk mengetahui apakah responden bergantung
+pada perusahaan lain yang menjadi perantara
+kepada pelanggan.
+
+c. Untuk mengidentifikasi hubungan ketergantungan
+sebagai  salah  satu  faktor  untuk  menentukan
+dependent contractors.
+
+d. Digunakan  untuk  mengarahkan  responden  ke
+pertanyaan  lebih  lanjut  dalam  mengidentifikasi
+dependent contractors.
+
+6
+
+
+Nomor 15.2 (Lanjutan)
+
+(MJD_SOURCE)
+
+Keterangan
+
+a) Pertanyaan ini ditujukan hanya untuk responden yang sebagian besar pendapatannya tidak berasal
+dari satu pelanggan (MJD_SINGLE / Nomor 15.1 = 2)
+
+b) Hal ini mengacu pada apakah responden biasanya menerima pelanggannya melalui perantara/
+perusahaan/usaha tertentu. Misalnya responden menggunakan platform atau aplikasi untuk
+mendapatkan pelanggan, contohnya pesan antar barang atau makanan melalui aplikasi (gofood,
+gosend, lalamove, dll).
+
+c) Kode 1 digunakan apabila semua pelanggan diperoleh melalui perantara. Artinya responden
+sepenuhnya bergantung pada perantara (aplikasi, agen, marketplace, koperasi, atau pihak lainnya)
+dan  tidak pernah mendapat pelanggan langsung secara mandiri.
+
+Contoh:
+
+• Pengemudi ojek online yang hanya menerima penumpang melalui aplikasi (misalnya Gojek 
+atau
+
+Grab) dan tidak pernah menerima penumpang secara langsung di luar aplikasi.
+
+• Pembuat kripik yang hanya menitipkan produknya di warung dan tidak pernah menjual langsung
+ke 
+konsumen.
+
+• Seorang penyanyi profesional yang terikat kontrak eksklusif dan hanya memperoleh 
+pekerjaan
+
+melalui manajemen artisnya.                                                       7
+
+
+Nomor 15.2 (Lanjutan)
+
+(MJD_SOURCE)
+
+Keterangan
+
+d) Kode 2 digunakan apabila responden menerima mayoritas pelanggan dari perantara (minoritas
+pelanggan diperoleh secara mandiri). Artinya, responden bergantung pada perantara untuk
+mayoritas pelanggan, tetapi sesekali mendapat pelanggan langsung dari inisiatif sendiri atau
+jaringan pribadi.
+
+Contoh:
+
+•  Pemilik usaha katering menerima sebagian besar pesanan melalui agen/event organizer,
+
+namun sesekali juga mendapatkan pesanan langsung dari tetangga atau teman dekat.
+
+•  Pengemudi ojek online yang menerima penumpang melalui aplikasi (misalnya Gojek atau Grab),
+namun 
+masih menerima pesanan antar jemput penumpang langsung dari tetangga atau
+kerabat.
+
+•  Pengemudi travel yang mayoritas penumpang diperoleh lewat agen perjalanan, namun ada 
+juga
+
+penumpang langganan yang langsung menghubungi lewat telepon pribadi.
+
+8
+
+
+
+Nomor 15.2 (Lanjutan)
+
+(MJD_SOURCE)
+
+Keterangan
+
+e)  Kode  3  digunakan  apabila  responden  menerima  mayoritas  pelanggannya  secara  mandiri
+(minoritas pelanggan diperoleh dari perantara). Artinya, responden umumnya mengandalkan
+usaha sendiri untuk mencari pelanggan (misalnya lewat relasi, promosi, atau langganan tetap),
+tetapi sesekali ada pelanggan yang datang dari perantara seperti aplikasi, agen, marketplace,
+atau tengkulak.
+
+Contoh:
+
+•  Tukang  servis  AC  menerima  sebagian  besar  pelanggan  melalui  kontak  langsung  
+atau
+rekomendasi dari pelanggan sebelumnya, namun kadang-kadang menerima panggilan melalui
+platform online jasa seperti Sejasa atau aplikasi marketplace.
+
+• Petani buah yang biasanya menjual hasil panen langsung ke pasar tradisional atau 
+konsumen
+
+tetap, namun sesekali menjual lewat tengkulak saat panen melimpah.
+
+• Pengajar les privat yang sebagian besar muridnya didapat lewat kenalan atau rekomendasi
+
+mulut ke mulut, tetapi ada juga beberapa muridnya didapat dari agen bimbel.
+
+9
+
+
+
+Nomor 15.2 (Lanjutan)
+
+(MJD_SOURCE)
+
+Keterangan
+
+f)  Kode 4 digunakan jika tidak ada pelanggan yang diperoleh melalui perantara. Artinya seluruh
+pelanggan diperoleh secara mandiri oleh responden, tanpa melalui aplikasi, agen, marketplace,
+koperasi, atau pihak lainnya.
+
+Contoh:
+
+•  Penjahit  rumahan  yang  menerima  semua  pelanggannya  dari  lingkungan  sekitar  atau  
+dari
+
+pelanggan lama yang datang langsung ke rumah.
+
+• Tukang bakso yang seluruh pembelinya datang langsung ke kios.
+
+• Petani yang menjual seluruh hasil panennya langsung ke konsumen di pasar.
+
+g) Jawaban responden harus didasarkan pada pengalaman bagaimana responden biasanya menerima
+
+pelanggan.
+
+10
+
+
+Nomor 15.3
+
+(MJD_SELL)                Tujuan
+
+✓ Mengetahui apakah responden melakukan
+
+pekerjaannya hanya untuk satu perusahaan saja,
+menjual produk dari satu perusahaan saja, atau
+bekerja dengan bahan yang disediakan oleh satu
+perusahaan saja.
+
+✓ Untuk mengidentifikasi hubungan ketergantungan
+sebagai salah satu faktor untuk menentukan
+dependent contractors.
+
+✓ Digunakan untuk mengarahkan responden ke
+pertanyaan lebih lanjut dalam mengidentifikasi
+dependent contractors
+
+11
+
+
+Nomor 15.3 (Lanjutan)  (MJD_SELL)
+
+Keterangan
+
+a) Pertanyaan ini mempertimbangkan input/pasokan serta output barang dan jasa yang dihasilkan,
+apakah responden menghasilkan barang/jasa dan menjualnya untuk satu perusahaan atau
+mendapatkan pasokan hanya dari satu perusahaan.
+
+b) Pertanyaan ini ditanyakan kepada responden yang belum memenuhi syarat dependent contractors
+
+berdasarkan jawaban mereka atas pertanyaan sebelumnya.
+
+c)  Perjanjian/kontrak yang termasuk dalam pertanyaan 15.3.a – 15.3.c bisa merupakan perjanjian
+tertulis yang menyatakan bahwa responden hanya menggunakan satu pemasok atau bisa juga
+merupakan perjanjian lisan bahwa semua produk harus dijual ke satu perusahaan.
+
+d) Pertanyaan 15.3.a mengidentifikasi situasi di mana responden menjual seluruh produk/jasa yang
+dihasilkan kepada satu perusahaan saja. Misalnya seseorang yang menanam teh kemudian hanya
+menjualnya ke satu perusahaan. Contoh lainnya adalah seseorang yang membuat pakaian kemudian
+menjual semuanya kepada satu orang atau satu perusahaan. Termasuk seseorang yang bekerja
+
+hanya untuk satu orang saja                                                         12
+
+
+Nomor 15.3 (Lanjutan)  (MJD_SELL)
+
+Keterangan
+
+e) Pertanyaan 15.3.b mengacu pada situasi dimana responden menjual produk/jasa yang disediakan
+hanya dari satu perusahaan. Hal ini mencakup waralaba atau franchise dimana responden
+menerima model bisnis, produk, dll langsung dari pemilik waralaba atau ketika responden
+menerima semua produk dari pengecer yang sama dan dimana responden langsung menjual
+kembali produk tersebut kepada pelanggan. Contoh lainnya adalah responden menjual jasa yang
+ditentukan oleh perusahaan lain (misalnya harga, cara pelaksanaannya, strategi bagaimana
+penjualannya) dan responden menggunakan nama perusahaan tersebut untuk mempromosikan
+penjualan tersebut. Contoh: Dkriuk, Sabana, Kopi Jago, Agen Ekspedisi (J&T), dll.
+
+f)  Pertanyaan 15.3.c mengacu pada situasi dimana responden menerima bahan produksi utama atau
+alat yang digunakan dari satu perusahaan. Termasuk juga pada kasus pekerja rumahan/makloon
+yang bekerja di bidang indutri pengolahan dan menerima bahan yang akan dirakit sampai produk
+akhir dan dikirimkan pada perusahaan/orang yang sama.
+
+g) Pertanyaan 15.3.d terisi jika pertanyaan 15.3.a - 15.3.c berkode 2 (terisi TIDAK)
+
+
+Nomor 15.4
+
+(MJD_CONT)
+
+Tujuan
+
+✓ Menentukan tingkat kendali dari
+perusahaan/perantara/orang jika ada hubungan
+ketergantungan.
+
+✓ Merupakan bagian dari pertanyaan yang
+mengidentifikasi dependent contractors.
+
+✓ Digunakan untuk menentukan status dependent
+contractors  (termasuk dependent contractors
+jika pertanyaan 15.4.a – 15.4.f salah satunya ada
+yang terisi YA).
+
+14
+
+
+Nomor 15.4 (Lanjutan)  (MJD_CONT)
+
+Keterangan
+
+a) Pertanyaan hanya ditanyakan kepada responden yang telah diidentifikasi hubungan
+ketergantungannya berdasarkan pertanyaan MJD_SINGLE (Nomor 15.1), MJD_SOURCE (Nomor
+15.2)       dan MJD_SELL (Nomor 15.3).
+
+b) Responden yang menjawab “YA” pada pertanyaan 15.4.a – 15.4.f akan dikategorikan sebagai
+
+dependent contractors.
+
+c) Pertanyaan ini mengandung beberapa istilah yang berbeda yaitu perusahaan/perantara/orang.
+Istilah yang digunakan hendaknya sesuai persepsi yang digunakan responden agar pertanyaan dapat
+disampaikan dengan tepat
+
+d) Pilihan jawaban mengacu pada situasi bagaimana perusahaan/perantara/orang mengendalikan
+
+pekerjaan responden (misalnya cara mereka melakukan pekerjaan, harga jual, dll).
+
+e) Pertanyaan 15.4.a – 15.4.e dapat dinyatakan dalam kontrak tertulis maupun dinyatakan secara 
+lisan.
+
+15
+
+
+Nomor 15.4 (Lanjutan)  (MJD_CONT)
+
+Keterangan
+
+f)  Pertanyaan 15.4.a merujuk pada situasi dimana harga suatu barang atau jasa ditentukan oleh
+perusahaan tempat responden bergantung. Hal ini tidak termasuk kasus dimana harga bisa
+dinegosiasikan, ditetapkan oleh undang-undang atau peraturan, ditetapkan berdasarkan kesepakatan
+dengan perusahaan atau jika responden memiliki beberapa produk atau jasa dan memiliki kapasitas
+untuk menetapkan harga untuk barang atau jasa tersebut. Contoh: driver ojek online.
+
+g) Pertanyaan 15.4.b mencakup situasi dimana perusahaan tempat responden bergantung telah
+menetapkan batas jumlah penjualan atau jumlah pekerjaan yang harus dicapai dalam jangka waktu
+tertentu. Jika tidak mencapai target yang ditetapkan dapat memicu sanksi finansial atau pemutusan
+perjanjian. Contoh: Reseller kosmetik yang wajib mencapai target bulanan untuk menghindari penalti.
+
+h) Pertanyaan 15.4.c mengacu pada situasi dimana perusahaan tempat responden bergantung
+memutuskan atau membatasi bagaimana seharusnya responden menjalankan pekerjaannya. Hal ini
+mencakup tempat kerja (kantor tertentu, pasar, dll), wilayah kerja (misalnya jalan tertentu atau 
+daerah
+tertentu), atau rute yang diambil (misalnya saat responden melakukan layanan pesan antar melewati
+rute yang telah ditentukan). Contoh: Kurir ekspedisi yang hanya boleh melayani area tertentu.
+
+16
+
+
+Nomor 15.4 (Lanjutan)  (MJD_CONT)
+
+Keterangan
+
+i)  Pertanyaan 15.4.d mengacu pada situasi dimana perusahaan tempat responden bergantung tidak
+hanya menentukan produk apa yang dihasilkan, tetapi juga memberi instruksi bagaimana
+melakukan pekerjaan atau bagaimana mekanisme pekerjaan. Termasuk juga melibatkan
+pengawasan tertentu dalam pekerjaan itu. Mencakup juga kasus ketika perusahaan memutuskan
+waktu dan jadwal kerja. Contoh: fotografer yang bekerja dibawah naungan event organizer.
+
+j)  Pertanyaan 15.4.e digunakan ketika perusahaan tempat responden bergantung, membatasi atau
+menentukan pemasok/suppliers bahan baku atau produksi sebagai bagian dari perjanjian. Contoh:
+Dkriuk, Kopi Jago, dll.
+
+k) Pertanyaan 15.4.f digunakan jika mesin dan peralatan produksi disediakan oleh perusahaan.
+Misalnya pekerja konstruksi menggunakan/menyewa peralatan dari perusahaan, penjahit
+menggunakan/menyewa mesin jahit dari perusahaan. Termasuk juga jika kantor, bangunan, atau
+fasilitas          lain disediakan secara cuma-cuma atau berbayar oleh perusahaan yang 
+menanggungnya.
+
+Contoh: Kopi Jago, Sabanna, dll
+
+l)  Pertanyaan 15.4.g terisi jika pertanyaan 15.4.a- 15.4.f terisi TIDAK.
+
+17
+
+
+18
+

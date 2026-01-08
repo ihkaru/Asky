@@ -1,0 +1,1538 @@
+
+KERANGKA PAPARAN
+
+
+1. DUKUNGAN TI
+
+2. MODA PENDATAAN
+
+3. PENGGUNAAN FASIH SURVEY
+
+MANAGEMENT
+
+4. PEMERIKSAAN DATA
+FASIH-SM
+
+5. PENGECEKAN
+
+ANOMALI
+
+6. FASIH DASHBOARD
+
+2
+
+
+1. DUKUNGAN TI
+
+DIREKTORAT SISTEM INFORMASI STATISTIK
+
+
+RUANG LINGKUP
+
+CAPI
+
+
+38 Provinsi
+
+514 Kab/Kota
+
+FASIH
+
+Survey Management
+
+Mobile
+
+Dashboard
+
+Monitoring
+
+4
+
+
+DUKUNGAN TI
+
+
+Persiapan Pengumpulan Data
+
+Pengumpulan Data
+
+Pemrosesan Data
+
+SOBAT BPS
+
+FASIH Survey Management
+
+FASIH MOBILE
+
+(CAPI SAKENAS)
+
+Dashboard Monitoring
+
+INFRASTRUKTUR TI
+
+5
+
+
+ALUR PEMUTAKHIRAN (1)
+
+•  Perlu identifikasi terlebih dahulu untuk wilayah atau SLS yang blankspot
+
+•  Mekanisme pemutakhiran Sakernas Februari 2026:
+
+�  Wilayah online :
+
+1. PPL menandai selesai pada SLS yang menjadi wilayah tugasnya
+
+2. PML melakukan pemeriksaan
+
+3. Admin kako melakukan Tarik sampel SLS
+
+4. Admin kako melakukan assign sampel pendataan ke PPL dan PML
+
+�  Wilayah offline tarik sampel
+
+1. PPL melakukan sikronisasi untuk mendapatkan survei pemutakhiran
+
+dan pendataan
+
+2. PPL melakukan check offline sampling untuk mendapatkan tag
+“OFFLINE SAMPLING” , yang muncul pada halaman daftar wilayah
+SLS offline
+
+3. PPL melakukan tarik sampel pada SLS tersebut
+
+4. Hasil tarik sampel (DSRT) otomatis akan masuk ke survei
+
+pendataan
+
+6
+
+
+ALUR PEMUTAKHIRAN (1)
+
+Yang harus diperhatikan di wilayah offline tarik sampel:
+
+1.  Pemutakhiran hanya dapat dilakukan oleh 1 org petugas (PPL)
+dan hanya 1 gawai (tidak dapat berganti gawai)
+
+2.  Karena penarikan sampel dilakukan oleh PPL maka hasil Tarik
+sampel (DSRT), otomatis akan langsung terassign di akun PPL
+tersebut dan hanya di gawai PPL itu. Sehingga pendataan pun
+juga hanya dapat dilakukan oleh 1 PPL (PML tidak dapat re-
+assign sampel).
+
+3.  Hasil pemutakhiran yang sudah dilakukan, tetap harus dan
+wajib disubmit (dikirim ke server) ketika sudah mendapatkan
+sinyal atau berada diwilayah yang ada sinyal.
+
+4.  Begitu pula dengan pendataan. Rumah tangga sampel) yang
+sudah didata, harus dan wajib disubmit (dikirim ke server)
+ketika sudah mendapatkan sinyal atau berada di wilayah yang
+ada sinyal.
+
+5. Pastikan Admin kako pada survei SAKERNAS Pendataan
+sudah mengassign petugas yang sama dengan petugas
+pemutakhiran SLS offline tersebut sebelum petugas melakukan
+submit data. Hal ini agar ketika petugas submit, data dapat
+
+diterima server.                        ₇
+
+
+ALUR PENDATAAN, MONITORING, PEMERIKSAAN
+
+Dashboard, Anomali,
+Dynamic Weighting
+
+8
+
+
+2. MODA
+
+PENDATAAN
+
+DIREKTORAT SISTEM INFORMASI STATISTIK
+
+
+PENGUMPULAN DATA DENGAN CAPI
+
+
+-  Petugas non organik BPS (mitra) harus
+mendaftar ke sistem SOBAT untuk
+mendapat akun dan penugasan. *)
+
+- Admin BPS Provinsi mengalokasikan admin
+
+kabupaten/kota
+
+- Admin BPS Kabupaten/Kota menyiapkan file
+
+alokasi wilayah kerja petugas lapangan
+
+PPL melakukan wawancara dan mengisi ke
+dalam e-form pada aplikasi FASIH
+
+PML melakukan pemeriksaan dan
+
+approval/reject data
+
+Persiapan
+Sebelum   1
+
+Pendataan
+
+Pendataan  2
+
+Pemeriksaan  3
+
+Dashboard Monitoring
+
+*)
+
+• Pastikan mitra meng-input email yang benar (valid) untuk verifikasi akun.
+
+• Perencanaan role petugas (PPL,PML) harus konsisten antara pendaftaran
+(SOBAT) dengan di FASIH SM . Hindarin perubahan role di tengah proses
+pendataan.
+
+10
+
+
+Pemutakhiran (PPL)
+
+Tandai selesai per BS (PPL)
+
+
+CAPI        FASIH MOBILE
+
+Pemeriksaan dan tarik sampel
+(Admin KabKota)
+
+
+MEKANISME
+
+PENDATAAN   Moda Pendataan
+
+Assign sampel ke PPL (Admin
+KabKota)
+
+Pendataan (PPL)
+
+
+CAPI
+
+(Blankspot)
+
+FASIH MOBILE
+
+Pemutakhiran (PPL)
+
+Tarik sampel (PPL)
+
+Pendataan (PPL)
+
+11
+
+
+3. PENGGUNAAN
+
+FASIH SURVEY
+MANAGEMENT
+(FASIH-SM)
+
+DIREKTORAT SISTEM INFORMASI STATISTIK
+
+
+ROLE PADA FASIH (1)
+
+
+Administrator
+(Admin)
+
+Viewer
+
+PML
+
+Pengelola utama sistem di level BPS RI/Prov/KabKota.
+
+Admin memiliki tugas untuk mengalokasikan akun sesuai dengan peran yang ditetapkan. Selain
+
+itu, admin Kab/kota bertugas mengalokasikan sampel.
+
+Hanya memiliki kewenangan untuk melihat monitoring dan dashboard progres pendataan, serta
+
+melihat data hasil pendataan di FASIH SM.
+
+Viewer tidak dapat melakukan approval terhadap data hasil pencacahan.
+
+Sebagai pemeriksa hasil pencacahan yang telah diisi lengkap dan telah di-submit ke server
+oleh petugas lapangan.
+
+Hasil pemeriksaan dari pemeriksa berupa approve atau reject data sampel.
+
+
+PPL
+
+Petugas lapangan yang bertugas mewawancarai responden dan menginput data ke Fasih Mobile
+
+serta melakukan submit data ke server.
+
+Bertugas memastikan bahwa data sampel yang dikerjakan sudah di-approve sampai berstatus
+complete
+
+13
+
+
+3. PENGGUNAAN
+
+FASIH SURVEY
+MANAGEMENT
+(FASIH-SM)
+
+DIREKTORAT SISTEM INFORMASI STATISTIK
+
+
+ROLE PADA FASIH (2)
+
+
+Ketentuan untuk kegiatan SAKERNAS 2026:
+
+1.  BPS RI mendaftarkan akun SSO BPS Provinsi
+sebagai Admin Provinsi pada FASIH SM
+
+2.  BPS  Provinsi  menyerahkan  user  yang
+menjadi admin provinsi kepada admin BPS
+RI. BPS Provinsi  mendaftarkan akun SSO
+BPS Provinsi sebagai viewer provinsi dan
+akun SSO BPS Kako sebagai admin Kab/Kota.
+
+3.  BPS Kab/Kota mendaftarkan akun SSO BPS
+Kab/Kota  sebagai  viewer  kab/kota.  BPS
+Kab/Kota  harus  membuat  file  alokasi
+sampel  petugas  dan  pemeriksa  lapangan
+sensus.
+
+4.  Untuk user petugas non-organik atau mitra
+maka   perlu   melakukan   pendaftaran
+terlebih dahulu ke sistem SOBAT.
+
+BPS RI
+
+BPS Provinsi
+
+BPS Kab/Kota
+
+Admin/Viewer
+
+Admin/Viewer
+
+Admin/Viewer
+
+PML
+
+PPL
+
+15
+
+
+ALUR MANAJEMEN SURVEI
+
+Mendaftarkan petugas ke
+SOBAT BPS
+
+Mendaftarkan user ke survei
+SAKERNAS Februari 2026 di    2
+
+FASIH SM
+
+Alokasi sampel kepada
+petugas
+
+16
+
+
+FASIH-SM
+
+o Berbasis web
+
+o  Menggunakan browser dengan
+koneksi internet VPN BPS
+
+o  URL yang diakses :
+
+o https://fasih-sm.bps.go.id
+
+o  Pengguna yang bisa login:
+ADMIN & VIEWER
+
+17
+
+
+MANAJEMEN PENGGUNA
+
+1  Pengguna login ke FASIH SM menggunakan Single Sign-On (SSO) BPS
+
+BPS RI mengalokasikan admin BPS Provinsi (organik BPS). Admin provinsi hanya
+dapat dilihat atau diubah oleh admin pusat atau admin provinsi lainnya.
+
+BPS Provinsi mengalokasikan viewer Provinsi dan admin Kab/Kota (organik
+
+3  BPS). Admin kab/kota hanya dapat dilihat atau diubah oleh admin pusat, admin
+provinsi, atau admin kabupaten/kota lainnya.
+
+Admin Kabupaten/Kota mengalokasikan viewer Kab/Kota dan
+petugas/pemeriksa berdasarkan wilayah kerja yang sudah ditentukan.
+
+18
+
+
+MENDAFTARKAN PENGGUNA KE SURVEI
+
+1. PILIH SURVEI
+
+Pilih Survey Collection  1
+
+Pilih Daftar Survey   2
+
+Pilih Nama Survey:
+
+SAKERNAS FEB 2026 -     3
+
+PEMUTAKHIRAN dan
+
+SAKERNAS FEB 2026 -
+
+PENDATAAN
+
+19
+
+
+MENDAFTARKAN PENGGUNA KE SURVEI (2)
+
+2. PILIH PERAN (ROLE) PENGGUNA
+
+Pilih Petugas  4
+
+Pilih Periode 5
+
+Pilih Role  6
+
+Download Template  7
+
+20
+
+
+MENDAFTARKAN PENGGUNA KE SURVEI (3)
+
+3. UPLOAD PENGGUNA (USER)
+
+
+Contoh Pengisian Template Alokasi Petugas
+
+Pilih Template yang Sudah Diisi  8
+
+Upload file PPL
+
+    File  PPL  (.xlsx)      
+
+Contoh Pengisian Template Alokasi Admin Kab/Kota
+
+Upload Template       9
+
+Contoh Pengisian Template Alokasi Admin Provinsi
+
+21
+
+
+MENDAFTARKAN PENGGUNA KE SURVEI (4)
+
+Cek status upload petugas    10
+
+Penyebab status upload petugas gagal:
+
+1. Alamat email petugas belum terdaftar di SOBAT BPS
+
+2. Penulisan alamat email salah (ada spasi, kurang titik)
+contohnya: budi@ bps.goid
+
+3. Kolom kode wilayah di template tidak berformat text
+
+22
+
+
+ALOKASI SAMPEL
+
+Cara Alokasi Sampel:
+
+A. Upload File Template (Sama dengan template petugas)
+
+B. Assign by Selection (Alokasi sampel yang dipilih saja)
+
+C. Assign by Region (Alokasi untuk satu wilayah)
+
+23
+
+
+A. Upload File Template
+
+
+•  Direct Assign: Melakukan assign sampel ke
+petugas
+
+•  Overwrite: melakukan penggantian petugas
+dari yang sudah ter-assign sebelumnya
+
+Tata cara alokasi sampel ini
+sama dengan tata cara
+pendaftaran pengguna
+
+24
+
+
+B. Assign by Selection
+
+1  Tekan tombol Filter
+
+25
+
+
+B. Assign by Selection (2)
+
+2   Pilih wilayah yang
+diinginkan
+
+3  Tekan tombol Filter Data
+
+26
+
+
+B. Assign by Selection (3)
+
+2   Tekan tombol Assign
+
+3  Pilih Assign By Selection
+
+
+1   Beri tanda cek pada
+
+baris yang diinginkan
+
+4  Pilih akun PML dan PPL
+
+•  Assign: Melakukan assign sampel ke
+petugas
+
+•  Ganti Petugas: melakukan penggantian
+petugas dari yang sudah ter-assign
+sebelumnya
+
+5    Klik tombol Assign                                             27
+
+
+C. Assign by Region
+
+1  Klik tombol Assign
+
+3   Pilih Wilayah dan Petugas
+
+2  Pilih Opsi Assign By Region
+
+•  Assign: Melakukan assign sampel ke petugas
+
+•  Ganti Petugas: melakukan penggantian petugas
+dari yang sudah ter-assign sebelumnya
+
+4  Klik tombol Assign                    ²⁸
+
+
+CLEAR ASSIGNMENT BY SELECTION
+
+2  Klik tombol Assign
+
+
+1   Beri tanda cek pada
+baris yang diinginkan
+
+3  Pilih Clear Assignment
+Petugas By Selection
+
+
+Menghapus alokasi petugas di
+suatu assignment terpilih
+
+4   Pilih Opsi Ya
+
+29
+
+
+CLEAR ASSIGNMENT BY REGION
+
+1  Klik tombol Assign
+
+
+2  Pilih Clear Assignment
+Petugas By Region
+
+3  Pilih Wilayah
+
+
+5   Pilih Opsi Ya
+
+4    Klik tombol Clear
+Assignment Petugas
+
+30
+
+
+4. PEMERIKSAAN
+
+DAN PERBAIKAN
+DATA
+
+DIREKTORAT SISTEM INFORMASI STATISTIK
+
+
+PEMERIKSAAN DATA DI FASIH-SM
+
+•  Pemeriksaan data pada FASIH-SM hanya dapat dilakukan oleh admin menggunakan akun SSO BPS
+
+•  Pemeriksaan dilakukan oleh admin BPS Kab/Kota (Fitur akan dibuka sesuai jadwal evaluasi data 
+oleh BPS
+Kab/Kota)
+
+•  Pemeriksaan mencakup kelengkapan isian serta kesesuaian dan kewajaran isian.
+
+•  Data yang diperiksa adalah assignment yang sudah di-approve oleh PML
+
+•  Data yang sudah diperiksa dapat dilakukan approval (setuju) atau reject (tolak)
+
+•  Data yang di-approve oleh admin kab/kota dianggap sebagai data final
+
+•  Data yang di-reject selanjutnya akan dikembalikan lagi ke petugas di level bawahnya untuk 
+dilakukan
+perbaikan
+
+32
+
+
+LANGKAH PEMERIKSAAN DATA DI FASIH-SM
+
+Klik tombol BPS Login Single
+
+1           Sign-On
+
+33
+
+
+LANGKAH PEMERIKSAAN DATA DI FASIH-SM
+
+Isikan Username dan
+
+2    Password SSO BPS pada
+
+kotak yang tersedia
+
+34
+
+
+LANGKAH PEMERIKSAAN DATA DI FASIH-SM
+
+Pilih survei SAKERNAS NOV
+
+3       2026-PENDATAAN
+
+35
+
+
+LANGKAH PEMERIKSAAN DATA DI FASIH-SM (2)
+
+Pilih tab APPROVED BY PML apabila login sebagai
+
+4               admin kab/kota
+
+Klik pada sampel yang
+
+5       diinginkan
+
+36
+
+
+LANGKAH PEMERIKSAAN DATA DI FASIH-SM (3)
+
+6   Klik tombol Review untuk
+menampilkan e-form
+
+37
+
+
+LANGKAH PEMERIKSAAN DATA DI FASIH-SM (3)
+
+7   Periksa Seluruh Isian
+
+38
+
+
+LANGKAH PEMERIKSAAN DATA DI FASIH-SM (3)
+
+
+•  Jika pemeriksaan sudah selesai dan isian sudah
+sesuai/wajar, lakukan approval dengan menekan
+tombol Approve
+
+•  Namun apabila pemeriksaan sudah selesai dan
+
+isian dianggap tidak sesuai/wajar, lakukan
+pengembalian data dengan menekan tombol
+Reject
+
+Tombol Approve
+
+Tombol Reject
+
+39
+
+
+LANGKAH PERBAIKAN DATA DI FASIH-SM
+
+•  Perbaikan data pada FASIH-SM hanya dapat dilakukan oleh admin dengan akun SSO BPS
+
+•  Perbaikan dilakukan oleh admin BPS Kab/Kota
+
+•  Perbaikan data dapat dilakukan bersamaan dengan pemeriksaan data
+
+Klik tombol Edit untuk
+memperbaiki data
+
+40
+
+
+LANGKAH PERBAIKAN DATA DI FASIH-SM
+
+Rincian Pertanyaan menjadi
+terbuka untuk diubah isiannya
+
+Tombol Edit berubah
+menjadi Review
+
+
+LANGKAH PERBAIKAN DATA DI FASIH-SM (2)
+
+Klik tombol Submit jika perbaikan telah
+selesai dilakukan
+
+42
+
+
+5. PENGECEKAN
+
+ANOMALI
+
+DIREKTORAT SISTEM INFORMASI STATISTIK
+
+
+PENGECEKAN ANOMALI
+
+•  Pengecekan anomali selama masa pencacahan dapat dilakukan menggunakan
+SQL Lab. Apabila ditemukan anomali maka data harus direject untuk dicek
+kembali oleh PPL.
+
+•  Adapun tata cara pengecekan anomali dapat dilihat pada link berikut:
+
+https://s.bps.go.id/anomalisak0226
+
+44
+
+
+6. FASIH
+
+DASHBOARD
+
+DIREKTORAT SISTEM INFORMASI STATISTIK
+
+
+FASIH DASHBOARD
+
+
+Akses
+
+Rcq"iícmc⭲ť "⭲ť"k mc⭲gakscs
+daskboaíd
+
+Login
+
+ľaťa caía logi⭲, ak"⭲ logi⭲, da⭲
+wcwc⭲a⭲g scťclak logi⭲
+
+Navigasi
+
+Mc⭲", ťab, rilťcí, & r"llscícc⭲
+
+Konten
+
+Píogícs Pc⭲daťaa⭲, KQ⭲amic
+Wcigkťi⭲g
+
+46
+
+
+AKSES
+
+Siť"s Wcb Kaskboaíd Sakcí⭲as 2026 Icbí"aíi
+
+●   Kaskboaíd bcíada pada jaíi⭲ga⭲ VPN (Viíť"al Píi:aťc Ncťwoík) Bada⭲ P"sať Sťaťisťik
+
+●    Alamať Kaskboaíd bcíada pada : kťťps://rasik-daskboaíd.bps.go.id
+
+Pasťika⭲ bakwa pcía⭲gkať Qa⭲g aka⭲ dig"⭲aka⭲ s"dak ťcíko⭲cksi dc⭲ga⭲ VPN (Viíť"al Píi:aťc Ncťwoík) 
+BPS,
+agaí dapať mc⭲gakscs Kaskboaíd.
+
+U⭲ť"k mc⭲gakscs aplikasi Kaskboaíd, pc⭲gg"⭲a Qa⭲g diizi⭲ka⭲ "⭲ť"k logi⭲ ka⭲Qa pc⭲gg"⭲a Qa⭲g 
+mcmiliki
+
+ak"⭲ Si⭲glc Sig⭲-O⭲ (SSO) BPS.
+
+47
+
+
+
+Akses
+
+Rcq"iícmc⭲ť "⭲ť"k mc⭲gakscs
+daskboaíd
+
+Login
+
+ľaťa caía logi⭲, ak"⭲ logi⭲, da⭲
+wcwc⭲a⭲g scťclak logi⭲
+
+Navigasi
+
+Mc⭲", ťab, rilťcí, & r"llscícc⭲
+
+Konten
+
+Píogícs Pc⭲daťaa⭲, KQ⭲amic
+Wcigkťi⭲g
+
+48
+
+
+LOGIN
+
+Logi⭲ dilak"ka⭲ mc⭲gg"⭲aka⭲ SSO BPS
+
+●   SSO Pcgawai, "⭲ť"k pcgawai BPS
+
+●   SSO cksťcí⭲al, "⭲ť"k sclai⭲ pcgawai BPS
+
+Pc⭲gg"⭲a mcmilik jc⭲is logi⭲ SSO, kcm"dia⭲ klik ťombol
+“Go!”. Scla⭲j"ť⭲Qa, pc⭲gg"⭲a aka⭲ diaíakka⭲ mc⭲"j" roím
+logi⭲ SSO BPS.
+
+49
+
+
+
+Akses
+
+Rcq"iícmc⭲ť "⭲ť"k mc⭲gakscs
+daskboaíd
+
+Login
+
+ľaťa caía logi⭲, ak"⭲ logi⭲, da⭲
+wcwc⭲a⭲g scťclak logi⭲
+
+Navigasi
+
+Mc⭲", ťab, rilťcí, & r"llscícc⭲
+
+Konten
+
+Píogícs Pc⭲daťaa⭲, KQ⭲amic
+Wcigkťi⭲g
+
+50
+
+
+NAVIGASI (LANDING PAGE)
+
+Scťclak  bcíkasil  logi⭲,  Pc⭲gg"⭲a  aka⭲
+diaíakka⭲  pada  la⭲di⭲g  pagc  aplikasi
+daskboaíd.
+
+Pada  la⭲di⭲g  pagc,  ťcídapať  skoíťc"ť
+daskboaíd  Qa⭲g  dapať  diakscs  olck
+pc⭲gg"⭲a, scs"ai dc⭲ga⭲ kcwc⭲a⭲ga⭲⭲Qa.
+
+ľcíscdia  p"la  mc⭲"  Kaskboaíd,  "⭲ť"k
+mclikať  daskboaíd  Qa⭲g  dapať  diakscs,
+dalam bc⭲ť"k lisť.
+
+51
+
+
+NAVIGASI (LANDING PAGE)
+
+Pada Mc⭲" Kaskboaíd, diťampilka⭲ lisť
+daskboaíd  Qa⭲g  dapať  diakscs  olck
+pc⭲gg"⭲a. Pasťika⭲ ťcídapať daskboaíd
+Sakcí⭲as 2026 Icbí"aíi pada lisť ťcíscb"ť.
+
+52
+
+
+NAVIGASI (MENU PROFIL)
+
+Sclai⭲ iť" ťcídapať p"la mc⭲" scťťi⭲gs, Qa⭲g ťcídiíi aťas s"b mc⭲" :
+
+1.   Píoril : "⭲ť"k mclikať píoril pc⭲gg"⭲a
+
+2.  I⭲ro : U⭲ť"k mclikať i⭲roímasi ak"⭲ pc⭲gg"⭲a
+
+3.  Log o"ť
+
+Pada Halama⭲ Píoril -> Scc"íiťQ Acccss, Pasťika⭲ s"dak ťcídarťaí scbagai Rolcs Sakcí⭲as 2026, agaí 
+dapať
+
+mc⭲gakscs daskboaíd Sakcí⭲as 2026.
+
+53
+
+
+NAVIGASI (DASHBOARD)
+
+U⭲ť"k mas"k kc dalam daskboaíd Qa⭲g
+
+aka⭲ dilikať, ťcídapať d"a caía
+
+1.  Klik  skoíťc"ť  daskboaíd  pada
+la⭲di⭲g pagc
+
+2.   Klik  ⭲ama  daskboaíd  pada  lisť
+
+daskboaíd di mc⭲" “Kaskboaíds”
+
+Kcm"dia⭲,  pc⭲gg"⭲a  aka⭲  diaíakka⭲
+mc⭲"j" kalama⭲ daskboaíd Qa⭲g dipilik.
+
+54
+
+
+NAVIGASI (DASHBOARD)
+
+Pada daskboaíd ťcídapať ťab da⭲ rilťcí.
+
+ľab,  Bcír"⭲gsi  "⭲ť"k  mc⭲ampilka⭲
+i⭲roímasi ťcíťc⭲ť", Qa⭲g bcíisika⭲ sať"
+aťa" bcbcíapa ckaíť, bcíbc⭲ť"k paíťisi
+Qa⭲g mcm"ať i⭲roímasi bcíbcda dc⭲ga⭲
+ťab lai⭲ dalam sať" daskboaíd.
+
+Kalam  sať"  ťab,  dapať  p"la  dilak"ka⭲
+paíťisi i⭲roímasi mc⭲jadi bcbcíapa ťab.
+
+55
+
+
+NAVIGASI (DASHBOARD)
+
+Iilťcí,  bcír"⭲gsi  "⭲ť"k  mclak"ka⭲
+pc⭲Qaíi⭲ga⭲ i⭲roímasi Qa⭲g diťampilka⭲
+pada daskboaíd, scs"ai dc⭲ga⭲ ⭲ilai aťa"
+ía⭲gc ⭲ilai Qa⭲g diťc⭲ť"ka⭲ olck pc⭲gg"⭲a.
+
+Iilťcí  Qa⭲g  dipilik  pc⭲gg"⭲a,  aka⭲
+bcípc⭲gaí"k  pada  scm"a  ťab  da⭲
+i⭲roímasi  Qa⭲g  ada  pada  daskboaíd
+ťcíscb"ť.
+
+56
+
+
+NAVIGASI (DASHBOARD)
+
+Ckaíť Opťio⭲, bcíada pada scbclak ka⭲a⭲ aťas scb"ak
+ckaíť. Ckaíť Opťio⭲ bcíisi pilika⭲ acťio⭲ Qa⭲g dapať
+dilak"ka⭲ olck pc⭲gg"⭲a. Pilika⭲ Qa⭲g ťcíscdia Qaiť",
+
+Ioícc Rcrícsk : U⭲ť"k mc⭲gambil daťa pali⭲g "pdaťc daíi
+daťabasc (íc⭲cw cackc)
+
+E⭲ťcí I"llscícc⭲ : mas"k modc laQaí pc⭲"k
+Skaíc : Bcíbagi li⭲k daskboaíd
+
+Kow⭲load : mc⭲g"⭲d"k daťa Qa⭲g diťampilka⭲ pada
+daskboaíd dalam roímať imagc rilc.
+
+57
+
+
+NAVIGASI (DASHBOARD)
+
+
+Akses
+
+Rcq"iícmc⭲ť "⭲ť"k mc⭲gakscs
+daskboaíd
+
+Login
+
+ľaťa caía logi⭲, ak"⭲ logi⭲, da⭲
+wcwc⭲a⭲g scťclak logi⭲
+
+Navigasi
+
+Mc⭲", ťab, rilťcí, & r"llscícc⭲
+
+Konten
+
+Píogícs Pc⭲daťaa⭲, KQ⭲amic
+Wcigkťi⭲g
+
+58
+
+
+KONTEN (PROGRES PENDATAAN)
+
+Iiť"í mo⭲iťoíi⭲g píogícs pc⭲daťaa⭲ mc⭲ggambaíka⭲ ťi⭲gkať ícalisasi daíi pc⭲daťaa⭲ ícspo⭲dc⭲ daíi 
+kcscl"í"ka⭲ ťaígcť
+Qa⭲g ťclak diťcťapka⭲. Kiťampilka⭲ j"mlak ťaígcť da⭲ ícalisasi pc⭲daťaa⭲ bcscíťa pcísc⭲ťasc píogícs 
+baik sccaía ⭲asio⭲al
+ma"p"⭲ pío:i⭲si. Kiscdiaka⭲ j"ga píogícs pc⭲daťaa⭲ bcídasaíka⭲ wilaQak pío:i⭲si, kab"paťc⭲/koťa, 
+da⭲ SḺS Qa⭲g
+
+mc⭲ampilka⭲ ťaígcť sampcl, pcísc⭲ťasc ícalisasi, scíťa í"mak ťa⭲gga Qa⭲g bcíkasil dicacak           
+     59
+
+
+KONTEN (PROGRES PENDATAAN)
+
+Hasil gambaía⭲ k"⭲j"⭲ga⭲ PPḺ kcpada í"mak ťa⭲gga. Mc⭲"⭲j"kka⭲ í"mak ťa⭲gga Qa⭲g ťclak bcíkasil 
+"⭲ť"k dicacak.
+
+60
+
+
+KONTEN (DYNAMIC WEIGHTING)
+
+Iiť"í  daskboaíd  KQ⭲amic  Wcigkťi⭲g
+mc⭲ggambaíka⭲   i⭲dikaťoí   jc⭲is
+kcgiaťa⭲, Ḻapa⭲ga⭲ Pckcíjaa⭲ Uťama,
+da⭲  Sťať"s  pckcíjaa⭲  "ťama  Qa⭲g
+ťcígaggícgasi  bcídasaíka⭲  wilaQak
+pío:i⭲si da⭲ kab"paťc⭲.
+
+I⭲roímasi Qa⭲g diťampilka⭲ bcís"mbcí
+daíi daťa Qa⭲g ťclak di s"bmiť kc scí:cí
+da⭲ ťclak ťcíťimba⭲g, sccaía di⭲amis.
+Scki⭲gga  ⭲ilai⭲Qa  aka⭲  bcí"bak
+mc⭲Qcs"aika⭲ daťa Qa⭲g ťclak diťcíima
+di  scí:cí. Píoscs si⭲kío⭲isasi daťa
+dQ⭲amic  wcigkťi⭲g  aka⭲  dilak"ka⭲
+sccaía pcíiodik
+
+61
+
+
+
+INSTALASI
+
+
+Instal FASIH melalui Play Store
+atau s.bps.go.id/fasih
+
+Pengguna WAJIB instalasi
+melalui sumber di atas.
+
+DILARANG melakukan
+instalasi dari installer sumber
+lain, contohnya kiriman dari
+whatsapps untuk menghindari
+pencurian data di perangkat
+
+Jika sudah pernah instal
+dan menggunakan versi
+lama, akan muncul
+notifikasi update aplikasi
+di halaman Beranda
+
+63
+
+
+INSTALASI
+
+1                          3                      5
+
+6
+
+2                          4
+
+
+AKUN
+
+TESTING INNAS
+
+Akun Pelatihan Innas (seluruh provinsi)
+
+PPL  : akun SSO masing-masing peserta provinsi
+PML : pmlsakernas1@gmail.com (Password: Fasih123)
+
+Alokasi  sampel:
+https://s.bps.go.id/alokasisampelinnassak0226
+
+Nama survei: [INNAS] SAKERNAS FEB 2026 - PENDATAAN
+
+65
+
+
+AKUN
+
+TESTING INDA
+
+
+Akun Pelatihan Inda (seluruh provinsi)
+
+PPL    : akun SSO masing-masing peserta kab/kota
+
+PML     : Provinsi 11-13   🡪 training01@dummy.sobat.id
+Provinsi 14-21   🡪 training02@dummy.sobat.id
+Provinsi 31-34  🡪 training03@dummy.sobat.id
+Provinsi 35-53 🡪 training04@dummy.sobat.id
+Provinsi 61-65  🡪 training05@dummy.sobat.id
+Provinsi 71-76  🡪 training06@dummy.sobat.id
+Provinsi 81-97  🡪 training08@dummy.sobat.id
+Password: Training2024
+
+Alokasi sampel:  https://s.bps.go.id/alokasisampelindasak0226
+
+Nama survei: [INDA] SAKERNAS FEB 2026 - PENDATAAN
+
+•  Admin pusat sudah melakukan
+assign akun admin provinsi.
+
+•  Akun admin provinsi silakan
+assign sampel ke akun
+peserta kab/kota
+
+•  Akun peserta kab/kota silakan
+didaftarkan sebagai PPL
+
+66
+
+
+AKUN
+
+PELATIHAN PETUGAS
+
+
+PPL dan PML login menggunakan akun sobat
+masing-masing yang telah didaftarkan
+
+BPS RI mendaftarkan akun peserta provinsi
+sebagai admin provinsi ke survei pelatihan
+pendataan
+
+Admin provinsi mendaftarkan akun admin
+
+kab/kota ke survei pelatihan pendataan
+
+Admin kab/kota mengalokasikan sampel
+ke PPL dan PML
+
+Alokasi sampel:
+https://s.bps.go.id/alokasisampelpetuga
+ssak0226
+
+Nama Survei:
+
+[PETUGAS] SAKERNAS FEB 2026 -
+PENDATAAN
+
+Admin kab/kota mendaftarkan akun PPL dan
+
+PML ke survei pelatihan pendataan
+
+67
+
+
+IZIN AKSES KE FITUR PERANGKAT
+
+1                                              4
+
+3
+
+2                                              5
+
+68
+
+
+LOGIN
+
+5
+
+
+PENGATURAN
+
+Aktifkan fitur Location (wajib)
+
+Fitur Screen Rotation dalam
+posisi Potrait bukan Auto Rotate
+
+70
+
+
+FITUR PADA
+
+FASIH MOBILE
+
+71
+
+
+MENU BERANDA
+
+Menu Beranda menampilkan daftar survei yang ditugaskan dan sudah
+dialokasikan kepada petugas baik periode yang sudah berlalu atau sedang
+berjalan. Pada menu ini juga dilakukan entri data atau pemeriksaan.
+
+
+Tahapan sinkronisasi yang terdapat di menu beranda :
+
+Sinkronisasi dilakukan bertahap agar tidak memberatkan
+memori HP petugas dengan mengunduh data survey yang
+dibutuhkan.
+
+Sinkronisasi
+Survei
+
+Sinkronisasi
+Periode
+
+Sinkronisasi
+Daftar Wilayah
+
+Sinkronisasi
+Daftar Assignment
+
+
+SINKRONISASI SURVEI
+
+Terdapat di Halaman Daftar Survei
+
+Berfungsi untuk melakukan sinkronisasi daftar survei
+yang sudah dialokasikan ke akun pengguna
+
+
+Pengguna
+baru FASIH
+
+Pengguna
+lama FASIH
+
+Digunakan untuk mendapatkan alokasi survei baru
+tetapi sudah pernah instal fasih dan terdapat survei
+lain sebelumnya. (Tidak perlu melakukan install ulang
+aplikasi FASIH)
+
+
+Sinkronisasi
+Survei
+
+Sinkronisasi
+Periode
+
+Sinkronisasi
+Daftar Wilayah
+
+Sinkronisasi
+Daftar Assignment₇733
+
+
+SINKRONISASI SURVEI
+
+Tombol “SYNC SURVEI” :
+
+Petugas yang sudah terinstal FASIH, dan baru di assign ke
+survei                             SAKERNAS FEB 2026 – PENDATAAN dapat klik “sync
+survey” untuk memunculkan surveinya.
+
+
+Sinkronisasi
+Survei
+
+Sinkronisasi
+Periode
+
+Sinkronisasi
+Daftar Wilayah
+
+Sinkronisasi
+Daftar Assignment₇₄
+
+
+SINKRONISASI PERIODE
+
+Terdapat di Halaman Periode
+
+untuk melakukan sinkronisasi periode survei yang
+aktif pada survei terpilih
+
+melakukan update range waktu pada periode survei
+terpilih. Biasanya digunakan jika ada perpanjangan
+periode pelaksanaan survei dari jadwal awal yang
+sudah ditentukan
+
+
+Sinkronisasi
+Survei
+
+Sinkronisasi
+Periode
+
+Sinkronisasi
+Daftar Wilayah
+
+Sinkronisasi
+Daftar Assignment₇755
+
+
+SINKRONISASI PERIODE (1)
+
+Jika ada info perpanjangan
+waktu pendataan, maka
+petugas klik “SYNC PERIODE”
+
+
+Unduh template
+kuesioner SAKERNAS
+
+Unduh engine
+FASIH
+
+
+Sinkronisasi
+Survei
+
+Sinkronisasi
+Periode
+
+Sinkronisasi
+Daftar Wilayah
+
+Sinkronisasi
+Daftar Assignment₇₆
+
+
+SINKRONISASI PERIODE (2)
+
+
+Otomatis
+
+terdeteksi
+
+Di Halaman Periode ini juga
+terdapat :
+
+• sinkronisasi template kuesioner
+
+• sinkronisasi engine FASIH
+
+Secara otomatis terdeteksi
+jika terkoneksi internet
+atau
+
+dapat dilakukan trigger
+sendiri jika pop up
+sinkronisasi tidak muncul
+otomatis.
+
+Trigger
+oleh user
+
+
+Sinkronisasi
+Survei
+
+Sinkronisasi
+Periode
+
+Sinkronisasi
+Daftar Wilayah
+
+Sinkronisasi
+Daftar Assignment₇₇
+
+
+SINKRONISASI DAFTAR WILAYAH
+
+Terdapat di Halaman Daftar Wilayah
+
+untuk mendapatkan daftar wilayah terkecil dari survei
+tersebut yang menjadi tugas petugas tersebut. Pada
+SAKERNAS FEB 2026, wilayah terkecil adalah
+SUBSLS.
+
+
+Sinkronisasi
+Survei
+
+Sinkronisasi
+Periode
+
+Sinkronisasi
+Daftar Wilayah
+
+Sinkronisasi
+Daftar Assignment
+
+
+SINKRONISASI DAFTAR WILAYAH
+
+
+Sinkronisasi
+Survei
+
+Sinkronisasi
+Periode
+
+Sinkronisasi
+Daftar Wilayah
+
+Sinkronisasi
+Daftar Assignment
+
+
+SINKRONISASI ASSIGNMENT
+
+Terdapat di Halaman Daftar Wilayah
+
+SYNC PERUBAHAN ASSIGNMENT
+
+untuk melakukan sinkronisasi data dari
+assignment yang sudah ada
+
+SYNC SELURUH ASSIGNMENT
+
+untuk melakukan sinkronisasi data seluruh assignment baik yang
+
+sudah ada di perangkat pengguna maupun yang belum ada
+
+
+Sinkronisasi
+Survei
+
+Sinkronisasi
+Periode
+
+Sinkronisasi
+Daftar Wilayah
+
+Sinkronisasi
+Daftar Assignment₈₀
+
+
+SINKRONISASI ASSIGNMENT
+
+
+Sinkronisasi
+Survei
+
+Sinkronisasi
+Periode
+
+Sinkronisasi
+Daftar Wilayah
+
+Sinkronisasi
+Daftar Assignment
+
+
+MENU UPLOAD
+
+MENU UPLOAD
+
+Menampilkan status assignmeny yang
+disubmit
+
+Batal Upload
+
+untuk membatalkan proses kirim assignment
+yang masih pending, sehingga jika petugas
+ingin submit kembali, dilakukan melalui
+halaman e-form dari assignment tersebut
+
+Upload Ulang
+
+untuk mengulangi proses upload
+assignment ke server
+
+
+BANTUAN
+
+Pusat bantuan adalah
+sarana pelaporan
+permasalahan aplikasi
+langsung oleh petugas
+dengan membuat tiket
+fasih dan dijawab oleh
+admin fasih pusat
+
+83
+
+
+PENGATURAN
+
+84
+
+
+BACKUP-RESTORE (per assignment)
+
+
+Backup per assignment
+
+Restore per assignment
+
+Klik section berikutnya /
+sebelumnya untuk trigger
+
+simpan data                           Klik Restore    1              Pilih versi file    2
+
+85
+
+
+BACKUP-RESTORE (seluruh survei)
+
+Backup folder BPS
+
+Klik Backup Data  2
+
+Folder BPS
+berhasil dibackup
+
+
+Pilih Backup    1            Klik Backup   3
+
+Klik Save     2
+
+86
+
+
+BACKUP-RESTORE (seluruh survei)
+
+
+Restore folder BPS
+
+Jangan lupa,
+Ketika sudah merestore
+backup maka akun yang
+sedang login fasih harus
+sama dengan user yang
+memiliki backup tersebut.
+
+Klik Restore Data  1           Klik Iya      2               Pilih file backup        3
+
+87
+
+
+88
+

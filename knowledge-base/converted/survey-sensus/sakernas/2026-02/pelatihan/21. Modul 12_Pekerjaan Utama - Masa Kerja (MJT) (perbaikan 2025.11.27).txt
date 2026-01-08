@@ -1,0 +1,120 @@
+21
+
+MODUL 12 - PEKERJAAN UTAMA   –
+
+MASA KERJA (MJT)
+
+
+Nomor 12.1
+MJT_SYR
+
+PENJELASAN
+
+1.  Mengetahui kapan mulai berada di Pekerjaan Utama,
+
+2. Menghitung masa kerja (Job Tenure),
+
+3. Mengidentifikasi New Entrance (mulai bekerja di Setahun Terakhir dan Belum Pernah punya 
+pengalaman kerja).
+
+CATATAN
+
+1.  Di sektor pertanian tanaman pangan dan hortikultura dianggap tidak pindah/berhenti bekerja 
+meski pernah
+
+mengganti komoditas yang ditanamnya,
+
+2.  Untuk PNS, mulai bekerja dicatat saat menjadi CPNS,
+
+3.  Isikan bulan dan tahun kapan responden mulai bekerja. Untuk bulan dan tahun harus terisi 
+meskipun dengan
+perkiraan terbaik.
+
+2
+
+
+Nomor 12.2
+MJT_LAMA
+
+PENJELASAN
+
+•   Lamanya waktu yang diperlukan untuk mencari pekerjaan/mempersiapkan usaha 🡪 untuk mendapatkan 
+pekerjaan utama yang
+sekarang sedang dijalani
+
+•  Isiannya dinyatakan dalam bulan.
+
+
+CATATAN
+
+1.    Lamanya mencari pekerjaan boleh lebih dari 12 bulan. Jika lebih dari 1 tahun isikan lamanya 
+bekerja dalam
+bulan.
+
+2.  Jika responden mulai bekerja sebelum Februari 2025, maka pertanyaan ini tidak akan ditanyakan.
+
+1.  0-14 hari = o bulan
+
+2.  15-31 hari = 1 bulan
+
+3.  1,5 bulan = 2 bulan
+
+4.  1 tahun 3 bulan = 15 bulan
+
+
+CONTOH
+
+Budiono bekerja sebagai apoteker di RS. WARAS sejak Maret 2025.
+Untuk mendapatkan pekerjaan tersebut, Budiono melakukan proses
+pencarian informasi lowongan pekerjaan dan serangkaian usaha
+untuk melamar kerja (seperti memasukkan biodata/CV, mengikuti
+tes, wawancara dll) sejak bulan Januari 2024.
+
+□ Sehingga lamanya waktu mencari pekerjaan untuk Budiono
+
+adalah 14 bulan 🡪 Januari 2024 s/d Maret 2025        ³
+
+
+Nomor 12.3
+MJT_UPAH
+
+PENJELASAN
+
+1.  Upah/gaji bersih pertama adalah upah/gaji bulanan yang pertama kali
+diterima saat mulai bekerja pada pekerjaan utama saat ini 🡪 baik berupa
+uang maupun barang yang dibayarkan oleh perusahaan/kantor/majikan.
+
+2. Pertanyaan ini digunakan untuk melihat perkembangan upah buruh
+responden yang bekerja pada pekerjaan ini sejak Februari 2016
+
+4
+
+
+Nomor 12.3
+MJT_UPAH
+
+CONTOH
+
+1.  Bellia bekerja sebagai Fungsional Statistisi Pertama di Badan Pusat Statistik. Bellia menerima 
+SK CPNS
+pada Desember 2018, sedangkan SK PNS diterima pada Desember 2019.
+
+□ Dalam kasus ini, upah/gaji yang dicatat adalah upah/gaji bulanan yang diterima pada saat 
+masih
+CPNS.
+
+2.  Setelah lulus kuliah pada September 2016, Alesya bekerja part time sebagai pelayan cafe sambil
+mencari kerja. Alesya bekerja part time selama 4 jam sehari. Setelah tiga bulan bekerja part time, 
+pada
+Desember 2016 Alesya diterima bekerja di sebuah perusahaan konveksi dengan jam kerja 8 jam per
+hari. Hingga pada saat pendataan Alesya masih bekerja part time sebagai pelayan cafe setelah
+pulang bekerja dari perusahaan konveksi.
+
+□ Dalam kasus ini, maka upah/gaji yang dimaksud adalah upah/gaji bulanan pertama yang 
+diterima
+
+Alesya saat bekerja di perusahaan konveksi.                                         5
+
+
+6
+

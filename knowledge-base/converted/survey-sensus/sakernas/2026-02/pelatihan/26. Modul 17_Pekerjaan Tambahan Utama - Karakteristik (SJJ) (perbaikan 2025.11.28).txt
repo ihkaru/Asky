@@ -1,0 +1,457 @@
+26
+
+MODUL 17 - PEKERJAAN TAMBAHAN UTAMA    -
+KARAKTERISTIK (SJJ)
+
+
+PEKERJAAN TAMBAHAN UTAMA
+
+□  Modul  ini  ditanyakan  kepada  responden  yang
+bekerja.
+
+□   Modul ini bertujuan untuk mendapatkan informasi
+mengenai   pekerjaan   tambahan   utama   atau
+pekerjaan kedua yang dilakukan seseorang di luar
+pekerjaan utamanya.
+
+□   Pekerjaan tambahan utama atau pekerjaan kedua
+adalah pekerjaan lain di samping pekerjaan/usaha
+utama yang biasanya dilakukan untuk memperoleh
+atau    membantu    memperoleh    penghasilan
+tambahan  dan  dilakukan  minimal  1  jam  dalam
+
+seminggu.
+
+2
+
+
+
+PENJELASAN
+
+a.  Pertanyaan  nomor  17.1  s/d  17.11  bertujuan  untuk  menangkap
+karakteristik pekerjaan tambahan utama atau pekerjaan kedua yang
+dilakukan oleh responden, meliputi informasi mengenai lapangan
+pekerjaan, jenis/jabatan, status pekerjaan, jam kerja pada pekerjaan
+tambahan utama.
+
+b.  Penentuan pekerjaan utama dan pekerjaan tambahan utama dilihat
+berdasarkan waktu kerja terbanyak yang biasanya dihabiskan oleh
+responden untuk melakukan pekerjaan-pekerjaan tersebut.
+
+c.  Pekerjaan  tambahan utama merupakan  pekerjaan  yang biasanya
+memiliki waktu kerja terbanyak kedua setelah pekerjaan utama.
+
+d.  Jika biasanya memiliki beberapa pekerjaan tambahan dengan waktu
+kerja yang sama, maka penentuan pekerjaan tambahan utama
+dilakukan dengan melihat pendapatan tertinggi dari setiap pekerjaan
+
+tambahan.
+
+3
+
+
+CONTOH PEKERJAAN TAMBAHAN UTAMA
+
+
+Kasus 1
+
+Pak Rahmat memiliki usaha di bidang pertanian,
+
+Kasus 2
+
+Rosnani merupakan buruh pabrik yang bekerja di perusahaan
+
+
+yaitu berusaha sendiri menanam sayuran (cabai
+dan tomat) di lahan miliknya. Setiap hari, dari pukul
+
+07.00 hingga pukul 12.00 ia mengurus kebun
+sayurnya. Selain itu, pada sore hari ia juga bekerja
+sebagai buruh tani di kebun jeruk milik orang lain
+selama kira-kira dua jam per hari
+
+sepatu ‘Adidos’. Rosnani biasanya bekerja di pabrik setiap hari
+Senin, Rabu, Jumat, dan Sabtu selama 8 jam per harinya. Dalam
+seminggu terakhir, Rosnani hanya masuk di hari Senin karena harus
+mengurus  anaknya  yang  sakit  di  rumah.  Untuk  menambah
+penghasilan selagi menjaga anaknya yang sakit, seminggu yang lalu
+Rosnani juga menerima upah cuci gosok di rumah, dengan jam kerja
+selama 2 jam per hari selama 5 hari.
+
+
+1  Pekerjaan utama:
+Petani sayuran .
+
+2  Pekerjaan tambahan utama:
+
+Buruh tani
+
+1  Pekerjaan utama:
+
+Buruh pabrik
+
+2  Pekerjaan tambahan utama:
+Jasa cuci gosok
+
+4
+
+
+Nomor 17.1    Sekarang saya ingin memastikan kembali, apakah (NAMA) memilki pekerjaan atau
+
+kegiatan usaha tambahan lain yang dilakukan untuk menghasilkan uang?
+
+
+(SJB_TEXT)
+
+1. YA
+
+2. TIDAK
+
+Penjelasan
+
+✓  Pertanyaan  ini  untuk  memastikan  kembali  jawaban  responden  mengenai  apakah
+biasanya memiliki lebih dari satu pekerjaan/usaha pada pertanyaan sebelumnya di
+nomor 10.1 🡪 Hal ini untuk mengantisipasi apabila responden keliru dalam memberikan
+jawaban pada pertanyaan sebelumnya.
+
+✓  Misal sebelumnya responden mengaku hanya memilki satu pekerjaan/usaha, namun
+sepanjang wawancara kemudian didapatkan informasi bahwa responden sebenarnya
+memiliki lebih dari satu pekerjaan/usaha atau sebaliknya 🡪 Apabila isian berbeda
+dengan pertanyaan Nomor 10.1, maka jawaban pada pertanyaan sebelumnya tidak
+perlu diperbaiki.
+
+
+Nomor 10.1
+
+(MJJ_MULT)
+
+Apakah (NAMA) biasanya memiliki lebih dari satu pekerjaan/usaha?       ⁵
+
+1.  TIDAK, HANYA SATU PEKERJAAN/USAHA
+
+2.  YA, LEBIH DARI SATU PEKERJAAN/USAHA
+
+
+Nomor 17.2    Apa yang dikerjakan (NAMA) di tempat kerja pada pekerjaan/usaha tambahan
+
+
+(SJJ_OCCTLE)
+
+utama?
+
+……………………………………………………………………………………………………………………………………………………………………
+
+Penjelasan
+
+✓  Pertanyaan  ini  ditanyakan  jika  responden  sudah  dipastikan
+kembali bahwa memiliki pekerjaan atau kegiatan usaha tambahan
+selain dari pekerjaan utama.
+
+✓ Tujuan pertanyaan ini 🡪 mengidentifikasi lapangan dan jenis
+pekerjaan tambahan utama responden.
+
+✓  Identifikasi  lapangan  dan  jenis  pekerjaan  pada  pekerjaan
+tambahan utama = identifikasi lapangan dan jenis pekerjaan pada
+pekerjaan utama di pertanyaan nomor 10.2.
+
+
+Nomor 10.2
+
+(MJJ_OCCTLE)
+
+Apa yang dikerjakan (NAMA) di tempat kerja pada pekerjaan utama?      6
+
+
+Nomor 17.3    Apa komoditas utama yang diproduksi/dihasilkan/dijual/ dilayani dari kegiatan
+
+usaha/perusahaan/kantor tempat bekerja pada pekerjaan/usaha tambahan
+
+
+(SJJ_OCCMTD)
+
+utama (NAMA)?
+
+……………………………………………………………………………………………………………………………………………………………………
+
+Penjelasan
+
+✓  Pertanyaan  ini  untuk  menanyakan  output  yang  dihasilkan  dari
+pekerjaan/kegiatan usaha tambahan utama.
+
+✓  Informasi ini akan berguna bagi PML 🡪 mengidentifikasi lapangan
+pekerjaan tambahan utama responden sehingga harus diisi sejelas
+mungkin.
+
+✓ Tata cara pengisian pertanyaan ini = tata cara pengisian pada
+pertanyaan nomor 10.3.
+
+
+Nomor 10.3
+
+(MJJ_OCCMTD)
+
+Apa komoditas utama yang diproduksi/dihasilkan/ dijual/dilayani dari kegiatan
+
+7
+
+usaha/perusahaan/kantor tempat (NAMA) bekerja?
+
+7
+
+
+Nomor 17.4     Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA) bekerja
+
+
+(SJJ_BIDANG)
+
+pada pekerjaan/usaha tambahan utama?
+
+……………………………………………………………………………………………………………………………………………………………………
+
+Penjelasan
+
+✓  Isian  dari  pertanyaan  ini  🡪  untuk  mengidentifikasi  lapangan
+pekerjaan tambahan utama sehingga harus diisi sejelas mungkin.
+
+✓ Tata cara pengisian pertanyaan ini = tata cara pengisian pada
+
+pertanyaan nomor 10.4.
+
+
+Nomor 10.4
+
+(MJJ_BIDANG)
+
+Bergerak di bidang apakah usaha/perusahaan/kantor tempat (NAMA) bekerja8?
+
+8
+
+
+Apa status pekerjaan (NAMA) pada pekerjaan/usaha tambahan utama?
+
+1.   Pekerja (buruh/karyawan/pegawai/pekerja bebas)
+
+
+(SJJ_EMPREL)
+
+2. Berusaha
+
+3.  Membantu dalam usaha keluarga atau rumah tangga
+
+4.  Sebagai magang/praktik kerja dibayar
+
+5.  Membantu anggota keluarga yang bekerja untuk orang lain
+
+Penjelasan
+
+✓  Jika responden memiiliki pekerjaan tambahan 🡪 tanyakan apakah status
+pekerjaannya pada pekerjaan/usaha tambahan utama.
+
+✓   Status pekerjaan tambahan : jenis kedudukan seseorang dalam pekerjaan
+tambahannya yang utama.
+
+✓  Pilihan  jawaban  dan  konsep  status  pekerjaan  tambahan  utama  =
+pertanyaan nomor 10.5.
+
+
+Nomor 10.5
+
+(MJJ_EMPREL)
+
+Apakah status pekerjaan (NAMA) pada pekerjaan/usaha utama?
+
+1.  Pekerja (buruh/karyawan/pegawai/pekerja bebas)
+
+2. Berusaha
+
+9
+
+3. Membantu dalam usaha keluarga atau rumah tangga
+
+4. Sebagai magang/praktik kerja dibayar                                9
+
+5. Membantu anggota keluarga yang bekerja untuk orang lain
+
+
+
+Nomor 17.6
+
+(SJJ_KBLI)
+
+Penjelasan
+
+✓ Pertanyaan   nomor   17.6   untuk
+
+
+Kode KBLI (DIISI OLEH PML): _ _ _ _ _
+
+menentukan   kode   KBLI   dari
+pekerjaan/usaha  tambahan  utama
+responden dan diisikan oleh PML 🡪
+
+Penjelasan    terkait    pengisian
+
+
+Nomor 17.7
+
+(SJJ_KBJI)
+
+pertanyaan  ini  =  pertanyaan  nomor
+10.6
+
+✓ Pertanyaan  ini  untuk  menentukan
+
+
+Kode KBJI (DIISI OLEH PML): _ _ _ _ _
+
+kode  KBJI  dari  pekerjaan/usaha
+tambahan  utama  responden  dan
+diisikan  oleh  PML  🡪  Penjelasan
+terkait  pengisian  pertanyaan  ini  =
+pertanyaan nomor 10.7
+
+10
+
+
+Nomor 17.8    Apakah (NAMA) mempekerjakan buruh/karyawan/pegawai berbayar secara rutin
+
+pada usaha tambahan utama?
+
+
+(SJJ_HIRES)
+
+1.  YA
+
+2. TIDAK
+
+Penjelasan
+
+✓  Pertanyaan ini ditanyakan jika status pekerjaan responden pada
+pekerjaan tambahan utama adalah berusaha 🡪 Ditujukan untuk
+mengidentifikasi  apakah  mereka  yang  bekerja  dengan  status
+berusaha    pada    usaha    tambahan    utama    memiliki
+buruh/karyawan/pegawai yang dibayar.
+
+✓ Penjelasan pengisian = pertanyaan nomor 10.10.A.
+
+
+Nomor 10.10A
+
+(MJJ_HIRESA)
+
+Apakah (NAMA) mempekerjakan buruh/karyawan/ pegawai yang dibayar secara rutin?
+
+1.  YA                                                  11
+
+2.  TIDAK
+
+11
+
+
+Nomor 17.9
+
+(SJJ_PTT)
+
+Apakah mempekerjakan pekerja tidak tetap atau pekerja keluarga pada usaha
+
+tambahan utama?
+
+1.  Ya, dibantu pekerja tidak tetap yang dibayar saja
+
+2.  Ya, dibantu pekerja keluarga saja
+
+3.  Ya, dibantu pekerja tidak tetap yang dibayar dan pekerja keluarga
+
+4.  Tidak dibantu/berusaha sendiri
+
+
+Nomor 10.12
+
+(MJJ_PT)
+
+Penjelasan
+
+✓ Pertanyaan   ini   diajukan   jika   responden   tidak
+mempekerjakan   buruh/karyawan/pegawai   berbayar
+secara rutin.
+
+✓ Penjelasan pengisian = pertanyaan nomor 10.12.
+
+Apakah usaha ini mempekerjakan pekerja tidak tetap atau pekerja keluarga?
+
+1. Ya, dibantu pekerja tidak tetap yang dibayar saja
+
+2. Ya, dibantu pekerja keluarga saja
+
+3. Ya, dibantu pekerja tidak tetap yang dibayar dan pekerja keluarga           12
+
+4. Tidak dibantu/berusaha sendiri
+
+12
+
+
+Nomor 17.10 (WKT_T)
+
+UP
+DATE
+
+Catatan:
+
+•  Isikan jumlah jam kerja per hari di tempat yang
+
+disediakan.
+
+Penjelasan
+
+✓ Pertanyaan  ini  bertujuan  untuk  memperoleh
+informasi  jam  kerja  aktual  seminggu  yang  lalu
+(actually) pada pekerjaan tambahan utama.
+
+✓  Jumlah jam kerja pada pekerjaan tambahan utama
+adalah  lama  waktu  (dalam  jam)  yang  digunakan
+untuk bekerja pada pekerjaan tambahan utama.
+
+✓ Cara  penentuan  jumlah  jam  kerja  pekerjaan
+tambahan  utama  sama  dengan  cara  penentuan
+jumlah jam kerja pekerjaan utama pada pertanyaan
+nomor 10.20.
+
+•  Jika seminggu terakhir sedang tidak bekerja isikan 0                                    13
+
+(nol) di setiap tempat per hari.
+
+
+Nomor 17.11   Berapa jumlah jam biasanya (NAMA) bekerja selama seminggu di
+
+pekerjaan/usaha tambahan utama ini (setelah dikurangi waktu istirahat)?
+
+
+(WKT_SJJ)
+
+JAM PER MINGGU
+
+Penjelasan
+
+✓ Isikan jumlah jam kerja yang biasa dijalani oleh responden
+dalam seminggu pada pekerjaan/usaha tambahan utama.
+
+✓ Cara pengisian = pertanyaan nomor 10.21.
+
+
+Nomor 10.21
+
+(WKT_MJJ)
+
+Berapa jumlah jam biasanya (NAMA) bekerja selama seminggu di pekerjaan/usaha utama ini
+
+(setelah dikurangi waktu istirahat)?
+
+JAM PER MINGGU
+
+14
+
+14
+
+
+15
+

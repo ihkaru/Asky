@@ -1,0 +1,729 @@
+14
+
+MODUL 5
+KESULITAN FUNGSIONAL (DIS)
+
+
+Kesulitan FUNGSIONAL (5.1-5.8)
+
+Tujuan Pertanyaan
+
+Untuk mendapatkan data mengenai tenaga kerja penyandang disabilitas atau tenaga kerja yang
+mengalami gangguan fungsi/kesulitan dalam melakukan aktivitas normal sehari-hari.
+
+Konsep Definisi
+
+Undang-Undang Republik Indonesia Nomor 8 Tahun 2016 tentang Penyandang Disabilitas, yang
+dimaksud penyandang disabilitas adalah setiap orang yang mengalami keterbatasan fisik, intelektual,
+mental, dan/atau sensorik dalam jangka waktu lama yang dalam berinteraksi dengan lingkungan dapat
+mengalami hambatan dan kesulitan untuk berpartisipasi secara penuh dan efektif dengan warga negara
+lainnya berdasarkan kesamaan hak
+
+Gradasi/tingkat gangguan yang digunakan Sakernas
+
+1.  Tidak mengalami kesulitan
+
+2. Sedikit kesulitan/gangguan/keterbatasan
+
+3. Banyak mengalami kesulitan/gangguan/keterbatasan
+
+4. Sama sekali tidak dapat beraktivitas
+
+2
+
+
+Nomor 5.1 DIF_SIGHT
+
+□ Melihat adalah apabila seseorang menggunakan mata mereka untuk melihat dan
+
+mengamati apa yang terjadi di sekitar mereka.
+
+□ Gangguan Penglihatan (Tuna Netra) adalah terganggunya fungsi mata atau tidak
+memiliki bola mata baik disebabkan oleh bawaan lahir, penyakit, kecelakaan, atau
+lanjut usia. Secara umum terbagi dua yaitu Tuna Netra Total dan Low Vision.
+
+
+Tuna netra total: seseorang dikatakan tuna netra total
+jika dalam aktivitas sehari-hari menggunakan
+kemampuan perabaan dan pendengaran sebagai media
+utama. Termasuk dalam kategori tuna netra total jika
+mereka juga masih mempunyai persepsi cahaya (hanya
+sampai taraf membedakan terang/gelap saja) dan juga
+memiliki persepsi bentuk
+
+Low vision/kurang awas: seseorang yang memiliki sisa
+penglihatan, tapi tidak mampu menggunakan
+penglihatannya untuk membaca tulisan biasa berukuran
+12 poin dalam keadaan cahaya yang cukup dan jarang
+yang normal meskipun dibantu dengan kacamata.
+
+Ciri-cirinya: Menulis dan membaca dalam jarak dekat,
+hanya dapat membaca huruf dengan ukuran besar,
+memicingkan mata/mengerutkan dahi ketika melihat di
+bawah cahaya yang terang.
+
+3
+
+
+
+Nomor 5.1 DIF_SIGHT (lanjutan)
+
+Apakah (NAMA) mengalami kesulitan melihat meskipun memakai kacamata?
+
+1.  Tidak mengalami kesulitan/gangguan:
+
+Responden dapat melihat dengan jelas, termasuk pengidap rabun jauh/dekat yang
+dapat melihat dengan jelas jika menggunakan kacamata/lensa kontak serta orang
+yang mengalami buta warna.
+
+2.  Ya, sedikit kesulitan:
+
+Dalam jarak minimal 30 cm dan dengan penerangan yang cukup responden dapat
+melihat objek meskipun terlihat samar/berbayang. Termasuk mereka yang dapat
+melihat jika menggunakan alat bantu khusus (lup), rabun senja (tidak dapat melihat
+pada waktu senja/menjelang malam), dan buta mata sebelah.
+
+3.  Ya, banyak kesulitan:
+
+Dalam jarak minimal 30 cm dan dengan penerangan yang cukup responden hanya
+dapat melihat warna dominan dan tidak dapat mendefinisikan suatu benda, termasuk
+juga responden yang hanya dapat melihat objek seperti bayangan.
+
+4.  Ya, sama sekali tidak bisa melihat:
+
+Responden tidak dapat melihat objek sama sekali, hanya dapat membedakan terang
+dan gelap, dan tidak bisa melihat warna dominan dan bentuk.
+
+TANYAKAN JIKA DEM_AGE>=5
+
+DIF_SIGHT
+
+Nomor 5.1: Apakah (NAMA) mengalami
+kesulitan  melihat  meskipun  memakai
+kacamata?
+
+1. Tidak mengalami kesulitan/gangguan
+
+2. Ya, sedikit kesulitan
+
+3. Ya, banyak kesulitan
+
+4. Ya, sama sekali tidak bisa melihat
+
+4
+
+
+Nomor 5.1 DIF_SIGHT (lanjutan)
+
+PENJELASAN:
+
+1.    ART dikategorikan mengalami disabilitas penglihatan jika mengalami kesulitan penglihatan, baik
+dengan memakai kacamata/lensa kontak ataupun tidak.
+
+2.  ART tidak dikategorikan sebagai penyandang disabilitas penglihatan jika dengan menggunakan
+kacamata plus/minus (kacamata biasa) sudah mampu untuk melihat/membaca secara jelas.
+
+3.  ART dengan gangguan buta warna, tidak dikategorikan sebagai penyandang disabilitas penglihatan.
+
+CONTOH KASUS:
+
+Pak Bina dan Ibu Warti adalah pasangan suami istri, keduanya mengalami kesulitan penglihatan. Mereka
+memiliki kacamata yang biasa digunakan bergantian. Jika menggunakan kacamata, mereka dapat
+melihat dengan jelas objek yang dilihatnya. Penggunaan kacamata lebih sering digunakan oleh Pak 
+Bina,
+sehingga Pak Bina dikategorikan tidak mengalami kesulitan/gangguan (kode 1), sementara Bu Warti
+
+mengalami sedikit kesulitan (kode 2).
+
+5
+
+
+Nomor 5.2 DIF_HEAR
+
+□ Mendengar adalah apabila seseorang mampu
+menggunakan telinga dan kapasitas pendengaran
+mereka untuk mengetahui apa saja yang dikatakan
+kepada mereka atau suara dari aktivitas di sekitar
+mereka, termasuk tanda bahaya.
+
+□ Gangguan Pendengaran adalah terganggunya
+fungsi organ pendengaran baik disebabkan oleh
+bawaan lahir, penyakit, kecelakaan, atau lanjut usia.
+Gangguan pendengaran ini ada yang tidak dapat
+diatasi, ada pula yang dapat diatasi dengan alat
+bantu dengar, tindakan operasi, atau upaya lainnya.
+
+6
+
+
+
+Nomor 5.2 DIF_HEAR
+
+(lanjutan)
+
+TANYAKAN JIKA DEM_AGE>=5
+
+
+Apakah (NAMA) mengalami kesulitan mendengar meskipun menggunakan alat
+bantu dengar?
+
+1.  Tidak mengalami kesulitan/gangguan:
+
+Responden dapat mendengar dengan jelas, termasuk menggunakan alat bantu dengar
+dan dapat membedakan siapa yang sedang berbicara. Responden tahu mana suara dari
+sekitar dan mana suara lawan bicaranya.
+
+2.  Ya, sedikit kesulitan:
+
+Jika responden tidak dapat mendengar bunyi yang lembut atau sedang, namun masih
+bisa mendengar suara yang keras meskipun tanpa diteriakkan di telinga. Termasuk juga
+orang yang salah satu telinganya (misal: telinga kiri) baik/normal tetapi telinga lainnya
+(misal: telinga kanan) mengalami gangguan (tidak ada respon meskipun sudah diteriakkan
+di telinga)
+
+3.  Ya, banyak kesulitan:
+
+Jika responden masih dapat menangkap bunyi tetapi tidak dapat menangkap isi
+pembicaraan. Berbicara dengan responden harus dengan berteriak meski berada di dekat
+responden. Termasuk juga ketika dipanggil dari belakang, responden tidak mendengar
+panggilan tetapi hanya mendengar bahwa ada suara di sekitarnya.
+
+4.  Ya, sama sekali tidak bisa mendengar:
+
+Meskipun menggunakan alat bantu dengar, responden masih tidak dapat mendengar
+sama sekali
+
+DIF_HEAR
+
+Nomor 5.2: Apakah (NAMA) mengalami
+kesulitan   mendengar   meskipun
+menggunakan alat bantu dengar?
+
+1. Tidak mengalami kesulitan/gangguan
+
+2. Ya, sedikit kesulitan
+
+3. Ya, banyak kesulitan
+
+4. Ya, sama sekali tidak bisa mendengar
+
+7
+
+
+Nomor 5.3 DIF_MOBI
+
+□ Mobilitas adalah kemampuan individu untuk berpindah/bergerak secara
+bebas, mudah, dan teratur untuk memenuhi kebutuhan aktivitas sehari-
+hari.
+
+□ Contoh dari mobilitas adalah berjalan/naik tangga atau mengambil/
+menggenggam/memungut sesuatu.
+
+□ Yang dimaksud dengan mengalami gangguan mobilitas adalah apabila
+ART mengalami kesulitan/gangguan dalam berjalan/naik tangga
+dengan/tanpa memakai alat bantu ataupun dengan/tanpa bantuan
+orang lain.
+
+□ Gangguan mobilitas bisa disebabkan oleh bawaan lahir, penyakit,
+kecelakaan, lanjut usia, dan lain-lain.
+
+8
+
+
+Nomor 5.3 DIF_MOBI(lanjutan)
+
+
+Apakah (NAMA) mengalami kesulitan berjalan atau menaiki tangga?
+
+1.  Tidak mengalami kesulitan/gangguan:
+
+Jika responden tidak mengalami kesulitan berjalan/naik tangga.
+
+2. Ya, sedikit kesulitan:
+
+Jika responden masih bisa berjalan/naik tangga tanpa
+memakai/membutuhkan alat bantu meskipun mengalami kesulitan.
+
+3. Ya, banyak kesulitan:
+
+Jika responden hanya bisa berjalan/naik tangga menggunakan alat bantu
+dan/atau bantuan orang lain, contohnya orang yang masih bisa dipapah
+untuk berjalan/naik tangga atau menggunakan kursi roda tetapi harus
+didorong orang lain, bisa mengendarai/menggerakkan kursi roda sendiri,
+memakai alat bantu jalan (misal penyangga/kruk/tongkat) sendiri dan
+dituntun orang lain.
+
+4.  Ya, sama sekali tidak bisa berjalan/naik tangga:
+
+Jika responden sama sekali tidak bisa berjalan/naik tangga kecuali ada
+orang lain yang membantu, contohnya orang yang hanya bisa terbaring
+ditempat tidur
+
+TANYAKAN JIKA DEM_AGE>=5
+
+DIF_MOBI
+
+Nomor 5.3: Apakah (NAMA) mengalami
+kesulitan berjalan atau menaiki tangga?
+
+1. Tidak mengalami kesulitan/gangguan
+
+2. Ya, sedikit kesulitan
+
+3. Ya, banyak kesulitan
+
+4. Ya, sama sekali tidak bisa berjalan/naik
+tangga
+
+9
+
+
+
+Nomor 5.4 DIF_HAND
+
+Apakah (NAMA) mengalami kesulitan/gangguan menggunakan/menggerakkan
+
+tangan/jari?
+
+1.  Tidak mengalami kesulitan/gangguan:
+
+Jika responden tidak mengalami kesulitan dalam mengambil/menggenggam/
+memungut sesuatu baik dengan satu ataupun kedua.
+
+2. Ya, sedikit kesulitan:
+
+Jika responden mengalami sedikit kesulitan dalam mengambil/menggenggam/
+memungut sesuatu baik dengan satu ataupun kedua tangan. Kedua tangan bisa
+digunakan namun tidak maksimal, misalnya tidak ada jari manis dan jari kelingking.
+
+3. Ya, banyak kesulitan:
+
+Jika responden mengalami banyak kesulitan dalam
+mengambil/menggenggam/memungut sesuatu dengan salah satu tangan. Misalnya
+hanya           mempunyai satu tangan, atau tidak mempunyai ibu jari di kedua tangan.
+
+4.  Ya, sama sekali tidak bisa menggunakan/menggerakkan tangan/jari:
+
+Jika kedua tangan responden sama sekali tidak dapat digunakan untuk
+mengambil/menggenggam/memungut sesuatu. Misalnya tidak mempunyai kedua
+belah tangan.
+
+TANYAKAN JIKA DEM_AGE>=5
+
+DIF_HAND
+
+Nomor 5.4: Apakah (NAMA)
+mengalami kesulitan/gangguan
+menggunakan/ menggerakkan
+tangan/jari?
+
+1. Tidak mengalami
+kesulitan/gangguan
+
+2. Ya, sedikit kesulitan
+
+3. Ya, banyak kesulitan
+
+4. Ya, sama sekali tidak bisa
+menggunakan/menggerakkan
+tangan/jari
+
+10
+
+
+Nomor 5.5 DIF_CONC
+
+TANYAKAN JIKA DEM_AGE>=5
+
+DIF_CONC
+
+Nomor 5.5: Apakah (NAMA) mengalami kesulitan mengingat atau berkonsentrasi?
+
+1. Tidak mengalami kesulitan/gangguan
+
+2. Ya, sedikit kesulitan
+
+3. Ya, banyak kesulitan
+
+4. Ya, sama sekali tidak bisa mengingat/berkonsentrasi
+
+□ Mengingat adalah kemampuan seseorang untuk memanggil kembali ingatannya
+tentang sesuatu yang dialaminya di masa lalu. Pada anak-anak, pendekatan
+mengingat bisa ditujukan pada kemampuannya mengingat pelajaran di sekolah.
+Konsentrasi adalah kemampuan seseorang untuk tetap fokus pada satu tugas hingga
+tugas tersebut selesai tanpa terganggu dengan hal-hal lain.
+
+□ Gangguan mengingat adalah situasi seseorang yang mengalami masalah dalam
+mengingat kembali hal-hal yang telah terjadi baik masa lalu maupun yang baru saja
+terjadi.
+
+□ Gangguan konsentrasi adalah situasi dimana seseorang mengalami masalah dalam
+mencurahkan perhatian untuk menyelesaikan beban tugasnya akibat kemampuan
+mentalnya terganggu.
+
+□  Gangguan mengingat/konsentrasi adalah jenis disabilitas yang sering kali tidak terlihat
+secara 
+kasatmata atau disembunyikan oleh anggota rumah tangganya yang lain.
+
+11
+
+
+
+Nomor 5.5 DIF_CONC
+
+(lanjutan)
+
+Apakah (NAMA) mengalami kesulitan mengingat atau berkonsentrasi?
+
+Tingkat kesulitan mengingat atau berkonsentrasi:
+
+
+Kode
+
+Tingkat Kesulitan
+
+Mengingat
+
+Konsentrasi
+
+
+(1)
+
+1
+
+(2)
+
+Tidak mengalami
+kesulitan/gangguan
+
+(3)
+
+Responden dapat mengingat semua hal
+penting.
+
+(4)
+
+Responden dapat berkonsentrasi dengan
+baik.
+
+
+2   Ya, sedikit kesulitan
+
+Tidak dapat mengingat memori jangka
+
+panjang.
+
+Tidak dapat berkonsentrasi pada
+penyelesaian pekerjaan tertentu dan
+berpindah pada pekerjaan lainnya.
+
+
+3   Ya, banyak kesulitan
+
+Tidak bisa mengingat memori jangka
+panjang dan pendek. Contoh: amnesia,
+lupa nama dan umur sendiri.
+
+Seringkali tidak bisa fokus pada hal
+tertentu seperti membaca, menghitung
+angka dan mempelajari sesuatu.
+
+
+4    Ya, sama sekali tidak bisa
+mengingat/berkonsentrasi
+
+Tidak bisa mengingat memori jangka
+pendek (misal kejadian beberapa jam
+yang lalu).
+
+Selalu tidak bisa fokus/ tidak dapat
+berkonsentrasi.
+
+12
+
+
+Nomor 5.6 DIF_CARE
+
+TANYAKAN JIKA DEM_AGE>=5
+
+DIF_CARE
+
+Nomor 5.6: Apakah (NAMA) mengalami kesulitan dalam perawatan diri seperti
+
+membersihkan badan atau berpakaian?
+
+1. Tidak mengalami kesulitan/gangguan
+
+2. Ya, sedikit kesulitan
+
+3. Ya, banyak kesulitan
+
+4. Ya, sama sekali tidak bisa merawat diri
+
+□ Mengurus diri sendiri adalah kemampuan seseorang untuk merawat
+kesehatan diri dimulai mandi, makan, berpakaian, buang air besar
+(BAB), buang air kecil (BAK) tanpa bantuan orang lain.
+
+□ Kesulitan mengurus diri sendiri dapat disebabkan karena adanya
+gangguan/keterbatasan fungsi fisik, intelektual, mental, dan/atau
+sensorik atau sebagai penyandang disabilitas.
+
+□ Akan tetapi, tidak semua penyandang disabilitas mengalami
+kesulitan/gangguan mengurus diri sendiri. Masih banyak penyandang
+disabilitas    yang dapat mengurus dirinya sendiri secara mandiri.
+
+13
+
+
+
+Nomor 5.6 DIF_CARE
+
+(lanjutan)
+
+Apakah (NAMA) mengalami kesulitan dalam perawatan diri seperti membersihkan
+
+badan atau berpakaian?
+
+1.  Tidak mengalami kesulitan/gangguan:
+
+Jika responden dapat melakukan aktivitas sehari-hari secara mandiri.
+
+2. Ya, sedikit kesulitan:
+
+Jika responden kadang-kadang dibantu oleh pendamping.
+
+3. Ya, banyak kesulitan:
+
+Jika responden selalu dibantu oleh pendamping akan tetapi responden bisa
+bergerak dari satu tempat ketempat lainnya. Misalnya, untuk ke kamar mandi
+responden perlu dibantu oleh pendampingnya dan tidak dapat
+membersihkan diri sendiri.
+
+4.  Ya, sama sekali tidak bisa merawat diri:
+
+Jika responden hanya bisa berbaring di tempat tidur dan segala sesuatunya
+perlu dibantu oleh orang lain.
+
+14
+
+
+Nomor 5.6 DIF_CARE (lanjutan)
+
+1.   Petugas  tidak  boleh  menyimpulkan  kesulitan  mengurus  diri  sendiri
+berdasarkan  kondisi  disabilitas  responden,  melainkan  tetap  harus
+mengajukan pertanyaan.
+
+2.  Petugas harus berhati-hati dalam menentukan kesulitan mengurus diri
+sendiri  pada  responden  yang  masih  kecil  (misalnya  anak-anak).
+Responden yang masih kecil biasanya masih membutuhkan orang tua
+atau orang lain dalam mengurus dirinya sendiri. Jika secara secara fisik
+tidak ada kelainan dan semua fungsi organ berkembang dengan baik,
+maka tidak dimasukkan mengalami kesulitan dalam mengurus diri sendiri.
+
+15
+
+
+Nomor 5.7 DIF_COMM
+
+□ Komunikasi adalah interaksi yang berupa percakapan yang dapat
+
+dipahami oleh orang lain dan memahami percakapan orang lain.
+
+□ Gangguan komunikasi adalah situasi di mana seseorang mengalami
+gangguan atau kesulitan dalam memahami perkataan orang lain dan
+juga sebaliknya perkataannya sulit dipahami orang lain.
+
+□ Termasuk gangguan komunikasi adalah yang diakibatkan oleh
+gangguan berbicara dan/atau mendengar, tuna wicara,
+sengau/gagap/pelo, tuna rungu, gangguan jiwa/mental, gangguan
+koordinasi   sensorik dan motorik (cerebral palsy), gangguan intelektual
+(tuna grahita/down syndrome/retardasi mental), gangguan
+
+emosi/perilaku (autis), atau gangguan lainnya yang menyebabkan
+kesulitan dalam memahami atau dipahami perkataannya.
+
+16
+
+
+
+Nomor 5.7 DIF_COMM (lanjutan)
+
+Apakah (NAMA) mengalami kesulitan berkomunikasi, seperti sulit memahami atau dipahami oleh
+
+orang lain meskipun menggunakan bahasa yang biasa (NAMA) gunakan?
+
+1.  Tidak mengalami kesulitan/gangguan:
+
+Jika responden dapat mengeluarkan suara dalam bentuk kata bermakna yang dapat
+
+dipahami lawan bicara, misalnya anak memanggil ibunya “Mama”.
+
+2.  Ya, sedikit kesulitan:
+
+Jika responden tidak dapat langsung menangkap makna dari perkataan lawan bicara,
+perlu sedikit upaya untuk memahami lawan bicara, atau dapat mengeluarkan suara
+berupa kata bermakna namun tidak terucap dengan jelas dan masih mudah dipahami.
+Contoh: gagap ringan, bibir sumbing, strok ringan.
+
+3.  Ya, banyak kesulitan:
+
+Jika responden tidak dapat mendengar dengan jelas dan sulit memahami suara lawan
+bicara meskipun sudah dikatakan dengan suara yang keras (misalnya penderita tuna
+rungu) atau mengeluarkan suara berupa kata bermakna namun tidak terucap dengan
+jelas dan sangat sulit dipahami oleh lawan bicara walaupun dengan upaya yang keras.
+Termasuk orang yang mengeluarkan suara bermakna tapi tidak ada lawan bicara yang
+mengerti.
+
+4.  Ya, sama sekali tidak bisa berkomunikasi:
+
+Jika responden tidak dapat memahami perkataan orang lain atau perkataannya sulit
+dipahami orang lain atau bahkan tidak dapat berkomunikasi sama sekali.
+
+TANYAKAN JIKA DEM_AGE>=5
+
+DIF_COMM
+
+Nomor 5.7: Apakah (NAMA) mengalami
+kesulitan berkomunikasi, seperti sulit
+memahami atau dipahami oleh orang
+lain meskipun menggunakan bahasa
+yang biasa (NAMA) gunakan?
+
+1. Tidak mengalami kesulitan/gangguan
+
+2. Ya, sedikit kesulitan
+
+3. Ya, banyak kesulitan
+
+4. Ya, sama sekali tidak bisa
+berkomunikasi
+
+17
+
+
+Nomor 5.8 DIF_EMOSI
+
+
+□ Perilaku adalah semua kegiatan atau aktivitas manusia, baik
+yang diamati langsung, maupun yang tidak dapat diamati
+oleh pihak luar.
+
+□ Emosi adalah reaksi terhadap rangsangan dari luar dan
+dalam diri individu. Sebagai contoh emosi gembira
+mendorong perubahan suasana hati seseorang, sehingga
+secara fisiologi terlihat tertawa, sedangkan emosi sedih
+mendorong seseorang berperilaku menangis.
+
+□ Gangguan perilaku dan/atau emosional adalah kesulitan atau
+ketidakmampuan seseorang dalam mengontrol perilaku
+dan/atau emosi yang merugikan diri sendiri dan orang lain.
+Contohnya: menyakiti diri sendiri dan mengganggu orang lain.
+
+□  Gangguan perilaku dan/atau emosional juga merupakan jenis
+disabilitas yang tidak terlihat secara kasatmata karena
+seringkali disembunyikan oleh lingkungannya.
+
+TANYAKAN JIKA DEM_AGE>=5
+
+DIF_EMOSI
+
+Nomor 5.8: Apakah (NAMA) mengalami
+gangguan perilaku/emosional?
+
+1. Tidak mengalami kesulitan/gangguan
+
+2. Ya, sedikit kesulitan
+
+3. Ya, banyak kesulitan
+
+4. Ya, sama sekali tidak bisa
+mengendalikan perilaku/emosional
+
+18
+
+
+Nomor 5.8 DIF_EMOSI (lanjutan)
+
+Apakah (NAMA) mengalami gangguan perilaku/emosional?
+
+1.  Tidak mengalami kesulitan/gangguan:
+
+Jika responden dalam kehidupan sehari-hari memiliki tingkat emosi atau berperilaku normal, dapat
+
+mengontrol diri.
+
+2. Ya, sedikit kesulitan:
+
+Jika responden kadang-kadang mengalami gangguan dalam mengendalikan perilaku maupun emosinya.
+Responden lebih sering bisa diajak berinteraksi.
+
+3. Ya, banyak kesulitan:
+
+Jika responden seringkali mengalami gangguan dalam mengendalikan perilaku maupun emosinya
+sehingga responden seringkali tidak dapat diajak berinteraksi. Contoh: responden sering merasa 
+khawatir,
+sedih, atau gelisah, menendang, menggigit, memukul, atau menyakiti orang lain tanpa alasan yang 
+jelas.
+
+4. Ya, sama sekali tidak bisa mengendalikan perilaku/emosional:
+
+Jika responden selalu mengalami gangguan dalam mengendalikan perilaku maupun emosinya sehingga
+responden sama sekali tidak dapat diajak berinteraksi. Contoh: responden selalu merasa khawatir, 
+sedih,
+atau gelisah, menendang, menggigit, memukul, atau menyakiti orang lain tanpa alasan yang jelas 
+(depresi
+berat).
+
+19
+
+
+
+Nomor 5.8 DIF_EMOSI
+
+(lanjutan)
+
+Jenis kesulitan dalam mengendalikan perilaku dan/atau emosi:
+
+□ Hiperaktif yaitu gangguan tingkah laku yang tidak biasa yang sangat aktif
+(berlebihan) dibandingkan dengan orang lain/anak lain di sekitarnya. Gejala utama
+biasanya ditandai dengan ketidakmampuan memusatkan perhatian.
+
+□ Depresi yaitu suatu perasaan sedih/tertekan yang berlebihan yang berakibat pada
+
+kesulitan berinteraksi pada orang lain.
+
+□ Gangguan jiwa (psikologis/skizofrenia/halusinasi), yaitu gejala-gejala yang bagi
+sebagian orang dipandang aneh bahkan menakutkan, mulai dari berhalusinasi,
+marah-marah, hingga berbicara sendiri. Pembawaannya pun lebih agresif karena
+lebih curiga kepada orang-orang di sekitarnya. Contoh: Marah-marah atau
+menyakiti orang lain atau dirinya sendiri tanpa alasan; Bipolar (nonpsikotik)
+merupakan gangguan emosi naik turun yang ekstrem yang terjadi terus menerus
+dan kadang membayakan diri sendiri.
+
+20
+
+
+
+Nomor 5.8 DIF_EMOSI
+
+(lanjutan)
+
+Jenis kesulitan dalam mengendalikan perilaku dan/atau emosi:
+
+□ Autis, yaitu gangguan perkembangan berkomunikasi, berinteraksi sosial
+dan hidup/fokus (mengasingkan diri sendiri) dalam dunianya sendiri.
+Untuk usia anak-anak, gangguan perkembangan saraf yang kompleks
+dan ditandai dengan kesulitan dalam interaksi sosial, komunikasi dan
+perilaku terbatas, berulang-ulang dan karakter stereotipe. Gejala autis
+dapat muncul pada 3 tahun pertama sejak kelahiran sang anak. Gejala
+autis dapat dideteksi mulai dari sejak anak lahir hingga menjelang usia 3
+tahun.
+
+□ Lainnya, jika responden mengalami gangguan perilaku dan atau emosi
+selain yang disebutkan di atas.
+
+21
+
+
+22
+

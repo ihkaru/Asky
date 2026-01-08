@@ -1,0 +1,419 @@
+28
+
+MODUL 19 - JAM KERJA SELURUH PEKERJAAN
+DAN SITUASI PEKERJAAN (WKI)
+
+
+PENGENALAN MODUL WKI
+
+
+Mencatat waktu kerja pada
+seluruh pekerjaan.
+
+Mencakup jam kerja biasa per
+minggu dan jam kerja aktual
+pada seminggu terakhir
+
+Menangkap setengah
+pengangguran dan pencarian
+kerja   pada penduduk bekerja
+
+Mengidentifikasi orang-orang
+yang ingin mengubah situasi
+pekerjaan mereka dan alasan
+utamanya
+
+Mengacu pada standar waktu
+kerja (ICLS-18) dan tenaga kerja
+yang kurang termanfaatkan
+(ICLS-19)
+
+Mengidentifikasi situasi
+ketenagakerjaan yang tidak
+memadai
+
+Ditanyakan kepada semua orang
+
+yang bekerja
+
+2
+
+
+
+Nomor 19.1 (WKT_S)
+
+Jumlah jam kerja yang dicatat dalam pertanyaan ini adalah jam kerja dari
+seluruh pekerjaan, yaitu pekerjaan utama ditambah dengan seluruh
+pekerjaan tambahan.
+
+Cara pengisian pertanyaan ini sama dengan cara pengisian pertanyaan
+nomor R.10.20. Isikan jumlah jam kerja dari seluruh pekerjaan selama
+seminggu terakhir disesuaikan dengan hari pencacahan.
+
+TANYAKAN JAM KERJA PER HARI PADA 7 HARI TERAKHIR
+
+Dalam seminggu terakhir,
+berapa jumlah jam (NAMA)
+bekerja pada seluruh
+pekerjaan/usaha SELAMA
+SEMINGGU (setelah
+dikurangi  waktu istirahat)?
+
+Catatan:
+
+−  Isikan jumlah jam kerja per hari di
+tempat yang disediakan.
+
+−  Jika seminggu terakhir sedang tidak
+
+
+WKT_SEN_S
+WKT_SEL_S
+WKT_RAB_S
+WKT_KAM_S
+WKT_JUM_S
+WKT_SAB_S
+WKT_MNG_S
+WKT_JML_S
+
+a.  Senin   :    jam
+
+b.  Selasa   :    jam
+
+c.  Rabu   :    jam
+
+d.  Kamis   :    jam
+
+e.  Jumat   :    jam
+
+f.  Sabtu   :    jam
+
+g.  Minggu  :    jam
+
+h.  Jumlah  :    jam
+
+bekerja isikan 0 (nol) di setiap
+tempat per hari.
+
+−  Isian jam dalam bilangan bulat
+
+(pembulatan matematis)
+
+−  Untuk isian total jam kerja selama
+seminggu terakhir, isikan sesuai
+hasil penjumlahan yang sudah
+dibulatkan di aplikasi Fasih.
+
+3
+
+
+Nomor 19.2 (WKT_USS)
+
+Berapa jumlah jam biasanya (NAMA) bekerja
+selama seminggu pada seluruh
+pekerjaan/usaha (setelah dikurangi waktu
+istirahat) ?
+
+JAM PER MINGGU
+
+Cara pengisian pada pertanyaan ini sama dengan
+pertanyaan nomor 10.21.
+
+4
+
+
+Nomor 19.3 (WKT_SRHOJB)
+
+
+� Tujuan: untuk mengidentifikasi orang-orang yang secara aktif
+mencari pekerjaan lain meskipun orang tersebut sedang
+bekerja. Yang dimaksud dengan mencari pekerjaan tambahan
+atau pekerjaan lain untuk mendapatkan penghasilan lainnya
+adalah:
+
+a. Mencari pekerjaan tambahan dari pekerjaan saat ini, atau
+
+b. Mencari pekerjaan baru untuk menggantikan pekerjaan
+
+saat ini.
+
+� Segala tindakan aktif untuk mencari pekerjaan harus
+
+dimasukkan sebagai kategori “YA”.
+
+Selama empat minggu
+terakhir sampai dengan
+kemarin, apakah (NAMA)
+mencari pekerjaan
+tambahan atau pekerjaan
+untuk mendapatkan
+penghasilan lainnya?
+
+1. YA
+
+2. TIDAK
+
+5
+
+
+Nomor 19.3 (WKT_SRHOJB)
+
+Contoh:
+
+Mustafa bekerja sebagai pelayan di rumah makan Bu Syarifah. Ia hanya bekerja di hari
+Sabtu dan Minggu selama 4 jam setiap harinya. Upah yang diterima hanya Rp.120.000
+setiap kali ia datang. Mustafa merasa upahnya tidak cukup untuk keperluan sehari-hari,
+sehingga ia ingin pindah ke pekerjaan yang lain dengan jam kerja yang lebih banyak.
+
+Saat ini ia juga sedang mendaftarkan diri untuk menjadi sales karena sebelumnya ia
+
+mendengar bahwa upah yang akan diterima lebih besar. Maka pada pertanyaan ini
+akan diisi “Ya”.
+
+6
+
+
+Nomor 19.4 (WKT_WNTMRH)
+
+
+� Tujuan dari pertanyaan ini adalah:
+
+a. Untuk mengidentifikasi orang-orang yang termasuk
+setengah pengangguran berdasarkan ICLS ke-19.
+Identifikasi dilakukan dengan memperhatikan orang-
+orang yang ingin bekerja lebih lama dan saat ini
+bekerja (semua pekerjaan) di bawah jam kerja normal
+(40 jam seminggu).
+
+b. Salah satu variabel untuk penghitungan ukuran dari
+tenaga kerja yang kurang termanfaatkan (labour
+underutilization).
+
+� Pertanyaan ini mengacu pada keinginan untuk bekerja
+dengan jam kerja lebih lama dari biasanya asalkan
+penambahan jam kerja tersebut dibayar
+
+Apakah (NAMA) ingin
+menambah jam kerja
+dalam seminggu
+dibandingkan jam kerja
+biasanya  untuk menambah
+penghasilan?
+
+1. YA
+
+2. TIDAK
+
+7
+
+
+Nomor 19.5 (WKT_JK)
+
+
+Pertanyaan ini untuk menangkap alasan seseorang tidak ingin
+menambah jam kerja.
+
+1. Sudah merasa cukup dengan jam kerja saat ini: alasan tidak ingin
+menambah jam kerja karena responden sudah merasa cukup dengan
+jam kerja saat ini.
+
+2. Melakukan kegiatan lain (mengurus rumah tangga/sekolah): alasan
+seseorang tidak ingin menambah jam kerja dikarenakan adanya
+kegiatan    lain yang sedang dilakukan misalnya mengurus rumah tangga
+atau saat ini sedang bersekolah.
+
+3. Sakit/alasan kesehatan: alasan seseorang tidak ingin menambah jam
+kerja dikarenakan sedang sakit atau pun alasan kesehatan lainnya.
+
+4. Selain alasan di atas: alasan selain yang telah disebutkan di atas. Jika
+alasan ini yang dipilih, maka tuliskan alasan tersebut.
+
+Apakah alasan utama (NAMA)
+tidak ingin menambah jam
+kerja?
+
+1.  Sudah merasa cukup
+
+dengan jam kerja saat ini
+
+2. Melakukan kegiatan lain
+(mengurus rumah
+tangga/sekolah)
+
+3.  Sakit/alasan kesehatan
+
+4.  Selain alasan di atas,
+
+tuliskan……………….......
+
+8
+
+
+Nomor 19.6 (WKT_AVLMRH)
+
+
+� Pertanyaan ini mencakup kebersediaan
+untuk bekerja dengan jam kerja yang
+lebih banyak setiap minggunya.
+
+� Tujuan dari pertanyaan ini adalah:
+
+a. Untuk mengidentifikasi orang-
+orang yang termasuk kategori
+setengah pengangguran
+berdasarkan ICLS ke-19.
+
+b. Salah satu variabel untuk
+penghitungan ukuran dari tenaga
+kerja  yang kurang termanfaatkan
+(labour underutilization).
+
+Apakah (NAMA) siap/bersedia
+menambah jam kerja dalam
+rentang 2 minggu ke depan?
+
+1. YA
+
+2. TIDAK
+
+Ilustrasi rentang waktu penentuan
+
+kesiapan/kesediaan menambah jam kerja
+
+9
+
+
+Nomor 19.7 (WKT_NUMMRH)
+
+
+� Tujuan: memperkirakan besaran setengah pengangguran
+dengan menanyakan jumlah jam kerja tambahan per minggu.
+
+� Hal yang perlu diperhatikan:
+
+a. Jam tambahan berdasarkan jam kerja biasa di semua
+pekerjaan. Ini mengacu pada jam tambahan selain jam
+kerja yang biasanya, bukan jumlah total jam yang
+diinginkan per minggu.
+
+Berapa jam yang dapat
+(NAMA) tambahkan untuk
+bekerja dalam seminggu?
+
+JAM TAMBAHAN PER
+MINGGU
+
+Contoh: Syifa saat ini bekerja selama 15 jam seminggu sebagai tukang cuci piring di warung pecel 
+lele. Selain
+itu Syifa juga melayani penjualan pulsa dari jam 6-7 malam setiap harinya. Syifa merasa pendapatan 
+yang
+diterima masih kurang sehingga ia ingin menambah jam kerjanya. Saat ditanya oleh petugas Sakernas, 
+Syifa
+menyatakan sanggup menambah 3 jam sehari selama Senin-Jumat. Maka yang dicatat pada pertanyaan ini
+adalah sebanyak 15 jam (3 jam x 5 hari).
+
+b. Situasi ini mengacu pada jam kerja yang diinginkan responden (bukan jumlah jam kerja
+maksimum yang memungkinkan mereka bekerja).                       10
+
+
+Nomor 19.8 (WKT_PNWRN)
+
+
+� Pertanyaan ini diajukan untuk mengetahui sejauh mana
+
+seseorang mau menerima tawaran pekerjaan.
+
+� Pertanyaan ini juga digunakan untuk mengidentifikasi
+
+setengah pengangguran konsep ICLS ke-13.
+
+� Responden dikategorikan mau menerima pekerjaan tanpa
+syarat apabila menjawab “Ya”, atau “Mau” tanpa ada syarat.
+Tetapi bila menjawabnya dengan persyaratan tertentu seperti
+“lihat dulu gaji/upahnya” atau dengan ”menanyakan jenis
+pekerjaannya” atau dengan syarat lainnya atau dengan
+menambahkan kata-kata alasan seperti ”apabila …”, “namun
+
+...”, “tergantung ...”, maka responden tersebut dikategorikan
+sebagai tidak mau menerima penawaran pekerjaan.
+
+Dalam seminggu terakhir,
+jika ada penawaran
+pekerjaan apakah (NAMA)
+mau menerima?
+
+1. YA
+
+2. TIDAK
+
+11
+
+
+Nomor 19.9 (WKI_INAD)
+
+
+� Pertanyaan ini bertujuan untuk mengidentifikasi orang-orang
+
+yang ingin mengubah situasi pekerjaannya saat ini.
+
+� Pertanyaan ini akan membantu mengidentifikasi orang-orang
+yang berada dalam situasi pekerjaan yang tidak memadai.
+
+� Beberapa hal yang perlu diperhatikan:
+
+a. Dicatat sesuai pernyataan responden.
+
+b. Tujuannya adalah untuk menunjukkan bahwa orang
+tersebut tidak puas dengan pengaturan kerjanya saat ini.
+
+c. Hal ini mengacu pada situasi pekerjaan mereka dan bukan
+hanya pekerjaan utama saja. Misalnya, responden mungkin
+ingin beralih dari dua pekerjaan paruh waktu menjadi satu
+pekerjaan full-time. Ini harus dicatat sebagai kode 1 ‘YA’
+pada pertanyaan ini.
+
+Apakah (NAMA) ingin
+mengubah kondisi
+pekerjaan   saat ini, misalnya
+ganti pekerjaan,
+menambah pekerjaan,
+mengubah situasi
+lingkungan  kerja, dll?
+
+1. YA
+
+2. TIDAK
+
+12
+
+
+Nomor 19.10 (WKI_RES)
+
+Apakah alasan utama (NAMA) ingin mengubah kondisi pekerjaan saat ini?
+
+1. PEKERJAAN SAAT INI BERSIFAT SEMENTARA
+
+2. UNTUK MEMILIKI PEKERJAAN DENGAN BAYARAN YANG LEBIH BAIK
+
+3. MENAMBAH USAHA
+
+4. MENAMBAH JAM KERJA
+
+5. MENGURANGI JAM KERJA
+
+6. UNTUK MENDAPAT PEKERJAAN YANG LEBIH SESUAI DENGAN KETERAMPILAN
+
+7. BEKERJA DI TEMPAT YANG LEBIH DEKAT DENGAN RUMAH
+
+8. MENINGKATKAN KONDISI PEKERJAAN LAINNYA
+
+9. SELAIN ALASAN DI ATAS (TULISKAN)................
+
+� Pertanyaan ini bertujuan untuk mengetahui alasan responden ingin mengubah situasi
+pekerjaannya.
+
+� Hal ini mengacu pada semua pekerjaan, bukan hanya pekerjaan utama saja.        13
+
+
+14
+

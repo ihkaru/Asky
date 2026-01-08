@@ -1,0 +1,2113 @@
+35
+
+KBLI/KBJI
+SAKERNAS FEBRUARI 2026
+
+
+
+KERANGKA
+PAPARAN
+
+1  PENJELASAN UMUM KBLI
+
+2  PENJELASAN UMUM KBJI
+
+3   CAKUPAN SAKERNAS DALAM KBLI&KBJI
+
+4   KASUS BATAS
+
+Adeolu Eletu              Unsplash
+
+Photo by Adeolu Eletu on Unsplash
+
+2
+
+
+I
+
+PENJELASAN UMUM
+KBLI
+
+Photo by Farhan Abas on Unsplash
+
+
+            SEKILAS          KLASIFIKASI                      
+
+
+□   Klasifikasi mengelompokkan informasi secara sistematis ke dalam format
+yang memudahkan untuk menentukan kesamaan ide, objek, atau kegiatan
+
+□   Pembentukan klasifikasi didasarkan pada keunikan satu dengan yang lain
+
+(tidak ada duplikat) dan definisi batasan yang jelas untuk tiap kategori.
+
+□   Umumnya  direpresentasikan  dengan  hirarki  dan  adanya  kode
+alfabet/numerik
+
+Dasar hukum pembangunan
+klasifikasi antara lain :
+
+□  Pasal 17 ayat 2 dan Pasal 32
+UU 16/1997 tentang Statistik
+
+□  Pasal 55-57 PP 51/1999
+tentang Penyelenggaraan
+Statistik
+
+
+Klasifikasi yang
+digunakan dalam
+Sakernas :
+
+Klasifikasi
+Baku
+Lapangan
+Usaha
+Indonesia
+(KBLI)
+
+Klasifikasi
+Baku
+Jabatan
+Indonesia
+(KBJI)
+
+4
+
+
+Mengenal Lebih Dekat dengan ISIC
+
+(International Standard Industrial Classification of All Economic Activities)
+
+
+DEFINISI
+
+ISIC merupakan standar
+internasional yang
+dikembangkan oleh United
+Nations Statistics Division
+(UNSD) untuk
+mengklasifikasikan seluruh
+aktivitas ekonomi secara
+sistematis.
+
+TUJUAN
+
+•Keterbandingan Internasional:
+Memastikan data ekonomi dapat
+dibandingkan antar negara.
+
+•Keseragaman: Memberikan
+standar global untuk klasifikasi
+aktivitas ekonomi.
+
+•Penyusunan Statistik:
+Memfasilitasi pengumpulan,
+analisis, dan pelaporan data
+ekonomi.
+
+STRUKTUR
+
+Terdiri dari 4 digit dengan
+struktur hirarki sebagai
+berikut :
+
+•Section  : 1 digit
+
+•Division  : 2 digit
+
+•Group   : 3 digit
+
+•Class   : 4 digit
+
+
+KARAKTERISTIK
+
+Setiap struktur hirarkinya
+bersifat mutually exclusive,
+artinya tidak adanya
+tumpang tindih mulai
+tingkatan kategori (section)
+hingga kelompok (class)
+
+PERKEMBANGAN
+
+ISIC telah direvisi beberapa
+kali, dengan versi terbaru
+ISIC Rev 5, yang dirilis
+tahun 2024
+
+RELEVANSI
+INDONESIA
+
+KBLI adalah adaptasi ISIC
+untuk konteks nasional,
+memastikan keterbandingan
+data nasional dengan
+standar internasional.
+
+55
+
+
+  KLASIFIKASI  BAKU  LAPANGAN  USAHA  INDONESIA  2020      
+
+• KBLI disusun berdasarkan International Standard Industrial Classification of All
+Economic Activities (ISIC) yang dirilis oleh United Nations of Statistical Division
+
+(UNSD).
+
+• KBLI yang terakhir diterbitkan oleh BPS adalah KBLI 2020 (Peraturan BPS No. 2
+
+Tahun 2020).
+
+• Penyempurnaan KBLI dilakukan setiap 5 tahun sekali merujuk pada Rekomendasi
+Committee of Experts on International Statistical Classification (CEISC).
+
+•  KBLI mengklasifikasikan aktivitas/kegiatan ekonomi Indonesia yang menghasilkan
+
+produk/output, baik berupa barang maupun jasa, berdasarkan lapangan usaha
+
+66
+
+
+Struktur Kode KBLI 2020
+
+
+1     2     3     4     5
+
+Contoh Kode KBLI
+
+C  1  0  2  9  8
+
+
+Kategori (Alfabet)
+
+1 digit
+
+Golongan Pokok
+
+2 digit
+
+Golongan
+
+3 digit
+
+Subolongan
+
+4 digit
+
+Kelompok
+
+5 digit
+
+C
+
+10
+
+102
+
+1029
+
+10298
+
+INDUSTRI PENGOLAHAN
+
+INDUSTRI MAKANAN
+INDUSTRI PENGOLAHAN DAN
+
+PENGAWETAN IKAN DAN BIOTA AIR
+
+INDUSTRI PENGOLAHAN DAN
+PENGAWETAN BIOTA AIR LAINNYA
+
+INDUSTRI PENGOLAHAN RUMPUT
+LAUT
+
+
+    JUDUL    KATEGORI   DALAM   KBLI   2020               
+
+
+A  Pertanian, kehutanan, dan perikanan
+
+B  Pertambangan dan penggalian
+
+C  Industri pengolahan
+
+D   Pengadaan listrik, gas, uap/air panas dan udara
+dingin
+
+E   Treatment air, treatment air limbah, treatment dan
+
+pemulihan material sampah, dan aktivitas remediasi
+
+F  Konstruksi
+
+G   Perdagangan  besar  dan  eceran,  reparasi  dan
+
+perawatan mobil dan sepeda motor
+
+H  Pengangkutan dan pergudangan
+
+I   Penyediaan  akomodasi  dan  penyediaan  makan
+
+minum
+
+J  Informasi dan komunikasi
+
+K  Aktivitas keuangan dan asuransi
+
+L  Real estat
+
+M  Aktivitas profesional, ilmiah dan teknis
+
+N   Aktivitas penyewaan dan sewa guna tanpa hak opsi,
+ketenagakerjaan, agen perjalanan dan penunjang
+usaha lainnya
+
+O  Administrasi pemerintahan, pertahanan, dan
+jaminan sosial wajib
+
+P  Pendidikan
+
+Q  Aktivitas kesehatan manusia dan aktivitas sosial
+
+R  Kesenian, hiburan dan rekreasi
+
+S  Aktivitas jasa lainnya
+
+T   Aktivitas rumah tangga sebagai pemberi kerja; aktivitas
+yang menghasilkan barang dan jasa oleh  rumah
+tangga yang digunakan untuk memenuhi kebutuhan
+sendiri
+
+U  Aktivitas badan internasional dan badan ekstra
+internasional lainnya
+
+
+      LINI     MASA     ISIC     -     KBLI                      
+
+
+ISIC Rev. 2
+
+(4 digit)
+
+ISIC Rev. 3
+
+(4 digit)
+
+ISIC Rev. 3.1
+
+(4 digit)
+
+
+ISIC Rev. 1
+
+KLUI 1977,
+
+KLUI 1990,
+
+KBLI 2000,
+
+KBLI 2005,
+
+
+1948
+
+(4 digit)
+
+1968
+
+2 digit
+
+1982
+
+5 digit
+
+1997
+
+5 digit
+
+2002
+
+5 digit
+
+2008
+
+
+ISIC Original
+(3 digit)
+
+1958
+
+1977
+
+KLUI 1982,
+
+5 digit
+
+1990
+
+KLUI 1997,
+
+5 digit
+
+2000
+
+2005
+
+ISIC Rev. 4
+
+(4 digit)
+
+ISIC Rev. 4
+
+
+2008
+
+KBLI 2009,
+
+2015
+
+2017
+
+KBLI 2020
+
+2023           2024           2025
+
+
+2009
+
+KBLI 2015
+
+Perka 2015
+
+Perka BPS No. 95
+Tahun 2015
+
+KBLI 2015
+
+Perka 2017
+
+Perka BPS No. 19
+
+Tahun 2017
+
+2020
+
+Peraturan BPS No. 2
+Tahun 2020
+
+Terbit Draf
+ISIC Rev. 5
+
+Proses Revisi KBLI
+
+2020
+
+Draf final
+ISIC Rev. 5
+
+Rencana publikasi
+KBLI 2025
+
+KBLI 2015
+
+Perka BPS No. 19 Thn 2017
+
+Tahun 2017 terjadi pemecahan
+1 kode KBLI, Pemerintah
+melalui Kominfo meminta
+segera menyediakan
+infrastruktur untuk lapangan
+usaha plaftrom digital
+termasuk platform transaksi.
+
+
+Jumlah Kode KBLI
+
+
+Kode KBLI
+
+Kategori (Alfabet)
+Golongan Pokok (2
+
+digit)
+
+Golongan
+(3 digit)
+
+Subgolongan
+(4 digit)
+Kelompok
+
+(5 digit)
+
+ISIC
+
+Rev4
+
+21
+
+88
+
+238
+
+419
+
+-
+
+KLUI 1990
+
+9
+
+51
+
+144
+
+425
+
+950
+
+KBLI 2000
+
+17
+
+62
+
+182
+
+392
+
+1005
+
+KBLI 2005
+
+18
+
+63
+
+186
+
+409
+
+1148
+
+KBLI 2009
+
+21
+
+88
+
+241
+
+512
+
+1435
+
+KBLI
+
+2015
+
+Perka
+2015
+
+21
+
+88
+
+240
+
+520
+
+1573
+
+KBLI
+
+2015
+
+Perka
+2017
+
+21
+
+88
+
+240
+
+520
+
+1574
+
+KBLI
+2020
+
+21
+
+88
+
+245
+
+567
+
+1789
+
+3 Digit : bertambah 5 kode
+
+4 Digit : bertambah 47 kode
+
+5 Digit : bertambah 215 kode
+
+
+Tata Cara Memahami KBLI 2020
+
+
+Kategori
+
+Struktur
+
+Kode
+
+B
+
+Judul
+
+Pertambangan dan Penggalian
+
+
+Golongan Pokok
+Golongan
+Subgolongan
+
+Kelompok
+
+07
+
+073
+
+0730
+
+07301
+
+07309
+
+Pertambangan Bijih Logam
+Pertambangan Bijih Logam Mulia
+Pertambangan  Bijih Logam Mulia
+Pertambangan Emas dan Perak
+Pertambangan  Bijih Logam Mulia Lainnya
+
+✓ Kode angka “0” pada digit akhir digunakan apabila suatu tingkatan
+klasifikasi tidak diuraikan menjadi subtingkatan selanjutnya.
+
+✓  Kode angka “9” pada digit akhir digunakan untuk menampung
+kegiatan lain yang tercakup dalam kode yang bersangkutan, tetapi
+tidak dijabarkan menjadi kode yang lebih rinci.
+
+11
+
+
+II.
+
+PENJELASAN
+UMUM KBJI
+
+
+Klasifikasi Baku Jabatan Indonesia (KBJI)
+
+KBJI 2014 mengklasifikasikan jenis jabatan yang ada di Indonesia.
+
+KBJI 2014 disusun berdasarkan
+International Standard
+Classification     of Occupation (ISCO)
+2008  oleh International Labour
+Office (ILO).
+
+KBJI 2014 disusun oleh BPS
+bersama dengan Kementerian
+Ketenagakerjaan.
+
+13
+
+
+Struktur dan Sistem Pengkodean KBJI
+
+
+Digit
+
+KBJI 2002            ISCO 2008              KBJI 2014
+
+Struktur      Jml     Struktur     Jml      Struktur        Jml
+
+1     Golongan Pokok     10   Major Groups    10    Golongan Pokok      10
+
+
+Golongan             Sub-major
+Groups
+
+Subgolongan
+
+43      Pokok           43
+
+3     Subgolongan      119  Minor Groups   130      Golongan        130
+
+4     Kelompok         407   Unit Groups    436    Subgolongan       446
+
+6            -           -        -          -        Jabatan         2137
+
+14
+
+
+Informasi Sistem Klasifikasi pada KBJI
+
+CAKUPAN JABATAN DALAM
+KBJI
+
+•  Sektor formal maupun informal
+
+•  Bekerja sendiri atau sebagai buruh
+
+•  didasarkan pada kesamaan tugas
+
+MEKANISME KLASIFIKASI
+
+GOL POKOK (1 digit) – berdasar tingkat
+keahlian
+
+•  Luas dan kompleksitas tugas
+
+•  Pendidikan formal
+
+•  Pelatihan dan pengalaman
+
+SELAIN GOL POKOK – berdasar spesialisasi
+keahlian
+
+•  Luas dan kompleksitas tugas
+
+•  Pendidikan formal
+
+•  Pelatihan dan pengalaman                                                          15
+
+
+Penjelasan Golongan Pokok pada KBJI
+
+
+0 TNI dan POLRI
+
+Mencakup semua jabatan dari anggota TNI dan POLRI,
+termasuk yang memegang jabatan sipil (misalnya dokter)
+
+1 Manajer
+
+Secara umum tugasnya terkait kepemimpinan dan
+manajemen organisasi (pemerintah ataupun swasta),
+baik secara keseluruhan maupun spesifik pada bidang
+tertentu.
+
+2 Profesional
+
+Uraian tugasnya terkait pengembangan dan penerapan
+konsep pengetahuan ilmiah dan praktis.
+
+3 Teknisi dan Asisten Profesional
+
+Melakukan pekerjaan teknik dan tugas dalam pengembangan
+dan aplikasi pengetahuan ilmiah dan praktis. Biasanya bekerja
+di bawah arahan profesional.
+
+4 Tenaga Tata Usaha
+
+Melakukan tugas terkait administrasi, mulai dari
+pencatatan, pengaturan, penyimpanan, penghitungan,
+dan pengambilan informasi terkait.
+
+5 Tenaga Usaha Jasa dan Tenaga Penjualan
+
+Terkait penyediaan jasa (misalnya terkait kerumahtanggaan, katering,
+
+perawatan pribadi atau perlindungan) dan tenaga penjualan.
+
+6 Pekerja Terampil Pertanian, Kehutanan dan Perikanan
+Mencakup tenaga terampil dan tenaga teknis pertanian. Termasuk
+juga petani pemilik yang masih terlibat langsung dengan
+proses/tahapan kegiatan pertaniannya.
+
+7 Pekerja Pengolahan dan Kerajinan, dan Ybdi
+
+Menggunakan pengetahuan dan  keterampilan khusus untuk
+mem- produksi barang dan lain-lain. Alat kerja sederhana seperti
+tangan, perkakas tangan.
+
+8 Operator dan Perakit Mesin
+
+Mengoperasikan dan mengawasi mesin dan perlengkapan, baik
+secara langsung maupun melalui panel kontrol.
+
+9 Pekerja Kasar
+
+Melakukan tugas sederhana dan rutin dengan tangan atau
+peralatan tangan. Tidak memerlukan keahlian khusus.
+
+
+Pemanfaatan Klasifikasi pada Eksternal
+
+
+PP 5/2021 tentang Penyelenggaraan
+Perizinan Berusaha Berbasis Resiko
+
+KBLI dan KBJI pada Sertifikat Kompetensi
+
+17
+
+
+III.
+
+CAKUPAN SAKERNAS
+DALAM KBLI & KBJI
+
+Photo by SumUp on Unsplash
+
+
+Pertanyaan SAKERNAS terkait KBLI KBJI (1)
+
+KBJI ditentukan dari isian
+
+10.2 dan 10.5
+
+KBLI ditentukan dari isian
+
+10.2, 10.3, dan 10.4
+
+19
+
+
+Pertanyaan SAKERNAS terkait KBLI KBJI (2)
+
+
+10.2
+
+•  Pada 10.2 utamanya diisi terkait tugas tiap individu pada
+tempat kerja
+
+•  10.2 dapat menjadi petunjuk penentuan KBJI dan KBLI
+
+•  Contoh pengisian pada 10.2 – “mengajar di UNJ”, dapat
+merujuk pada KBJI dan KBLI nya. Namun perlu dituliskan
+juga posisinya (dosen, asisten dosen, dll) dan mata kuliah
+yang diajar
+
+•  Jika mengisi pada 10.2 – “dosen”, hanya merujuk pada KBJI
+
+•  Tetap mengikuti konsep SAKERNAS, ditulis berdasarkan waktu
+terbanyak
+
+•  Pada 10.2 dapat dituliskan tugas dan nama jabatan (opsional,
+
+apabila ada) untuk memperoleh KBJI yang akurat
+
+•  “mengelola operasional restoran, manajer restoran”
+
+•  “mengajar matematika, guru SMA”
+
+20
+
+
+Pertanyaan SAKERNAS terkait KBLI KBJI (3)
+
+
+10.3
+
+10.4
+
+•  Komoditas utama yang dihasilkan oleh tempat kerja BUKAN oleh
+tiap individu
+
+•  Contoh dapat dilihat sebagai berikut
+
+•  “sopir yang bekerja di rumah sakit” maka isian 13b bukan diisi
+
+“jasa sopir” namun “jasa kesehatan”
+
+•  “menjaga keamanan di kebun jabon” maka isian 13b bukan “jasa
+keamanan” tetapi “tanaman jabon”
+
+•  Perlu ditulis secara lengkap
+
+•   “sopir yang bekerja di rumah sakit” maka isian 13c perlu digali lebih
+dalam apakah rumah sakit pemerintah atau rumah sakit swasta,
+misalkan “rumah sakit swasta”
+
+•  Panduan secara lengkap dapat dilihat pada halaman selanjutnya
+
+21
+
+
+Cara Menuliskan 13c (1)
+
+
+Pertanian Tanaman
+Pertanian/Perkebunan/Pembibitan/
+Pembenihan + jenis tanaman
+
+Peternakan
+Peternakan/Pembibitan/
+Budidaya                    + hewan
+
+Jasa Penunjang Pertanian,
+
+Pasca Panen, dan Peternakan
+
+Jasa penunjang (panen,
+pembersihan, pakan,dsb )
+
+Perburuan, Penangkapan, dan
+
+Penangkaran
+
+Perburuan / Penangkapan/
+
+Penangkaran +
+
+tumbuhan/satwa liar
+
+Usaha Kehutanan
+
+Pengusahaan perbenihan tanaman kehutanan
+
+Pemanenan/pemungutan + kayu/hasil
+
+hutan bukan kayu
+
+. Jasa Penunjang Kehutanan
+
+Jasa + kegiatan penunjang kehutanan
+
+Perikanan Tangkap
+
+Penangkapan/pengambilan + ikan/biota
+air lain / tumbuhan air / induk atau benih
+ikan + di perairan umum/laut
+
+Jasa Penangkapan Ikan
+
+Jasa + kegiatan penangkapan ikan +
+di perairan umum/laut
+
+Kehutanan                      Perikanan Budidaya
+
+
+Pemanfaatan kayu + jenis hutan
+(produksi / tanaman rakyat / alam /
+hasil rehabilitasi/ lainnya)
+Pemanfaatan + hasil hutan bukan kayu
+
+Pembesaran/pembenihan/budidaya + ikan /
+
+biota air lain / tumbuhan air +
+
+laut/tawar/payau
+
+Jasa Budidaya Ikan
+
+Jasa + kegiatan budidaya ikan + laut/ tawar/ p22ayau
+
+
+Cara Menuliskan 13c (2)
+
+
+Pertambangan dan Penggalian
+
+- Pertambangan/Penggalian/Jasa
+Pertambangan + jenis barang
+tambang/galian
+
+- Ekstraksi + tanah/garam
+
+Ketenagalistrikan
+
+Pembangkit / Transmisi / Distribusi /
+
+D  Penunjang lain + tenaga listrik           E
+
+Pengadaan Uap/ Air Panas, Udara
+Dingin dan Produksi Es
+Produksi/distribusi   + (air panas/dingin/es)
+
+Gas Alam & Buatan
+
+Pengadaan/Distribusi + Gas alam/buatan
+
+Industri Pengolahan
+Membuat/Memproduksi + jenis
+produk/barang    yang dihasilkan +
+bahan   baku
+
+Treatment Air
+Penampungan/Penjernihan/Penyaluran +
+(air                    bersih/air baku) & Jasa penunjang
+pengadaan air
+
+Treatment Limbah
+
+- Pengumpulan / Treatment /
+Pembuangan + air limbah / sampah +
+berbahaya / tidak berbahaya
+
+- Daur ulang + barang logam / barang
+bukan logam
+
+23
+
+
+ F  Konstruksi / Jasa prafabrikasi +
+jenis gedung (hunian,
+perkantoran, industri, dll)
+
+Konstruksi / Jasa prafabrikasi+
+jenis (jalan, rel KA, jembatan, dll)
+
+- Pembongkaran, penyiapan lahan
+
+- Instalasi + jenis instalasi (sistem
+
+Angkutan + jenis moda + trayek
+
+/ berjadwal / tidak berjadwal +
+penumpang / barang
+
+•  Pengiriman barang + pos
+universal/swasta
+
+•  Jasa penunjang transportasi +
+terminal / stasiun / pelabuhan /
+bandara / penanganan kargo / dll
+
+Usaha Akomodasi
+
+K Aktivitas Keuangan
+
+• Bank sentral/umum/BPR +
+konvensional/ syariah
+
+• Koperasi + KSP / USP / KSPPS
+
+/ USPS + primer / sekunder
+
+• OJK, LPS
+
+• Layanan pinjam fintech
+
+• Asuransi/reasuransi +
+
+Aktivitas Profesional,
+Ilmiah, dan Teknis
+
+• Jasa + kegiatan professional
+(hukum, konsultasi, akuntansi,
+arsitektur, sertifikasi, uji
+teknis,commisioning, QA, QC,
+fotografi, kesehatan hewan,
+dan lain-lain)
+
+• Aktivitas desain + mesin /
+
+
+kelistrikan, air (pipa), dll)  I 
+
+Hotel (bintang/melati) / pondok
+wisata / perkemahan / vila / dll
+
+jiwa/non jiwa +
+konvensional/ syariah
+
+furnitur / fashion / interior / DKV/
+konten game
+
+
+Perdagangan/ Reparasi
+
+Mobil/Motor
+
+Perdagangan + (besar/eceran) +
+mobil / motor + (bekas/baru)
+Perdagangan + besar / eceran +
+suku cadang
+
+Cuci / Reparasi + mobil / motor
+
+Perdagangan Besar
+Perdagangan besar berdasar
+komisi   / fee / kontrak
+
+Usaha Makan Minum
+
+Jenis usaha (restoran, rumah
+makan/minum, warung makan,
+kedai makan, dll)
+
+Jasa Boga
+
+Jasa boga untuk + event/periode
+tertentu
+
+   Penerbitan + buku / majalah /
+
+- Produksi / Pascaproduksi + film /
+rekam suara, musik
+
+• Dana pensiun + pemberi kerja/
+lembaga keuangan
+
+• Agen/broker/pialang +
+asuransi/reasuransi
+
+• APERD / Pegadaian /
+Manajemen dana / modal
+ventura
+
+• Penyelenggara sistem
+pembayaran, e-wallet, dsb
+
+ L  Real Estat
+
+• Sertifikasi profesi + Pihak 1 / 2 / 3
+
+• Kantor pusat/kantor
+administrasi pusat/kantor
+wilayah/kantor manajemen
+cabang    + aktivitas perusahaan
+dibawahnya
+
+• Penelitian dan pengembangan +
+jenis (ilmu alam, teknologi dan
+rekayasa, kedokteran,
+bioteknologi, dan lain-lain)
+
+
+Perdagangan besar + komoditi
+
+Perdagangan Eceran
+Perdagangan eceran + jenis/
+komoditi  utama + lokasi/tempat
+usaha (minimarket / SPBB / toko /
+kaki lima / los pasar / dll)
+
+- Penyiaran + radio / program TV Jasa
+
+telekomunikasi + kabel / nirkabel / lain
+
+- Jasa pemrograman / informasi /
+konsultansi + jenis (game, e-
+commerce, VR, kecerdasan artifisial,
+hosting, IoT)
+
+- Platform digital + komersil / fintech
+
+• Penyewaan/penjualan + real estat + milik sendiri/milik
+orang lain yang disewa
+
+• Penyewaan venue untuk MICE atau event khusus
+
+• Penguasaan dan pengelolaan lahan + untuk kawasan
+
+pariwisata/industri
+
+• Agen/broker/perantara + penjualan atau pembelian/   24
+
+penyewaan real estat
+
+
+Aktivitas Penyewaan dan
+Sewa Guna Usaha Tanpa Hak
+Opsi
+
+• Penyewaan + barang yang disewakan +
+tanpa hak kepemilikan
+
+• Penyediaan tenaga kerja + dalam/luar
+negeri / job portal (daring)
+
+• Pelatihan kerja + bidang + pemerintah /
+
+swasta
+
+• Agen perjalanan + wisata/bukan wisata
+
+• Jasa + kegiatan penunjang usaha
+lainnya (informasi pariwisata,
+keamanan, kebersihan, call center,
+event organizer, dan lain-lain)
+
+• Debt collection / lembaga pengelola
+
+• informasi perkreditan
+
+ P  Aktivitas Pendidikan
+Menyelenggarakan + jenis pendidikan
+(SD/     SMP/ SMU/ pendidikan tinggi /
+keagamaan / SPK / olahraga/ seni/ dll)
+
++ (pemerintah/swasta)
+
+ Q  Aktivitas Kesehatan
+
+• Layanan kesehatan manusia +
+jenis faskes (RS/ Puskesmas/
+Poliklinik/ Praktik dokter/ dll) +
+pemerintah/ swasta
+
+• Menyediakan  jasa  khusus
+pengangkutan  orang  sakit
+(medical evacuation)
+
+Aktivitas Sosial
+
+Kesenian, Hiburan, dan
+Rekreasi
+
+• Seni pertunjukan / Pelaku
+kreatif seni (pertunjukan, musik,
+rupa) / Penulis pekerja sastra
+
+• Perpustakaan / arsip / museum
+
+/ peninggalan sejarah / taman
+(konservasi, nasional, hutan
+raya, wisata alam, suaka
+margasatwa), kawasan buru,
+pantai, gua, wisata air, dan
+daya tarik wisata lain
+
+• Fasilitas olahraga (gelanggang,
+lapangan, sirkuit, dll), badan
+regulasi dan liga olahraga
+
+ S Aktivitas Jasa Lainnya
+
+Aktivitas Rumah
+Tangga sebagai
+Pemberi Kerja
+
+Menyediakan + kegiatan rumah
+tangga (asisten rumah
+tangga/juru memasak/tukang
+kebun/tukang cuci/pengasuh
+bayi/sopir pribadi/lainnya)
+
+Aktivitas yang menghasilkan
+barang dan jasa oleh rumah
+tangga yang digunakan untuk
+memenuhi kebutuhan sendiri
+
+Aktivitas yang menghasilkan +
+(barang/jasa) + oleh rumah
+tangga untuk memenuhi
+kebutuhan sendiri
+
+
+ O  Administrasi Pemerintah
+
+• Menyediakan jasa sosial di dalam
+panti + untuk perawatan kesehatan
+
++ jenis gangguan kesehatan
+
+• Menyelenggarakan aktivitas +
+
+
+• Administrasi pelayanan pemerintah +
+jenis bidang (kesehatan, pendidikan,
+kebudayaan, olahraga, perumahan,
+pelayanan sosial, dll)
+
+• Badan/lembaga negara (BPS, BMKG,
+BIN, dll)
+
+• Angkatan + darat/udara/laut
+
+• Jaminan sosial wajib + jenis jaminan
+sosial (kesehatan, keselamatan kerja,
+pengangguran, dan lain-lain)
+
+(keterbelakangan mental /
+penyandang disabilitas / lanjut
+usia/dll)   + (pemerintah / swasta)
+
+• Menyediakan jasa sosial + dengan
+akomodasi / tanpa akomodasi +
+untuk (anak yatim piatu/ anak nakal/
+anak terlantar/ putus sekolah/ anak
+yang punya hambatan belajar karena
+masalah sosial/ wanita tuna susila/
+gelandangan dan pengemis/ dll) +
+(pemerintah/swasta)
+
+• Aktivitas pengumpulan dana +
+keislaman / lainnya
+
+jenis organisasi (bisnis/
+profesi/ buruh/ keagamaan/
+politik/ lainnya)
+
+• Reparasi + jenis barang
+(komputer/ telepon seluler/
+televisi/ radio/ mesin cuci/
+AC/ dan lain-lain)
+
+• Menyediakan jasa perorangan
+lainnya (pangkas rambut/
+salon/ kebugaran/ panti pijat/
+spa/ binatu/ pemakaman/ dan
+lain-lain)
+
+Aktivitas Badan
+Internasional dan
+Badan Ekstra
+Internasional Lainnya
+
+Aktivitas/kegiatan + Badan
+Internasional (Perserikatan
+Bangsa-Bangsa/ Perwakilan
+PBB/ The World Bank/ WHO/
+lainnya)
+
+25
+
+
+IV.
+
+KASUS BATAS
+
+Photo by Rifki Kurniawan on Unsplash
+
+
+   INDUSTRI  &  PENYEDIAAN  MAKAN  DAN  MINUM           
+
+Kriteria dalam menentukan Kategori C, G, I untuk produk makanan minuman
+
+1.  Apakah memproduksi makanan atau minuman
+
+• TIDAK, contoh: membeli nasi bungkus untuk dijual kembali, beli snack dari distributor untuk stok 
+toko, dsb → KAT G
+
+• YA, contoh: membuat nasi bungkus, membeli nasi bungkus tetapi juga menyajikan kopi → lanjut ke 
+poin 2
+
+2.  Apakah sebagian produksi tsb umumnya untuk konsumsi segera (tidak diperjualbelikan lagi)
+
+Jika tidak, maka masuk kategori C
+
+Jika ya konsumsi segera, maka diutamakan masuk kategori I¹⁾
+
+3.  Contoh beberapa usaha yang dapat masuk dalam kategori I:
+
+a)  ada pesanan masuk lalu bahan diolah menjadi makanan sesuai pesanan
+
+b)  mencampur nasi, sayur, lauk, seperti warteg
+
+c)  restoran, cafe, bar, pub
+
+d)  penjual gorengan, tempura, sosis keliling disertai fasilitas memasak
+
+1) Dilakukan jika bagian pendapatan dari KBLI kategori lain tidak dapat teridentifikasi (ISIC 
+menganjurkan untuk melakukan metode top-down dari segi value-added)
+
+27
+
+
+       CONTOH      PRODUK:      GORENGAN                  
+
+
+Gorengan diproduksi sendiri
+
+dan dititipkan di warung
+
+I    Gorengan diproduksi sendiri atau titipan orang lain; dan dijual bersama
+penyediaan minuman (kopi sachet, dll), baik teras atau warung
+
+I
+
+Gorengan diproduksi dan dijual keliling,
+pembeli bisa pesan (digoreng, dihangatkan,
+dsb)
+
+
+C   Gorengan diproduksi dan dijual keliling, pembeli
+sudah tidak bisa pesan (digoreng, dihangatkan, dsb)
+
+G   Gorengan titipan dan dijual keliling, pembeli sudah
+tidak bisa pesan (digoreng, dihangatkan, dsb)
+
+Sumber gambar : Youtube, Facebook, Dailymotion, Detik
+
+28
+
+
+      CONTOH     PRODUK:     KUE,     ROTI                   
+
+1.  pembuatan dan penyediaan produk seperti kue dan roti umumnya masuk KBLI kategori C
+
+2.  kondisi yang membuat suatu usaha masuk kategori I: bisa pesan (misalnya dihangatkan), ada
+penyediaan minuman (kopi, teh, dsb) sesuai pesanan (tanpa gula, dengan gula, dsb)
+
+3.  Jika bertindak sebagai reseller, maka masuk kategori G
+
+
+I   penjualan roti sebuah merek dilengkapi mesin untuk
+
+menghangatkan roti dan pembuatan kopi
+
+C, G
+
+penjualan roti sebuah merek tapi dilengkapi mesin
+untuk menghangatkan roti dan pembuatan kopi
+
+perlu penelusuran lebih lanjut apakah roti tsb:
+
+•  buatan sendiri (kat C)
+
+•  membeli atau titipan dari pihak lain (kat G)
+
+Sumber gambar : Roti’O, Holland Bakery, YummyApp
+
+29
+
+
+        CONTOH      PRODUK:       LAINNYA                    
+
+Konsep dan contoh pada bagian sebelumnya konsisten untuk produk makanan minuman lainnya
+
+30
+
+
+              KOMPILASI            QnA                         
+
+PERMASALAHAN                                   JAWABAN
+
+Afiliator masuk 96990
+
+Affiliator dengan membuat konten kreatif 90029
+
+
+Membuat konten yang benar-benar membuat konten kreatif, YouTuber,
+Tiktoker, selebgram
+
+KBLI untuk perdagangan alat2 sesajen dan sembahyang di Bali. Ada yg
+membuat sendiri dan ada yg hanya menjual kembali
+
+Kantor cabang yang mengurusi administrasi dan operasional di site
+dari usaha pertambangan masuk ke Kategori B atau M?
+
+di Bali ada profesi pendeta Hindu (Pemangku) biasanya dihadirkan
+dalam kegiatan agama, dan mendapatkan bayaran sukarela.
+
+Jasa membuat karangan bunga masuk kategori mana?
+
+Kategori H pergudangan di Batam banyak menjual jasa pengiriman
+dokumen-dokumen ekspor impor ke luar negeri, apakah masuk H?
+
+Produsen madu yang tanpa pengolahan dan langsung di jual ke
+konsumen
+
+Kategori R 90029
+
+1. membuat sendiri KBLI 32903 Industri Kerajinan YTDL
+
+2. hanya menjual lagi KBLI di G sesuai dengan lokasi
+tempat menjualnya
+
+Kategori M
+
+Kategori S 9491 untuk pemuka agama yang melayani
+jasa ibadah
+
+Masuk kategori C
+Kategori H
+
+jika hasil budi daya 01493 Pembibitan dan Budi Daya
+Lebah
+
+jika hasil pemungutan 02307 Pemungutan madu
+
+31
+
+
+              KOMPILASI            QnA                         
+
+PERMASALAHAN                                   JAWABAN
+
+
+Antam hanya menjual emas batangan, masuknya B atau G?
+Loket pembayaran PLN dan BPJS?
+
+foodcourt masuk mana?
+
+Cengkeh yang dijual kering dan diproses oven masuk di KBLI
+Ustadz yang diminta khotbah masuk ke kategori apa?
+
+Saat ini banyak ditemukan agen Brilink yang berdiri sendiri (hanya
+agen Brilink tanpa jualan di warung) yang melayani pembayaran token
+listrik, transfer uang, bayar BPJS, dll, itu termasuk KBLI apa ya ?
+
+Kalau jual pulsa, token listrik dll, dimintai tolong untuk apa saja
+Usaha jasa titip (jastip) barang masuk kategori apa?
+
+1. jika bentuk fisik seperti toko maka masuk G
+
+2. loket bayar dapat dianggap menyediakan jasa
+pemrosesan transaksi/pembayar di kat K
+
+food court ada di 56109 Restoran dan Penyediaan
+
+Makanan Lainnya
+
+1. 10313
+
+2. KBLI 9491
+
+secara definisi BRIlink: layanan transaksi perbankan
+secara daring untuk pelanggan dengan skema komisi,
+maka masuk KBLI 66199 Aktivitas Penunjang Jasa
+Keuangan Lainnya
+
+Ditanyakan dulu dari jualan pulsa dan dimintai tolong
+orang, waktu terbanyak?
+
+Token : Kat D
+Serabutan : Kat S
+
+Kategori G Perdagangan eceran atas balas jasa fee
+
+
+Trader Krypto
+Trader Saham
+
+66151 Pedagang Berjangka
+
+66142 Perantara Pedagangan Efek (Broker Dealer)
+
+32
+
+
+              KOMPILASI            QnA                         
+
+Pertanyaan/Permasalahan Terkait KBLI                    Jawaban/Kesepakatan
+
+
+Pekerja outsourching (OS). Lapangan pekerjaan utama pekerja
+outsourching ditangkap di perusahaan OSnya ataukah lapangan
+usaha perusahaan tempat dia dipekerjakan? Misal Satpam Rumah
+Sakit, lapangan usaha dari satpam sesuai perusahaan OSnya atau
+Jasa Kesehatan (RS)? Jika demikian KBLI dari OS tepatnya apa ya?
+
+misalkan dalam 1 ruta, KRTnya adalah nelayan, isterinya mengolah
+
+Untuk pekerja OS dimana ditangkap lapangan usahanya
+adalah dapat dilihat dimana administrasi dan keuangan
+berada, apakah di perusahaan OS (perusahaan asal) atau
+di perusahaan dimana pekerja OS tersebut ditempatkan.
+
+1. Suami KBLI adalah Perikanan tangkap
+
+ikan tersebut (hasil tangkapan suaminya) jadi ikan asin (dikeringkan), 2. Istri KBLI adalah 
+Industri pengolahan
+
+
+dan hasil pengeringan tadi dijual oleh anaknya. bagaimana
+
+pengisian KBLI untuk ketiganya?
+KBLI Gamer
+
+1. Gamer yang punya klub dan berkompetisi (e-sport)
+
+2. Gamer tanpa klub dan penghasilan dari kompetisi (e-sport)
+
+3. Gamer dengan pendapatan dari livestreaming, ada semacam
+
+saweran
+
+4. Bermain game dan mendapat uang dari ngejokiin orang lain (naik
+level, dsb)
+
+KBLI kurir shopee food apa ya? KBLI apakah masuk aktivitas kurir.
+kadang ada jg driver gojek atau grab yg ga mau ambil penumpang
+hanya mau ambil orderan gosend gofood. Apa driver ini nanti kbji
+nya berbeda2 tergantung seringnya ambil orderan apa?
+
+3. Anak KBLI adalah Industri Pengolahan
+
+Perlu dilihat waktu terbanyak
+
+1. KBLI 93129
+
+2. KBLI 93192
+
+3. Disamakan konten kreator, youtuber karena tujuannya
+
+entertainment; KBLI 90029
+
+4. KBLI 96990
+
+Ojol dengan platform yang menyediakan transportasi
+penumpang maka KBLI 49424
+
+Ojol dengan platform yang menyediakan pengiriman
+barang (termasuk makanan) maka KBLI 53201
+
+33
+
+
+              KOMPILASI            QnA                         
+
+Pertanyaan/Permasalahan Terkait KBLI                       Jawaban/Kesepakatan
+
+Penjual bunga sebagian dibeli dan sebagian dikembangbiakkan sendiri        Kalau ternyata 
+pengembangbiakan memiliki waktu
+
+terbesar maka masuk A, tetapi jika lebih banyak waktu
+untuk berdagang, masuk kategori G
+
+
+Pada Industri Nilam (penyulingan minyak nilam) dimana tanaman nilam ditanam
+sendiri, selama seminggu yang lalu si ART melakukan penanaman nilam dan
+pengolahan nilam kering menjadi minyak nilam. untuk KBLI apakah masuk A atau C
+
+Waktu yang digunakan apakah lebih banyak dari
+
+penanaman (kat A) atau pengolahan (kat C)
+
+
+Di Bali terdapat sarana upacara yang disebut Canang. Secara garis besar, canang
+dibuat dari janur yang dibentuk sedemikian rupa dan bunga. Di lapangan ada
+beberapa mekanisme penyaluran canang ke pengguna, yaitu
+
+1. Orang yang membeli janur yang sudah dibentuk dan membeli bunga, kemudian
+disusun membentuk canang, lalu dijual.→ bukan menanam janur, tapi janur dan
+bunganya dibeli
+
+2. Orang yang membeli janur dan membeli bunga, lalu membentuk janur
+ditambahkan bunga, lalu dijual.
+
+3. Orang yang dititipkan canang yang sudah jadi untuk dijual.Bagaimana kode KBLI
+dan KBJI-nya? Bagaimana jika janur dan bunga yang digunakan berasal dari hasil
+pertanian milik sendiri?
+
+Rumah petak tanpa fasilitas (isi nya kosong)
+
+1. Masuk kategori C karena ada proses merangkai
+
+2. Masuk kategori C karena ada proses merangkai
+
+3. Kategori G
+
+Penegasan ISIC 5 :
+
+Pembeda kategori L dan I adalah jangka waktu
+penyewaan, baik dengan fasilitas atau tidak.
+
+Kategori L : umumnya 1 tahun atau lebih
+
+Kategori I : umumnya kurang dari 1 tahun             34
+
+
+              KOMPILASI            QnA                         
+
+Pertanyaan/Permasalahan Terkait KBLI                 Jawaban/Kesepakatan
+
+
+Penyewaan monyet untuk mengambil kelapa masuk
+KBLI mana ya?
+
+proses bisnis penyewaan monyet untuk mengambil kelapa
+adalah sebagai berikut : Sesampai di kebun kelapa, tubuh
+monyet diikat seutas tambang agar tidak lepas. Dengan sekali
+perintah, sang monyet langsung memanjat pohon kelapa. Sang
+pawang, selanjutnya memberi aba-aba dimana letak buah kelapa
+yang harus dipetik sambil menarik tambang di tubuh monyet.
+
+Dalam penjelasan proses bisnis diatas, bisnis penyewaan monyet
+tersebut disertai pawangnya. Sehingga pawang bisa kita
+analogikan sebagai operator. Dengan demikian, penyewaan
+monyet untuk mengambil kelapa bisa dimasukkan ke dalam
+kode  KBLI 01619 karena bisa dianalogikan sebagai penyewaan
+alat pertanian berikut operatornya.
+
+pengelolaan pasar (contoh PD Pasar)            Kategori L real estate
+
+35
+
+
+              KOMPILASI            QnA                         
+
+No.        Pertanyaan/Permasalahan Terkait KBLI                  Jawaban/Kesepakatan
+
+
+12  1. Kalau orang yang kerjanya memungut buah kelapa yang
+jatuh dari kebun milik orang lain. Dia memungut kelapanya
+dari kebun milik beberapa orang. Hasil kelapanya lalu di jual
+
+1. Perlu dikonfirmasi apakah masuk definisi ilegal pada
+Sakernas. Jika tidak, masuk aktivitas pemulung, KBLI kat E
+
+2. Silahkan dikonfirmasi konsep bekerja, apakah
+
+sendiri dan hasilnya untuk dirinya sendiri. Jika seperti itu KBLI dukun/orang pintar/ penasehat 
+spiritual dianggap
+
+
+orang itu apa ya?
+
+2. Pada beberapa perusahan, seperti perusahaan tambang,
+mereka ada yang mempekerjakan orang yang ditugaskan
+untuk menjadi semacam dukun/orang pintar/penasehat
+spiritual. Untuk pengisian KBLI apakah memungkinkan
+diisikan KBLI-nya pertambangan?
+
+3. Kalau untuk Point Coffee Indomaret begitu, apakah KBLI-
+
+nya tetap Perdagangan?
+
+4. Untuk selebgram yang terima endorsement
+
+13  Pencetakan pada tekstil atau pakaian jadi masuk di 13 atau
+18?
+
+bekerja.
+
+Jika memang dianggap bekerja, maka KBLI masuk
+kedalam kategori pertambangan karena bekerja di
+lapangan usaha pertambangan dan digaji langsung oleh
+perusahaan pertambangan tersebut.
+
+3. Bukan perdagangan, KBLI 56303 karena ada proses
+pembuatan dan penyajian terlebih dahulu saat ada
+pesanan pembeli
+
+4. KBLI 90029
+
+-  Golpok 13: pencetakan merupakan bagian dari proses
+dari indutri tekstil, contohnya pencetakan pada
+gulungan tekstil yang belum dipotong atau dijahit
+
+-  Golpok 18: pencetakan dilakukan pada barang jadi
+tekstil atau pakaian yang dibeli untuk diberi gambar,
+corak. Pencetakan dapat dilakukan atas permintaan
+pelanggan (souvenir), atau untuk diri sendiri
+
+36
+
+
+Kasus Batas KBLI
+
+No          Deskripsi                                 KBLI
+
+
+1   Pemilihan (sortasi),
+pembersihan dan pengupasan
+kopi,   baik menggunakan mesin
+maupun tanpa mesin
+
+2   Pengeringan buah kopi, teh,
+
+dan daun tembakau
+
+1)  kat A, kebun kopi milik orang lain atau kebun sendiri
+
+2) kat G, kopi diperoleh dari pembelian
+
+1)  kat A, dengan matahari
+
+2) kat C dengan alat pengering
+
+3    Penggilingan kopi             1)  kat G, jika dilakukan pedagang sebagai layanan tambahan dan
+
+dijual langsung ke konsumen akhir
+
+2) kat C, jika penggilingan kopi hasilnya dijual ke perantara, ekspor
+
+4   Budidaya taoge             1)  kat A, pertanian kedelai
+
+2) kat A, pertanian kacang hijau
+
+5   Penjualan tanaman hias       1)  kat A, jika ada budidaya, pembiakan tanaman
+
+2) kat G, hanya melakukan pemeliharan sampai tanaman terjual
+
+6   Penjualan benih hortikultura    1)  kat A, dari hasil pembibitan sendiri
+
+2) kat G, benih hasil beli pihak lain
+
+7    Pemeliharaan ikan            1)  kat A, budidaya ikan, termasuk mina padi
+
+2) kat R, tanpa budidaya untuk pemancingan          37
+
+
+Kasus Batas KBLI
+
+No          Deskripsi                                   KBLI
+
+8   Pemotongan hewan        1)  kat A, bila dilakukan peternakan
+
+2) kat C, oleh Rumah Potong Hewan
+
+3) kat G, oleh pedagang daging
+
+9   Produksi susu             1)  kat A, pemerahan susu dengan hasil susu segar
+
+2) kat C, pengolahan susu
+
+
+10  Penyewaan kendaraan,
+alat pertanian,
+pertambangan, konstruksi
+
+1)  kat (A, B, F) disesusaikan dengan kegunaan alat, jika dengan
+operator
+
+2) kat N, tanpa operator
+
+11   Produksi madu            1)  kat A, hasil dari peternakan lebah, dari pemungutan madu di
+
+hutan
+
+2) kat C, madu seperti madu ginseng kemasan, madu olahan
+
+12   Produksi kayu             1)  kat A, penebangan kayu hutan menjadi kayu gelondongan, kayu
+
+dalam keadaan kasar
+
+2) kat C, penggergajian kayu gelondongan menjadi balok, papan,
+dsb
+
+
+13  Sortasi dan pengulitan
+rotan
+
+1) kat A, bahan dari pengambilan/tanaman sendiri
+
+2) kat C, bahan dari pembelian
+
+14   Pembuatan arang         1)  kat A, arang produksi di hutan
+
+38
+
+2) kat C, arang produksi di luar hutan
+
+
+Kasus Batas KBLI
+
+No        Deskripsi                               KBLI
+
+15   Pengolahan getah karet   1)  kat A, jika hasil berupa lump
+
+2) kat C, jika berupa lateks atau SIR (karet lembaran)
+
+
+16  Penggilingan padi/gabah
+dengan huller/rice milling
+unit
+
+kat C, termasuk penyosohan beras untuk meningkatkan kualitas
+
+17   Pembekuan ikan         1)  kat C, hasil berupa ikan beku, baik dalam bentuk utuh atau
+
+potongan filet, loin, saku, dsb
+
+2) kat A, dilakukan petani dengan produk akhir berupa ikan segar
+
+
+18  Pembuatan gula aren,
+gula tebu, gula kelapa
+
+kat C, baik bahan baku dari kebun sendiri atau pembelian
+
+19  Pembuatan gaplek      kat C, baik dari kebun sendiri atau dari pembelian
+
+20  Pengasinan telur        kat C, baik bahan baku berasal dari kebun sendiri atau dari
+
+pembelian
+
+
+21  Pembuatan tahu, tempe,
+
+oncom, tauco
+
+kat C, baik dijual langsung atau melalui perantara
+
+22  Pembuatan es          1)  kat C, es lilin, es mambo, dan sejenisnya
+
+2) kat D, es batu, es balok
+
+
+Kasus Batas KBLI
+
+No          Deskripsi                                KBLI
+
+
+23  Pembuatan bungkus roko`k
+
+dari daun nipah/klobot
+
+kat C
+
+24  Pembuatan kopra           kat C, karena kopra merupakan salah satu produk turunan kelapa
+
+(produk pertanian kelapa adalah buah kelapa utuh)
+
+25  Pengolahan kapuk           kat C, baik bahan baku dari kebun sendiri atau pembelian
+
+26  Jasa penjahit               1)  kat C, konveksi
+
+2) kat C, tailor, melayani perorangan
+
+3) kat S permak (tanpa jahit pakaian baru)
+
+27  Pembuatan lukisan           1)  kat C, jika produksi masal, dalam cetakan
+
+2) kat R, dari pelukis
+
+3) kat M, dari foto studio dan fotografi komersial
+
+
+28  Pembuatan pintu, jendela, dan
+kusen
+
+1)  kat C, dikerjakan oleh pembuat kusen
+
+2) kat F, dikerjakan oleh pengusaha konstruksi
+
+29  Percetakan                1)  kat C, melalui transfer gambar atau dokumen dari media
+
+2) kat N, mengkopi, menggunakan mesin fotokopi
+
+30  Jual beli aki atau ban bekas    1)  kat G, penjualan suku cadang bekas (aki, ban)
+
+2) kat E, pemulung aki atau ban bekas (afkir); pemulung
+mendapat barang bekas tanpa biaya (pembelian)
+
+40
+
+3) kat C, vulkanisir ban
+
+
+Kasus Batas KBLI
+
+No         Deskripsi                               KBLI
+
+
+31  Usaha terkait
+mengumpulkan barang
+bekas
+
+32  Pembuatan karangan
+bunga
+
+1)  kat E, usaha pemulung; pemulung umumnya mendapat
+barang bekas tanpa biaya
+
+2) kat G, pengepul barang bekas, termasuk pemulung yang
+
+mendapatkan barangnya dengan pembelian
+
+1)  kat G, utamanya menjual bunga potong
+
+2) kat C, utamanya membuat karangan bunga
+
+33  Reparasi                1)  kat G, mobil dan sepeda motor
+
+2) kat S, komputer, barang keperluan pribadi (jam, ponsel, sepatu,
+
+dsb), alat komunikasi, alat rumah tangga)
+
+3) kat C, alat angkutan lainnya, mesin, peralatan elektronik dan
+optik, peralatan listrik lainnya
+
+
+34  Kegiatan terkait platform,
+portal
+
+35  Penjualan pulsa, token
+listrik
+
+1)  kat J, penyediaan portal informasi, portal berita, portal
+penjualan
+
+2) kat G, penjual di portal tersebut
+
+1) kat J, penjualan pulsa untuk ponsel (termasuk kartu perdana)
+
+2) kat D, penjualan token listrik
+
+36  Penyaluran air            1)  kat E, penyaluran air dengan gerobak, mobil tangki, dsb
+
+2) kat A, penyaluran air untuk irigasi memakai alat pertanian
+
+3) kat C, industri air kemasan, air isi ulang
+
+
+Kasus Batas KBLI
+
+No          Deskripsi                                 KBLI
+
+37  Penggalian tanah urug        1)  kat B, untuk tambang, galian
+
+2) kat F, untuk dibangun bangunan gedung/sipil
+
+3) kat G, jual beli tanah urug
+
+38   Usaha akomodasi, real estate    1)  kat I, Usaha kos baik dengan makan atau tanpa makan; bukan 
+L
+
+real estate
+
+2) kat L, pembelian, penjualan, persewaan, dan pengoperasian
+bangunan bangunan, baik melakukan konstruksi atau tidak
+(termasuk apartemen, rumah flat)
+
+39  Angkutan air untuk barang     1)  jika digunakan untuk pengangkutan hasil produksi sendiri maka
+
+disesuaikan aktivitas utama (kat A, B, C, atau lainnya)
+
+2) kat H, barang dari pihak lain
+
+
+40  Penyediaan listrik dari diesel
+untuk acara
+
+41  Aktivitas agen travel, jual tiket,
+paket wisata
+
+kat N
+kat N
+
+42   Jasa kesehatan hewan         1)  kat A, untuk inseminasi buatan, kebersihan kandang, dsb
+
+2) kat M, dilakukan dokter hewan (baik untuk hewan peliharan atau
+hewan ternak)
+
+42
+
+43  Agrowisata                 kat R, kegiatan pertanian yang terintegrasi kegiatan wisata
+
+
+Kasus Batas KBLI
+
+No      Deskripsi                               KBLI
+
+
+44  Aktivitas
+
+perpakiran
+
+1)  Jika parkir tersebut dikelola operator suatu bangunan maka disesuaikan
+kategorinya dengan aktivitas utama (kat L, P, Q, dsb)
+
+2) Jika parkir dikerjakan independen dengan memiliki hak kelola tempat
+parkir, masuk kat H
+
+3) Jika parkir dikerjakan independen tanpa memiliki hak kelola tempat
+
+parkir, masuk kat S
+
+43
+
+
+Contoh Pengisian (1)
+
+Bapak Andi merupakan petugas kebersihan (cleaning service) yang bekerja di
+BPS Pusat. Beliau merupakan pegawai outsourcing dari PT Indoensia Jasa
+
+Jawaban
+
+10.2 petugas kebersihan outsourcing di BPS
+
+10.3 jasa kebersihan (PT Indonesia Jaya)
+
+10.4 Aktivitas Kebersihan Umum
+
+10.5 Pekerja
+
+10.6 KBLI 81210 (Aktivitas Kebersihan Umum Bangunan)
+
+10.7 KBJI 9112 (Tenaga Kebersihan dan Juru Bantu di Kantor, Hotel, dan
+Tempat lainnya)
+
+44
+
+
+Contoh Pengisian (2)
+
+Ibu Ani bekerja sebagai penjual kue basah yang dia jual keliling. Kue basah
+tersebut dia buat sendiri dan tidak ada dagangan orang yg dititipkan.
+
+Jawaban
+
+10.2 Membuat kue basah lalu dijual keliling
+
+10.3 Kue basah
+
+10.4 pedagang kue basah yang dibuat sendiri
+
+10.5 2. Berusaha
+
+10.6 KBLI 10792 (Industri Kue Basah)
+
+10.7 KBJI 7512 (Pembuat Roti, Kue, dan Kembang Gula)
+
+45
+
+
+Contoh Pengisian (3)
+
+Ibu Rima merupakan pengusaha pegrajin batik yang memiliki workshop dan toko
+sendiri, usahanya mencakup pembuatan batik cap dan juga pembuatan baju
+dari batik yang dia buat. Ibu Rima mengatur dan merencanakan produksi untuk
+usahanya sendiri. Nilai produksi yang paling besar adalah baju batik karena
+paling banyak diminati
+
+Jawaban
+
+10.2 Pengusaha yang membuat baju batik
+
+10.3 Baju Batik
+
+10.4 pengusaha pembuat baju batik cap yang dibuat sendiri
+
+10.5 2. berusaha
+
+10.6 KBLI 14111 (Industri Pakaian Jadi (Bukan Penjahitan dan Pembuatan
+Pakaian))
+
+10.7 KBLI 1321 (Manajer Manufaktur)
+
+46
+
+
+ALAT BANTU PENCARIAN – WEB
+
+https://klasifikasi.web.bps.go.id/
+
+47
+
+
+ALAT BANTU PENCARIAN – SIBAKU
+
+ANDROID                                     IOS
+
+48
+
+
+PENCARIAN MELALUI SIBAKU MOBILE
+
+1.  KBLI perlu diisi jika masuk dalam konsep bekerja SAKERNAS
+
+2.  Pencarian pada sibaku masih sederhana, berdasar kata-kata yang terdapat di
+sibaku, belum menerapkan pencarian kompleks, AI, dsb
+
+3. Sehingga ketika mencari hasilnya tidak ditemukan dapat memakai kata kunci
+
+lainnya atau kata kunci yang lebih ringkas                                  49
+
+
+50
+
